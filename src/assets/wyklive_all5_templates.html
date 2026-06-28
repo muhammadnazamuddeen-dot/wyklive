@@ -1,0 +1,403 @@
+
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:Inter,sans-serif;}
+.w{padding:1rem 0 2rem;}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:1.5rem;}
+.tab{padding:7px 14px;border-radius:20px;font-size:12px;font-weight:700;cursor:pointer;border:1.5px solid #fb380b;background:transparent;color:#fb380b;transition:all 0.15s;letter-spacing:0.03em;}
+.tab.on{background:#fb380b;color:#fff;}
+.sec{display:none;}
+.sec.on{display:block;}
+.post-wrap{width:100%;max-width:380px;margin:0 auto 2rem;}
+.post{width:100%;aspect-ratio:1;border-radius:16px;overflow:hidden;border:1px solid rgba(0,0,0,0.08);}
+.note{font-size:11px;color:var(--text-muted);text-align:center;margin-top:6px;font-family:Inter,sans-serif;}
+.divider{border:none;border-top:0.5px solid var(--border);margin:1.8rem 0;}
+.sec-label{font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#fb380b;margin-bottom:0.8rem;font-family:Inter,sans-serif;}
+
+/* ── DAILY SETUP ── */
+.ds1{background:#fef2e4;display:flex;flex-direction:column;padding:28px;height:100%;}
+.ds1-badge{display:inline-block;background:#1a1a1a;color:#fef2e4;font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;padding:4px 12px;border-radius:4px;width:fit-content;margin-bottom:16px;}
+.ds1-h{font-family:'Bebas Neue',sans-serif;font-size:64px;line-height:0.92;color:#1a1a1a;margin-bottom:6px;}
+.ds1-h span{color:#fb380b;}
+.ds1-sub{font-size:12px;color:#888;margin-bottom:20px;line-height:1.4;}
+.ds1-screen{flex:1;background:#1a1a1a;border-radius:10px;padding:14px;display:flex;flex-direction:column;justify-content:space-between;}
+.ds1-bar{display:flex;gap:5px;margin-bottom:10px;}
+.ds1-dot{width:8px;height:8px;border-radius:50%;}
+.ds1-lines{display:flex;flex-direction:column;gap:6px;}
+.ds1-line{height:8px;border-radius:4px;background:rgba(254,242,228,0.15);}
+.ds1-line.accent{background:#fb380b;opacity:0.8;}
+.ds1-line.mid{width:70%;}
+.ds1-line.short{width:45%;}
+.ds1-screen-tag{font-family:'Bebas Neue',sans-serif;font-size:20px;color:#fef2e4;margin-top:10px;}
+.ds1-bottom{margin-top:14px;display:flex;justify-content:space-between;align-items:center;}
+.ds1-time{font-size:11px;color:#aaa;}
+.ds1-brand{font-size:11px;font-weight:700;color:#fb380b;letter-spacing:0.05em;}
+
+.ds2{background:#1a1a1a;display:flex;flex-direction:column;padding:28px;height:100%;}
+.ds2-h{font-family:'Bebas Neue',sans-serif;font-size:72px;line-height:0.88;color:#fef2e4;margin-bottom:20px;}
+.ds2-h span{color:#fb380b;}
+.ds2-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;flex:1;}
+.ds2-item{background:rgba(254,242,228,0.06);border:1px solid rgba(254,242,228,0.1);border-radius:8px;padding:12px;}
+.ds2-item-num{font-family:'Bebas Neue',sans-serif;font-size:32px;color:#fb380b;line-height:1;}
+.ds2-item-label{font-size:10px;color:rgba(254,242,228,0.55);margin-top:2px;}
+.ds2-brand{font-size:10px;color:rgba(254,242,228,0.3);margin-top:14px;font-weight:600;letter-spacing:0.05em;}
+.ds2-brand span{color:#fb380b;}
+
+/* ── FOUNDER JOURNEY ── */
+.fj1{background:#fb380b;display:flex;flex-direction:column;padding:28px;height:100%;position:relative;overflow:hidden;}
+.fj1-bg{position:absolute;font-family:'Bebas Neue',sans-serif;font-size:160px;color:rgba(0,0,0,0.1);top:-10px;right:-10px;line-height:1;}
+.fj1-inner{position:relative;flex:1;display:flex;flex-direction:column;}
+.fj1-tag{display:inline-block;background:rgba(255,255,255,0.2);color:#fff;font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;padding:4px 12px;border-radius:4px;width:fit-content;margin-bottom:14px;}
+.fj1-h{font-family:'Bebas Neue',sans-serif;font-size:56px;line-height:0.9;color:#fff;margin-bottom:18px;}
+.fj1-points{display:flex;flex-direction:column;gap:10px;flex:1;}
+.fj1-pt{display:flex;gap:10px;align-items:flex-start;}
+.fj1-pt-num{width:24px;height:24px;border-radius:50%;background:#fff;color:#fb380b;font-family:'Bebas Neue',sans-serif;font-size:14px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.fj1-pt-text{font-size:12px;color:rgba(255,255,255,0.9);line-height:1.4;padding-top:3px;}
+.fj1-bottom{margin-top:16px;display:flex;justify-content:space-between;align-items:center;}
+.fj1-save{font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.45);}
+.fj1-brand{font-size:11px;font-weight:700;color:#fff;letter-spacing:0.05em;}
+
+.fj2{background:#fef2e4;display:flex;flex-direction:column;padding:28px;height:100%;}
+.fj2-week{font-family:'Bebas Neue',sans-serif;font-size:100px;color:rgba(251,56,11,0.1);line-height:1;margin-bottom:-20px;}
+.fj2-h{font-family:'Bebas Neue',sans-serif;font-size:48px;line-height:0.95;color:#1a1a1a;margin-bottom:18px;}
+.fj2-h span{color:#fb380b;}
+.fj2-list{flex:1;display:flex;flex-direction:column;gap:8px;}
+.fj2-row{display:flex;align-items:center;gap:10px;padding:10px 12px;background:#fff;border-radius:8px;border:0.5px solid rgba(0,0,0,0.06);}
+.fj2-check{width:22px;height:22px;border-radius:50%;background:#fb380b;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.fj2-check svg{width:11px;height:11px;stroke:#fff;fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;}
+.fj2-row-text{font-size:12px;color:#333;font-weight:500;}
+.fj2-bottom{margin-top:14px;font-size:11px;color:#aaa;font-weight:600;letter-spacing:0.05em;}
+.fj2-bottom span{color:#fb380b;}
+
+/* ── LEAD FINDING ── */
+.lf1{background:#1a1a1a;display:flex;flex-direction:column;padding:28px;height:100%;}
+.lf1-tag{display:inline-block;background:#fb380b;color:#fff;font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;padding:4px 12px;border-radius:4px;width:fit-content;margin-bottom:14px;}
+.lf1-h{font-family:'Bebas Neue',sans-serif;font-size:58px;line-height:0.9;color:#fef2e4;margin-bottom:20px;}
+.lf1-h span{color:#fb380b;}
+.lf1-steps{display:flex;flex-direction:column;gap:0;flex:1;}
+.lf1-step{display:flex;gap:12px;align-items:stretch;}
+.lf1-step-left{display:flex;flex-direction:column;align-items:center;width:28px;}
+.lf1-step-circle{width:28px;height:28px;border-radius:50%;background:#fb380b;color:#fff;font-family:'Bebas Neue',sans-serif;font-size:15px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.lf1-step-line{flex:1;width:2px;background:rgba(251,56,11,0.25);margin:2px auto;}
+.lf1-step:last-child .lf1-step-line{display:none;}
+.lf1-step-content{padding-bottom:14px;}
+.lf1-step-title{font-size:13px;font-weight:700;color:#fef2e4;margin-bottom:2px;}
+.lf1-step-sub{font-size:11px;color:rgba(254,242,228,0.45);}
+.lf1-brand{font-size:10px;color:rgba(254,242,228,0.25);font-weight:600;letter-spacing:0.05em;margin-top:6px;}
+.lf1-brand span{color:#fb380b;}
+
+.lf2{background:#fef2e4;display:flex;flex-direction:column;padding:28px;height:100%;position:relative;overflow:hidden;}
+.lf2-accent{position:absolute;top:0;right:0;width:0;height:0;border-style:solid;border-width:0 100px 100px 0;border-color:transparent #fb380b transparent transparent;}
+.lf2-h{font-family:'Bebas Neue',sans-serif;font-size:56px;line-height:0.9;color:#1a1a1a;margin-bottom:6px;}
+.lf2-h span{color:#fb380b;}
+.lf2-sub{font-size:12px;color:#888;margin-bottom:18px;}
+.lf2-checks{flex:1;display:flex;flex-direction:column;gap:8px;}
+.lf2-check-row{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:8px;background:#fff;border:0.5px solid rgba(0,0,0,0.06);}
+.lf2-x{width:20px;height:20px;border-radius:4px;background:#fb380b;color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.lf2-check-text{font-size:12px;color:#333;font-weight:500;}
+.lf2-cta{margin-top:14px;background:#fb380b;color:#fff;border-radius:8px;padding:10px 16px;font-size:12px;font-weight:700;letter-spacing:0.03em;text-align:center;}
+.lf2-brand{font-size:10px;color:#aaa;font-weight:600;letter-spacing:0.05em;margin-top:8px;text-align:center;}
+
+/* ── SKILLS ── */
+.sk1{background:#fb380b;display:flex;flex-direction:column;padding:28px;height:100%;}
+.sk1-num{font-family:'Bebas Neue',sans-serif;font-size:140px;color:rgba(0,0,0,0.12);line-height:1;margin-bottom:-30px;}
+.sk1-h{font-family:'Bebas Neue',sans-serif;font-size:52px;line-height:0.9;color:#fff;margin-bottom:16px;}
+.sk1-tip{flex:1;background:rgba(255,255,255,0.15);border-radius:10px;padding:16px;display:flex;flex-direction:column;justify-content:center;}
+.sk1-tip-label{font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.5);margin-bottom:8px;}
+.sk1-tip-text{font-size:16px;font-weight:700;color:#fff;line-height:1.4;}
+.sk1-bottom{margin-top:14px;display:flex;justify-content:space-between;align-items:center;}
+.sk1-series{font-size:10px;color:rgba(255,255,255,0.4);font-weight:700;letter-spacing:0.08em;text-transform:uppercase;}
+.sk1-brand{font-size:11px;font-weight:700;color:rgba(255,255,255,0.6);}
+
+.sk2{background:#fef2e4;display:flex;flex-direction:column;padding:28px;height:100%;}
+.sk2-tag{display:inline-block;background:#fb380b;color:#fff;font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;padding:4px 12px;border-radius:4px;width:fit-content;margin-bottom:14px;}
+.sk2-h{font-family:'Bebas Neue',sans-serif;font-size:52px;line-height:0.9;color:#1a1a1a;margin-bottom:18px;}
+.sk2-tools{display:grid;grid-template-columns:1fr 1fr;gap:8px;flex:1;}
+.sk2-tool{background:#fff;border-radius:10px;padding:12px;border:0.5px solid rgba(0,0,0,0.06);display:flex;flex-direction:column;gap:4px;}
+.sk2-tool-icon{font-size:20px;color:#fb380b;}
+.sk2-tool-name{font-size:12px;font-weight:700;color:#1a1a1a;}
+.sk2-tool-use{font-size:10px;color:#888;}
+.sk2-brand{margin-top:14px;font-size:10px;font-weight:700;color:#aaa;letter-spacing:0.05em;}
+.sk2-brand span{color:#fb380b;}
+
+/* ── AGENCY BUILDING ── */
+.ab1{background:#1a1a1a;display:flex;flex-direction:column;padding:28px;height:100%;}
+.ab1-eyebrow{font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#fb380b;margin-bottom:10px;}
+.ab1-h{font-family:'Bebas Neue',sans-serif;font-size:60px;line-height:0.9;color:#fef2e4;margin-bottom:20px;}
+.ab1-timeline{flex:1;display:flex;flex-direction:column;gap:0;}
+.ab1-month{display:flex;gap:14px;}
+.ab1-month-left{display:flex;flex-direction:column;align-items:center;width:32px;}
+.ab1-month-circle{width:32px;height:32px;border-radius:50%;border:2px solid #fb380b;display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue',sans-serif;font-size:14px;color:#fb380b;flex-shrink:0;}
+.ab1-month-line{flex:1;width:2px;background:rgba(251,56,11,0.2);margin:3px auto;}
+.ab1-month:last-child .ab1-month-line{display:none;}
+.ab1-month-content{padding-bottom:16px;}
+.ab1-month-title{font-size:11px;font-weight:700;color:#fef2e4;margin-bottom:3px;}
+.ab1-month-tasks{display:flex;flex-direction:column;gap:3px;}
+.ab1-month-task{font-size:10px;color:rgba(254,242,228,0.45);padding-left:8px;border-left:1.5px solid rgba(251,56,11,0.3);}
+.ab1-brand{font-size:10px;color:rgba(254,242,228,0.25);font-weight:600;letter-spacing:0.05em;margin-top:6px;}
+.ab1-brand span{color:#fb380b;}
+
+.ab2{background:#fef2e4;display:flex;flex-direction:column;padding:28px;height:100%;position:relative;overflow:hidden;}
+.ab2-left-bar{position:absolute;left:0;top:0;width:6px;height:100%;background:#fb380b;}
+.ab2-inner{padding-left:18px;flex:1;display:flex;flex-direction:column;}
+.ab2-tag{display:inline-block;background:#fb380b;color:#fff;font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;padding:4px 12px;border-radius:4px;width:fit-content;margin-bottom:14px;}
+.ab2-h{font-family:'Bebas Neue',sans-serif;font-size:52px;line-height:0.9;color:#1a1a1a;margin-bottom:18px;}
+.ab2-diffs{flex:1;display:flex;flex-direction:column;gap:10px;}
+.ab2-diff{display:flex;gap:10px;align-items:flex-start;}
+.ab2-diff-icon{width:28px;height:28px;border-radius:6px;background:#fb380b;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.ab2-diff-icon i{font-size:14px;color:#fff;}
+.ab2-diff-content{}
+.ab2-diff-title{font-size:12px;font-weight:700;color:#1a1a1a;}
+.ab2-diff-sub{font-size:11px;color:#888;line-height:1.4;}
+.ab2-brand{margin-top:16px;font-size:10px;font-weight:700;color:#aaa;letter-spacing:0.05em;}
+.ab2-brand span{color:#fb380b;}
+</style>
+
+<div class="w">
+  <h2 class="sr-only">WykLive Canva post templates for all 5 content categories</h2>
+  <div class="tabs">
+    <button class="tab on" onclick="show('ds')">Daily setup</button>
+    <button class="tab" onclick="show('fj')">Founder journey</button>
+    <button class="tab" onclick="show('lf')">Lead finding</button>
+    <button class="tab" onclick="show('sk')">Skills</button>
+    <button class="tab" onclick="show('ab')">Agency building</button>
+  </div>
+
+  <!-- DAILY SETUP -->
+  <div id="ds" class="sec on">
+    <p class="sec-label">Template A — workspace reveal</p>
+    <div class="post-wrap"><div class="post"><div class="ds1">
+      <div class="ds1-badge">Day 1 of WykLive</div>
+      <div class="ds1-h">WHERE<br>IT ALL<br><span>BEGINS.</span></div>
+      <div class="ds1-sub">Karachi · 11:30 PM · Building.</div>
+      <div class="ds1-screen">
+        <div>
+          <div class="ds1-bar"><div class="ds1-dot" style="background:#ff5f57;"></div><div class="ds1-dot" style="background:#febc2e;"></div><div class="ds1-dot" style="background:#28c840;"></div></div>
+          <div class="ds1-lines">
+            <div class="ds1-line accent" style="width:60%;"></div>
+            <div class="ds1-line" style="width:85%;"></div>
+            <div class="ds1-line mid"></div>
+            <div class="ds1-line short"></div>
+            <div class="ds1-line accent" style="width:40%;"></div>
+            <div class="ds1-line" style="width:75%;"></div>
+          </div>
+        </div>
+        <div class="ds1-screen-tag">wyklive.dev — LIVE</div>
+      </div>
+      <div class="ds1-bottom">
+        <div class="ds1-time">Posted 11:47 PM</div>
+        <div class="ds1-brand">WykLive</div>
+      </div>
+    </div></div></div>
+    <p class="note">Bg: #fef2e4 · Screen: #1a1a1a · Accent: #fb380b · Font: Bebas Neue + Inter</p>
+
+    <hr class="divider">
+    <p class="sec-label">Template B — daily numbers</p>
+    <div class="post-wrap"><div class="post"><div class="ds2">
+      <div class="ds2-h">TODAY'S<br><span>GRIND.</span></div>
+      <div class="ds2-grid">
+        <div class="ds2-item"><div class="ds2-item-num">6</div><div class="ds2-item-label">Cold DMs sent</div></div>
+        <div class="ds2-item"><div class="ds2-item-num">2</div><div class="ds2-item-label">Replies received</div></div>
+        <div class="ds2-item"><div class="ds2-item-num">3</div><div class="ds2-item-label">Hours building</div></div>
+        <div class="ds2-item"><div class="ds2-item-num">0</div><div class="ds2-item-label">Clients yet 😤</div></div>
+      </div>
+      <div class="ds2-brand"><span>WykLive</span> · Building in public</div>
+    </div></div></div>
+    <p class="note">Bg: #1a1a1a · Numbers: #fb380b · Cards: rgba(fef2e4, 6%) · Bebas Neue</p>
+  </div>
+
+  <!-- FOUNDER JOURNEY -->
+  <div id="fj" class="sec">
+    <p class="sec-label">Template A — why I started</p>
+    <div class="post-wrap"><div class="post"><div class="fj1">
+      <div class="fj1-bg">WHY</div>
+      <div class="fj1-inner">
+        <div class="fj1-tag">Founder story</div>
+        <div class="fj1-h">WHY I<br>STARTED<br>WYKLIVE</div>
+        <div class="fj1-points">
+          <div class="fj1-pt"><div class="fj1-pt-num">1</div><div class="fj1-pt-text">Pakistani businesses are invisible online — I want to fix that</div></div>
+          <div class="fj1-pt"><div class="fj1-pt-num">2</div><div class="fj1-pt-text">I can code AND market — a rare combo here</div></div>
+          <div class="fj1-pt"><div class="fj1-pt-num">3</div><div class="fj1-pt-text">I refuse to wait until I graduate to start</div></div>
+        </div>
+        <div class="fj1-bottom">
+          <div class="fj1-save">FOLLOW THE JOURNEY</div>
+          <div class="fj1-brand">WykLive</div>
+        </div>
+      </div>
+    </div></div></div>
+    <p class="note">Bg: #fb380b · Faded bg text: rgba(0,0,0,0.1) · Dots: white · Bebas Neue</p>
+
+    <hr class="divider">
+    <p class="sec-label">Template B — weekly progress</p>
+    <div class="post-wrap"><div class="post"><div class="fj2">
+      <div class="fj2-week">W1</div>
+      <div class="fj2-h">WEEK 1<br><span>DONE.</span></div>
+      <div class="fj2-list">
+        <div class="fj2-row"><div class="fj2-check"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div><div class="fj2-row-text">Launched wyklive.dev</div></div>
+        <div class="fj2-row"><div class="fj2-check"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div><div class="fj2-row-text">Set up all social pages</div></div>
+        <div class="fj2-row"><div class="fj2-check"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div><div class="fj2-row-text">Sent first 10 cold DMs</div></div>
+        <div class="fj2-row" style="opacity:0.4;"><div class="fj2-check" style="background:#ddd;"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3" stroke="#999"/></svg></div><div class="fj2-row-text" style="color:#999;">Land first client ← next week</div></div>
+      </div>
+      <div class="fj2-bottom">Powered by <span>WykLive</span></div>
+    </div></div></div>
+    <p class="note">Bg: #fef2e4 · Check circles: #fb380b · Cards: #ffffff · Bebas Neue + Inter</p>
+  </div>
+
+  <!-- LEAD FINDING -->
+  <div id="lf" class="sec">
+    <p class="sec-label">Template A — how I find leads</p>
+    <div class="post-wrap"><div class="post"><div class="lf1">
+      <div class="lf1-tag">Lead gen process</div>
+      <div class="lf1-h">HOW I<br>FIND<br><span>CLIENTS.</span></div>
+      <div class="lf1-steps">
+        <div class="lf1-step">
+          <div class="lf1-step-left"><div class="lf1-step-circle">1</div><div class="lf1-step-line"></div></div>
+          <div class="lf1-step-content"><div class="lf1-step-title">Google Maps search</div><div class="lf1-step-sub">Find local businesses with no website</div></div>
+        </div>
+        <div class="lf1-step">
+          <div class="lf1-step-left"><div class="lf1-step-circle">2</div><div class="lf1-step-line"></div></div>
+          <div class="lf1-step-content"><div class="lf1-step-title">Check their socials</div><div class="lf1-step-sub">No presence = perfect prospect</div></div>
+        </div>
+        <div class="lf1-step">
+          <div class="lf1-step-left"><div class="lf1-step-circle">3</div><div class="lf1-step-line"></div></div>
+          <div class="lf1-step-content"><div class="lf1-step-title">Send personalised DM</div><div class="lf1-step-sub">Mention their specific problem</div></div>
+        </div>
+        <div class="lf1-step">
+          <div class="lf1-step-left"><div class="lf1-step-circle">4</div></div>
+          <div class="lf1-step-content"><div class="lf1-step-title">Follow up once</div><div class="lf1-step-sub">Polite, value-first, no pressure</div></div>
+        </div>
+      </div>
+      <div class="lf1-brand"><span>WykLive</span> · Digital Agency</div>
+    </div></div></div>
+    <p class="note">Bg: #1a1a1a · Steps: #fb380b · Lines: rgba(fb380b, 25%) · Bebas Neue</p>
+
+    <hr class="divider">
+    <p class="sec-label">Template B — signs a biz needs you</p>
+    <div class="post-wrap"><div class="post"><div class="lf2">
+      <div class="lf2-accent"></div>
+      <div class="lf2-h">YOUR BIZ<br>NEEDS<br><span>HELP IF...</span></div>
+      <div class="lf2-sub">Check how many apply to you:</div>
+      <div class="lf2-checks">
+        <div class="lf2-check-row"><div class="lf2-x">✗</div><div class="lf2-check-text">No website or it's from 2015</div></div>
+        <div class="lf2-check-row"><div class="lf2-x">✗</div><div class="lf2-check-text">Instagram hasn't posted in months</div></div>
+        <div class="lf2-check-row"><div class="lf2-x">✗</div><div class="lf2-check-text">Clients find you only by word of mouth</div></div>
+        <div class="lf2-check-row"><div class="lf2-x">✗</div><div class="lf2-check-text">Never run a single paid ad</div></div>
+      </div>
+      <div class="lf2-cta">DM "GROW" to fix all of this</div>
+      <div class="lf2-brand">WykLive.dev</div>
+    </div></div></div>
+    <p class="note">Bg: #fef2e4 · Corner triangle: #fb380b · CTA bar: #fb380b · White cards</p>
+  </div>
+
+  <!-- SKILLS -->
+  <div id="sk" class="sec">
+    <p class="sec-label">Template A — daily tip card</p>
+    <div class="post-wrap"><div class="post"><div class="sk1">
+      <div class="sk1-num">01</div>
+      <div class="sk1-h">DAILY<br>MARKETING<br>TIP</div>
+      <div class="sk1-tip">
+        <div class="sk1-tip-label">Today's tip</div>
+        <div class="sk1-tip-text">"Your Google Business Profile is free advertising. 80% of local businesses in Pakistan haven't set it up properly."</div>
+      </div>
+      <div class="sk1-bottom">
+        <div class="sk1-series">Series: #MarketingByWykLive</div>
+        <div class="sk1-brand">WykLive</div>
+      </div>
+    </div></div></div>
+    <p class="note">Bg: #fb380b · Tip box: rgba(white, 15%) · Faded number: rgba(0,0,0,0.12) · Bebas Neue</p>
+
+    <hr class="divider">
+    <p class="sec-label">Template B — tools I use</p>
+    <div class="post-wrap"><div class="post"><div class="sk2">
+      <div class="sk2-tag">My stack</div>
+      <div class="sk2-h">TOOLS THAT<br>RUN<br>WYKLIVE</div>
+      <div class="sk2-tools">
+        <div class="sk2-tool"><div class="sk2-tool-icon"><i class="ti ti-brand-figma" aria-hidden="true"></i></div><div class="sk2-tool-name">Canva</div><div class="sk2-tool-use">All graphics</div></div>
+        <div class="sk2-tool"><div class="sk2-tool-icon"><i class="ti ti-code" aria-hidden="true"></i></div><div class="sk2-tool-name">VS Code</div><div class="sk2-tool-use">Web dev</div></div>
+        <div class="sk2-tool"><div class="sk2-tool-icon"><i class="ti ti-brand-meta" aria-hidden="true"></i></div><div class="sk2-tool-name">Meta BM</div><div class="sk2-tool-use">Ads setup</div></div>
+        <div class="sk2-tool"><div class="sk2-tool-icon"><i class="ti ti-world" aria-hidden="true"></i></div><div class="sk2-tool-name">Netlify</div><div class="sk2-tool-use">Hosting</div></div>
+      </div>
+      <div class="sk2-brand">Running a full agency for near-zero cost · <span>WykLive</span></div>
+    </div></div></div>
+    <p class="note">Bg: #fef2e4 · Tool cards: #ffffff · Icons: #fb380b · Bebas Neue + Inter</p>
+  </div>
+
+  <!-- AGENCY BUILDING -->
+  <div id="ab" class="sec">
+    <p class="sec-label">Template A — 90 day plan</p>
+    <div class="post-wrap"><div class="post"><div class="ab1">
+      <div class="ab1-eyebrow">Holding myself accountable</div>
+      <div class="ab1-h">MY 90<br>DAY PLAN</div>
+      <div class="ab1-timeline">
+        <div class="ab1-month">
+          <div class="ab1-month-left"><div class="ab1-month-circle">1</div><div class="ab1-month-line"></div></div>
+          <div class="ab1-month-content">
+            <div class="ab1-month-title">Month 1 — Build the brand</div>
+            <div class="ab1-month-tasks">
+              <div class="ab1-month-task">Launch website + social pages</div>
+              <div class="ab1-month-task">Post daily, grow to 500 followers</div>
+              <div class="ab1-month-task">Send 100 cold DMs</div>
+            </div>
+          </div>
+        </div>
+        <div class="ab1-month">
+          <div class="ab1-month-left"><div class="ab1-month-circle">2</div><div class="ab1-month-line"></div></div>
+          <div class="ab1-month-content">
+            <div class="ab1-month-title">Month 2 — Land clients</div>
+            <div class="ab1-month-tasks">
+              <div class="ab1-month-task">Close first 3 paying clients</div>
+              <div class="ab1-month-task">Deliver results, get testimonials</div>
+            </div>
+          </div>
+        </div>
+        <div class="ab1-month">
+          <div class="ab1-month-left"><div class="ab1-month-circle">3</div></div>
+          <div class="ab1-month-content">
+            <div class="ab1-month-title">Month 3 — Scale</div>
+            <div class="ab1-month-tasks">
+              <div class="ab1-month-task">Raise prices, systematise work</div>
+              <div class="ab1-month-task">Hire first freelancer helper</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="ab1-brand"><span>WykLive</span> · Building in public</div>
+    </div></div></div>
+    <p class="note">Bg: #1a1a1a · Timeline circles: #fb380b border · Lines: rgba(fb380b, 20%)</p>
+
+    <hr class="divider">
+    <p class="sec-label">Template B — what makes us different</p>
+    <div class="post-wrap"><div class="post"><div class="ab2">
+      <div class="ab2-left-bar"></div>
+      <div class="ab2-inner">
+        <div class="ab2-tag">Why WykLive</div>
+        <div class="ab2-h">WHAT MAKES<br>US<br>DIFFERENT</div>
+        <div class="ab2-diffs">
+          <div class="ab2-diff">
+            <div class="ab2-diff-icon"><i class="ti ti-code" aria-hidden="true"></i></div>
+            <div class="ab2-diff-content"><div class="ab2-diff-title">Dev + marketer in one</div><div class="ab2-diff-sub">We build the site AND run the ads. No outsourcing.</div></div>
+          </div>
+          <div class="ab2-diff">
+            <div class="ab2-diff-icon"><i class="ti ti-map-pin" aria-hidden="true"></i></div>
+            <div class="ab2-diff-content"><div class="ab2-diff-title">Built for Pakistan</div><div class="ab2-diff-sub">We understand local buyers, Urdu content, PKR budgets.</div></div>
+          </div>
+          <div class="ab2-diff">
+            <div class="ab2-diff-icon"><i class="ti ti-eye" aria-hidden="true"></i></div>
+            <div class="ab2-diff-content"><div class="ab2-diff-title">Full transparency</div><div class="ab2-diff-sub">You see the work, the results, and the spend. Always.</div></div>
+          </div>
+        </div>
+        <div class="ab2-brand">wyklive.dev · <span>WykLive</span></div>
+      </div>
+    </div></div></div>
+    <p class="note">Bg: #fef2e4 · Left bar: #fb380b (6px) · Icons: #fb380b · Bebas Neue + Inter</p>
+  </div>
+</div>
+<script>
+function show(id){
+  document.querySelectorAll('.sec').forEach(s=>s.classList.remove('on'));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('on'));
+  document.getElementById(id).classList.add('on');
+  event.target.classList.add('on');
+}
+</script>

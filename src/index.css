@@ -1,0 +1,263 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-inter: "Inter", sans-serif;
+  --color-primary: #fb380b;
+  --color-primary-dark: #d92f00;
+  --color-primary-light: #fef2e4;
+  --color-secondary: #fb380b;
+  --color-accent: #fb380b;
+  --color-bg: #fef2e4;
+  --color-card: #ffffff;
+  --color-text: #1e1b4b;
+  --color-muted: #f5dcc8;
+  --color-border: #f5dcc8;
+}
+
+* {
+  font-family: var(--font-inter);
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  margin: 0;
+  overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Dark mode body */
+.dark body {
+  background-color: #140500;
+  color: #f5e6d0;
+}
+
+/* ─── Modern Card ─── */
+.modern-card {
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #f5dcc8;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04), 0 1px 2px rgba(0,0,0,0.06);
+  padding: 24px;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.dark .modern-card {
+  background: #2a1a10;
+  border-color: #3d1500;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+/* ─── Modern Button ─── */
+.modern-btn {
+  background: #fb380b;
+  border-radius: 10px;
+  padding: 12px 28px;
+  font-weight: 600;
+  color: white;
+  cursor: pointer;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 0.95rem;
+  box-shadow: 0 1px 3px rgba(251,56,11,0.15);
+  transition: all 0.2s ease;
+}
+
+.modern-btn:hover {
+  box-shadow: 0 4px 12px rgba(251,56,11,0.25);
+  transform: translateY(-1px);
+}
+
+.modern-btn:active {
+  transform: scale(0.97);
+  box-shadow: 0 1px 2px rgba(251,56,11,0.15);
+}
+
+/* ─── Modern Button Outline ─── */
+.modern-btn-outline {
+  background: transparent;
+  border-radius: 10px;
+  padding: 12px 28px;
+  font-weight: 600;
+  color: #fb380b;
+  cursor: pointer;
+  border: 1.5px solid #fb380b;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+}
+
+.modern-btn-outline:hover {
+  background: #fef2e4;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(251,56,11,0.12);
+}
+
+.modern-btn-outline:active {
+  transform: scale(0.97);
+}
+
+.dark .modern-btn-outline {
+  color: #fb6840;
+  border-color: #fb6840;
+}
+
+.dark .modern-btn-outline:hover {
+  background: rgba(251,56,11,0.1);
+}
+
+/* ─── Modern Input ─── */
+.modern-input {
+  width: 100%;
+  background: #FFFFFF;
+  border-radius: 10px;
+  padding: 12px 16px;
+  border: 1.5px solid #f5dcc8;
+  outline: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: #1e1b4b;
+  transition: all 0.2s ease;
+}
+
+.modern-input:focus {
+  border-color: #fb380b;
+  box-shadow: 0 0 0 3px rgba(251,56,11,0.1);
+}
+
+.dark .modern-input {
+  background: #2a1a10;
+  border-color: #3d1500;
+  color: #f5e6d0;
+}
+
+.dark .modern-input:focus {
+  border-color: #fb380b;
+  box-shadow: 0 0 0 3px rgba(251,56,11,0.15);
+}
+
+/* ─── Section Badge ─── */
+.section-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #ffffff;
+  border: 1px solid #f5dcc8;
+  border-radius: 9999px;
+  padding: 6px 16px;
+  font-weight: 600;
+  font-size: 0.8rem;
+  color: #fb380b;
+}
+
+.dark .section-badge {
+  background: #2a1a10;
+  border-color: #3d1500;
+  color: #fb6840;
+}
+
+/* ─── Blob backgrounds ─── */
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.12;
+  pointer-events: none;
+}
+
+.dark .blob {
+  opacity: 0.06;
+}
+
+/* ─── Smooth scroll ─── */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ─── Hide scrollbar ─── */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* ─── Custom scrollbar ─── */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #fef2e4;
+}
+::-webkit-scrollbar-thumb {
+  background: #f5dcc8;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #edcbb0;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: #140500;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #5a2010;
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #7a3010;
+}
+
+/* ─── Mobile-first responsive ─── */
+@media (max-width: 639px) {
+  .modern-card {
+    padding: 16px;
+    border-radius: 12px;
+  }
+  .modern-btn {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+    border-radius: 8px;
+  }
+  .modern-btn-outline {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+    border-radius: 8px;
+  }
+  .blob {
+    filter: blur(50px);
+    opacity: 0.08;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 1023px) {
+  .modern-card {
+    padding: 20px;
+  }
+}
+
+/* ─── Button reset ─── */
+button, a, input, select, textarea {
+  font-size: 16px;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+/* ─── Theme transition ─── */
+.theme-transition * {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease !important;
+}

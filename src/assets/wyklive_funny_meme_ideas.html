@@ -1,0 +1,344 @@
+
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+.w{padding:1rem 0 2rem;font-family:Inter,sans-serif;}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:1.5rem;}
+.tab{padding:7px 14px;border-radius:20px;font-size:12px;font-weight:700;cursor:pointer;border:1.5px solid #fb380b;background:transparent;color:#fb380b;transition:all 0.15s;}
+.tab.on{background:#fb380b;color:#fff;}
+.sec{display:none;}
+.sec.on{display:block;}
+.card{background:var(--surface-2);border:0.5px solid var(--border);border-radius:14px;padding:1.1rem 1.2rem;margin-bottom:12px;}
+.card-top{display:flex;align-items:flex-start;gap:10px;margin-bottom:10px;}
+.num{width:30px;height:30px;border-radius:50%;background:#fb380b;color:#fff;font-family:'Bebas Neue',sans-serif;font-size:17px;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;}
+.card-title{font-size:14px;font-weight:700;color:var(--text-primary);line-height:1.3;}
+.fire{font-size:11px;font-weight:700;letter-spacing:0.05em;color:#fb380b;margin-bottom:6px;}
+.meme-box{background:#1a1a1a;border-radius:10px;padding:12px 14px;margin-bottom:8px;}
+.meme-top{font-size:13px;font-weight:700;color:#fef2e4;margin-bottom:4px;}
+.meme-bottom{font-size:13px;font-weight:700;color:#fb380b;}
+.caption{font-size:12px;color:var(--text-secondary);line-height:1.5;border-left:2px solid #fb380b;padding-left:10px;margin-bottom:6px;}
+.tags{font-size:11px;color:var(--text-muted);font-family:monospace;}
+.why{font-size:11px;background:var(--surface-1);border-radius:6px;padding:6px 10px;color:var(--text-secondary);margin-top:6px;}
+.why b{color:#fb380b;}
+.sec-head{font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#fb380b;margin:0 0 10px;}
+.tip-box{background:#fef2e4;border-radius:12px;padding:1rem 1.1rem;margin-top:1.5rem;border:1px solid #fbd9c8;}
+.tip-head{font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#fb380b;margin-bottom:8px;}
+.tip-list{list-style:none;}
+.tip-list li{font-size:12px;color:#5a3a28;padding:3px 0 3px 16px;position:relative;line-height:1.5;}
+.tip-list li::before{content:"→";position:absolute;left:0;color:#fb380b;font-size:11px;top:4px;}
+</style>
+
+<div class="w">
+  <h2 class="sr-only">Funny and unique meme-style post ideas for WykLive digital agency</h2>
+  <div class="tabs">
+    <button class="tab on" onclick="show('relatable')">Relatable memes</button>
+    <button class="tab" onclick="show('desi')">Desi flavour</button>
+    <button class="tab" onclick="show('roast')">Roast clients</button>
+    <button class="tab" onclick="show('unique')">Unique formats</button>
+  </div>
+
+  <!-- RELATABLE -->
+  <div id="relatable" class="sec on">
+    <p class="sec-head">Memes every agency founder feels deeply</p>
+
+    <div class="card">
+      <div class="card-top"><div class="num">1</div><div class="card-title">The "expectation vs reality" split</div></div>
+      <div class="fire">HIGHEST ENGAGEMENT FORMAT</div>
+      <div class="meme-box">
+        <div class="meme-top">What I thought starting an agency would be like:</div>
+        <div class="meme-bottom">"Clients lining up, big office, Ferrari"</div>
+      </div>
+      <div class="meme-box">
+        <div class="meme-top">What it's actually like (week 1):</div>
+        <div class="meme-bottom">"Refreshing inbox at 2AM. Still 0 replies."</div>
+      </div>
+      <div class="caption">"Nobody told me about this part. But I'm still here. WykLive day 7."</div>
+      <div class="tags">#agencylife #reallife #buildinpublic #relatable</div>
+      <div class="why"><b>Why it works:</b> every founder relates. Gets shares from other entrepreneurs.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top"><div class="num">2</div><div class="card-title">POV meme — two-panel graphic</div></div>
+      <div class="meme-box">
+        <div class="meme-top">POV: You're my ammi asking what I'm doing at 1AM</div>
+        <div class="meme-bottom">"Beta so ja. Kal uni hai."</div>
+      </div>
+      <div class="meme-box">
+        <div class="meme-top">Me building a client website:</div>
+        <div class="meme-bottom">"Ammi this IS my career."</div>
+      </div>
+      <div class="caption">"The duality of being a student founder in Pakistan. WykLive doesn't sleep."</div>
+      <div class="tags">#pakistanistartup #studentlife #agencyfounder #desi</div>
+      <div class="why"><b>Why it works:</b> super relatable to Pakistani youth. Huge share potential in desi circles.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top"><div class="num">3</div><div class="card-title">"Me vs the website I promised in 3 days"</div></div>
+      <div class="meme-box">
+        <div class="meme-top">Client: "Can you deliver in 3 days?"</div>
+        <div class="meme-bottom">Me: "Of course." (internally dying)</div>
+      </div>
+      <div class="caption">"Day 1: confident. Day 2: stressed. Day 3: delivered at 11:58 PM. That's WykLive."</div>
+      <div class="tags">#webdev #freelancer #deadlines #agencylife</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top"><div class="num">4</div><div class="card-title">The broke founder energy chart</div></div>
+      <div class="meme-box">
+        <div class="meme-top">My bank account: Rs. 200</div>
+        <div class="meme-bottom">My confidence in WykLive: 10,000%</div>
+      </div>
+      <div class="caption">"The gap between my current reality and my vision is where the work happens. Let's go."</div>
+      <div class="tags">#startuplife #broke #entrepreneur #wyklive</div>
+      <div class="why"><b>Why it works:</b> universally funny + honest. Comments will flood in.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top"><div class="num">5</div><div class="card-title">"Types of people who DM agencies"</div></div>
+      <div class="meme-box">
+        <div class="meme-top">Person 1: "How much for a website?"</div>
+        <div class="meme-bottom">Person 2: "Can you do it for free? For exposure?"</div>
+      </div>
+      <div class="caption">"Person 2 — with all due respect — exposure doesn't pay Netlify bills. WykLive."</div>
+      <div class="tags">#freelancerproblems #agencylife #clients #funny</div>
+    </div>
+  </div>
+
+  <!-- DESI -->
+  <div id="desi" class="sec">
+    <p class="sec-head">Pakistani / desi humour — maximum local reach</p>
+
+    <div class="card">
+      <div class="card-top"><div class="num">6</div><div class="card-title">Rishtedaar series — graphic with Urdu text</div></div>
+      <div class="fire">VIRAL FORMAT IN PAKISTAN</div>
+      <div class="meme-box">
+        <div class="meme-top">Rishtedaar: "Beta kya karta hai?"</div>
+        <div class="meme-bottom">Me: "Digital marketing agency chalata hoon."</div>
+      </div>
+      <div class="meme-box">
+        <div class="meme-top">Rishtedaar:</div>
+        <div class="meme-bottom">"Acha… government job nahi mili?"</div>
+      </div>
+      <div class="caption">"Nahi chachi. WykLive chal rahi hai. Inshallah soon you'll be asking for my rate card."</div>
+      <div class="tags">#pakistanmemes #desi #rishtedaar #agencyowner</div>
+      <div class="why"><b>Why it works:</b> every Pakistani youth has this exact conversation. Will get MASSIVE shares.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top"><div class="num">7</div><div class="card-title">"Abbu vs my startup" meme</div></div>
+      <div class="meme-box">
+        <div class="meme-top">Abbu: "Engineering padh, job le, settle ho ja"</div>
+        <div class="meme-bottom">Me: *quietly building WykLive at midnight*</div>
+      </div>
+      <div class="caption">"Abbu I love you. Also — wyklive.dev is live. Also — I'm not stopping."</div>
+      <div class="tags">#desiparents #pakistan #youngentrepreneur #agencylife</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top"><div class="num">8</div><div class="card-title">Bijli gone meme — very Pakistani</div></div>
+      <div class="meme-box">
+        <div class="meme-top">LESCO at 11 PM when I have a deadline:</div>
+        <div class="meme-bottom">*load shedding starts*</div>
+      </div>
+      <div class="meme-box">
+        <div class="meme-top">Me with my UPS, mobile data, and sheer will:</div>
+        <div class="meme-bottom">"WykLive doesn't stop for LESCO."</div>
+      </div>
+      <div class="caption">"Pakistani entrepreneur speedrun. We build despite everything."</div>
+      <div class="tags">#loadshedding #lesco #pakistan #entrepreneur #hustle</div>
+      <div class="why"><b>Why it works:</b> hyper-local. Every Pakistani will tag someone immediately.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top"><div class="num">9</div><div class="card-title">Chai break productivity meme</div></div>
+      <div class="meme-box">
+        <div class="meme-top">Western founders: "I run on coffee and venture capital"</div>
+        <div class="meme-bottom">WykLive: "I run on chai and pure stubbornness"</div>
+      </div>
+      <div class="caption">"No Silicon Valley money. Just Karachi ambition and a strong cup of chai."</div>
+      <div class="tags">#chai #pakistan #startup #desifounder</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top"><div class="num">10</div><div class="card-title">"Local business uncle" series</div></div>
+      <div class="meme-box">
+        <div class="meme-top">Local shop uncle: "Social media? Meri dukaan 30 saal se chal rahi hai bina iske"</div>
+        <div class="meme-bottom">Also uncle: *loses customers to competitor who has Instagram*</div>
+      </div>
+      <div class="caption">"Uncle jee — with respect — WykLive can fix this. DM karo."</div>
+      <div class="tags">#localbusiness #pakistan #digitalmarketing #funny</div>
+      <div class="why"><b>Why it works:</b> targets your exact client while being funny. They'll comment and DM.</div>
+    </div>
+  </div>
+
+  <!-- ROAST -->
+  <div id="roast" class="sec">
+    <p class="sec-head">Roast content — funny but gets clients in comments</p>
+
+    <div class="card">
+      <div class="card-top"><div class="num">11</div><div class="card-title">"Website sins" roast graphic</div></div>
+      <div class="fire">GETS BUSINESS OWNERS TO TAG EACH OTHER</div>
+      <div class="meme-box">
+        <div class="meme-top">Websites that need WykLive URGENTLY:</div>
+        <div class="meme-bottom">• Still says "Under Construction" since 2018<br>• Font is Comic Sans. Yes, really.<br>• Homepage takes 47 seconds to load<br>• Copyright says © 2014</div>
+      </div>
+      <div class="caption">"If you recognise your website here — DM us. We won't judge. We'll just fix it."</div>
+      <div class="tags">#websitedesign #webdev #funny #digitalmarketing</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top"><div class="num">12</div><div class="card-title">"Bad Instagram bio" roast</div></div>
+      <div class="meme-box">
+        <div class="meme-top">Business Instagram bios that hurt my soul:</div>
+        <div class="meme-bottom">• "Welcome to our page!" (and nothing else)<br>• 📍Karachi 🛒Shop 📞Call us (no number)<br>• Last post: March 2022</div>
+      </div>
+      <div class="caption">"Your bio is your first impression. Make it count. WykLive fixes this in 10 minutes."</div>
+      <div class="tags">#instagram #socialmedia #marketingtips #roast</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top"><div class="num">13</div><div class="card-title">"How businesses find customers in 2025" meme</div></div>
+      <div class="meme-box">
+        <div class="meme-top">2005: Word of mouth</div>
+        <div class="meme-bottom">2025: Also word of mouth... but make it digital</div>
+      </div>
+      <div class="meme-box">
+        <div class="meme-top">Also 2025 Pakistani businesses:</div>
+        <div class="meme-bottom">"Hum ko online nahi aana. Sab rishtedaar hain."</div>
+      </div>
+      <div class="caption">"Your competitors are online. Your customers are online. What are you waiting for?"</div>
+      <div class="tags">#localbusiness #digitalmarketing #pakistan #2025</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top"><div class="num">14</div><div class="card-title">"Free logo from nephew" roast</div></div>
+      <div class="meme-box">
+        <div class="meme-top">Business owner: "My nephew made our logo in MS Paint for free"</div>
+        <div class="meme-bottom">Their brand: 💀</div>
+      </div>
+      <div class="caption">"We love nepotism. But your brand deserves better. WykLive logos start from Rs. X."</div>
+      <div class="tags">#branding #logo #design #funny #pakistan</div>
+      <div class="why"><b>Why it works:</b> every Pakistani business has this story. Instant recognition = instant share.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top"><div class="num">15</div><div class="card-title">"Meta Ads budget" roast</div></div>
+      <div class="meme-box">
+        <div class="meme-top">Business owner running ads with Rs. 50/day:</div>
+        <div class="meme-bottom">"Why are my ads not working???"</div>
+      </div>
+      <div class="meme-box">
+        <div class="meme-top">Also them: targeting "Everyone in Pakistan"</div>
+        <div class="meme-bottom">with a blurry product photo from 2019</div>
+      </div>
+      <div class="caption">"3 reasons your Meta Ads fail — and none of them are Facebook's fault. DM 'ADS' to fix."</div>
+      <div class="tags">#metaads #facebookads #digitalmarketing #funny</div>
+    </div>
+  </div>
+
+  <!-- UNIQUE FORMATS -->
+  <div id="unique" class="sec">
+    <p class="sec-head">Formats nobody else in your niche is doing</p>
+
+    <div class="card">
+      <div class="card-top"><div class="num">16</div><div class="card-title">"Rate your business" scorecard post</div></div>
+      <div class="fire">COMMENT BAIT — EVERYONE PARTICIPATES</div>
+      <div class="meme-box">
+        <div class="meme-top">Rate your business online presence:</div>
+        <div class="meme-bottom">
+          Website exists = +10pts<br>
+          Website loads fast = +20pts<br>
+          Active Instagram = +15pts<br>
+          Running ads = +25pts<br>
+          Google Business set up = +20pts<br>
+          Total possible: 90pts
+        </div>
+      </div>
+      <div class="caption">"Drop your score in the comments. Under 30? DM WykLive immediately."</div>
+      <div class="tags">#scorecard #localbusiness #digitalmarketing #poll</div>
+      <div class="why"><b>Why it works:</b> comments explode. Every business owner wants to share their score.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top"><div class="num">17</div><div class="card-title">"Before WykLive / After WykLive" — imaginary client</div></div>
+      <div class="meme-box">
+        <div class="meme-top">Dentist clinic BEFORE WykLive:</div>
+        <div class="meme-bottom">No website. 0 Google reviews. Patients: only your khala's friends.</div>
+      </div>
+      <div class="meme-box">
+        <div class="meme-top">Dentist clinic AFTER WykLive:</div>
+        <div class="meme-bottom">Website live. 47 monthly leads. Fully booked. Khala is jealous.</div>
+      </div>
+      <div class="caption">"We don't have this client yet. But we will. Is this your clinic? DM us."</div>
+      <div class="tags">#dentist #localmarketing #wyklive #imagining</div>
+      <div class="why"><b>Why it works:</b> honest + funny. "We don't have this client yet" disarms people instantly.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top"><div class="num">18</div><div class="card-title">"Agency founder red flags" self-roast</div></div>
+      <div class="meme-box">
+        <div class="meme-top">Red flags I have as a new agency founder:</div>
+        <div class="meme-bottom">
+          • Check phone 40x/day for client DMs<br>
+          • Have priced my services 6 different times this week<br>
+          • Told ammi I'm "working" (scrolling competitors)<br>
+          • Portfolio has 0 clients but says "results-driven"
+        </div>
+      </div>
+      <div class="caption">"Fully self-aware. Still not stopping. WykLive is happening."</div>
+      <div class="tags">#selfreflection #agencyfounder #honesty #funny #wyklive</div>
+      <div class="why"><b>Why it works:</b> self-roast is the most shareable content on the internet. People love honesty.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top"><div class="num">19</div><div class="card-title">"What I say vs what I mean" — client edition</div></div>
+      <div class="meme-box">
+        <div class="meme-top">Client: "Can you make it pop more?"</div>
+        <div class="meme-bottom">What I say: "Of course, I'll revise it!" What I mean: "...pop HOW exactly???"</div>
+      </div>
+      <div class="meme-box">
+        <div class="meme-top">Client: "Make it more professional but fun"</div>
+        <div class="meme-bottom">What I do: stare at screen for 40 minutes</div>
+      </div>
+      <div class="caption">"Every designer / developer ever. Tag a client who does this."</div>
+      <div class="tags">#clientlife #webdesign #designer #relatable</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top"><div class="num">20</div><div class="card-title">"Pakistani startup ecosystem" honest map</div></div>
+      <div class="meme-box">
+        <div class="meme-top">Pakistani startup resources:</div>
+        <div class="meme-bottom">
+          Funding: good luck bro<br>
+          Internet speed: 😭<br>
+          Load shedding: always<br>
+          Hustle: absolutely unmatched<br>
+          Chai: unlimited fuel
+        </div>
+      </div>
+      <div class="caption">"We build despite everything. That's the Pakistani founder energy. WykLive is proof."</div>
+      <div class="tags">#pakistanstartup #tech #entrepreneur #desi #wyklive</div>
+      <div class="why"><b>Why it works:</b> pride + humour combo. Gets shared across every Pakistani tech group.</div>
+    </div>
+
+    <div class="tip-box">
+      <div class="tip-head">How to make meme posts in Canva</div>
+      <ul class="tip-list">
+        <li>Use the two-panel layout — dark top half (#1a1a1a) + orange bottom (#fb380b) or cream (#fef2e4)</li>
+        <li>Bebas Neue for the "setup" line, Inter Bold for the punchline — size contrast is everything</li>
+        <li>Always end with your brand handle or wyklive.dev in small text bottom right</li>
+        <li>Add a thin orange (#fb380b) top border bar — instantly makes it look branded</li>
+        <li>Keep the meme text SHORT — if it doesn't fit in 2 lines, cut it</li>
+        <li>Post memes at 9–11 PM PKT — that's peak scroll time in Pakistan</li>
+      </ul>
+    </div>
+  </div>
+</div>
+<script>
+function show(id){
+  document.querySelectorAll('.sec').forEach(s=>s.classList.remove('on'));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('on'));
+  document.getElementById(id).classList.add('on');
+  event.target.classList.add('on');
+}
+</script>
