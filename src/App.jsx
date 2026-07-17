@@ -9,6 +9,14 @@ import Testimonials from './components/Testimonials';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import WhatsAppButton from './components/WhatsAppButton';
+import {
+  CapabilitiesExpansion,
+  PortfolioExpansion,
+  AboutExpansion,
+  BlogExpansion,
+  TestimonialsExpansion,
+  ContactExpansion
+} from './components/PageSections';
 
 export default function App() {
   const [isDark, setIsDark] = useState(true);
@@ -59,13 +67,69 @@ export default function App() {
       />
 
       <main style={{ minHeight: 'calc(100vh - 180px)' }}>
-        {activeTab === 'home' && <Hero setActiveTab={setActiveTab} />}
-        {activeTab === 'services' && <Services setActiveTab={setActiveTab} />}
-        {activeTab === 'portfolio' && <Portfolio setActiveTab={setActiveTab} />}
-        {activeTab === 'about' && <About setActiveTab={setActiveTab} />}
-        {activeTab === 'blog' && <Blog />}
-        {activeTab === 'testimonials' && <Testimonials />}
-        {activeTab === 'contact' && <Contact />}
+        {activeTab === 'home' && (
+          <>
+            <Hero setActiveTab={setActiveTab} />
+            <Services setActiveTab={setActiveTab} />
+            <Portfolio setActiveTab={setActiveTab} />
+            <About setActiveTab={setActiveTab} />
+            <Testimonials />
+            <Contact />
+          </>
+        )}
+
+        {activeTab === 'services' && (
+          <>
+            <Services setActiveTab={setActiveTab} />
+            <CapabilitiesExpansion setActiveTab={setActiveTab} />
+            <Portfolio setActiveTab={setActiveTab} />
+            <Contact />
+          </>
+        )}
+
+        {activeTab === 'portfolio' && (
+          <>
+            <Portfolio setActiveTab={setActiveTab} />
+            <PortfolioExpansion setActiveTab={setActiveTab} />
+            <Testimonials />
+            <Contact />
+          </>
+        )}
+
+        {activeTab === 'about' && (
+          <>
+            <About setActiveTab={setActiveTab} />
+            <AboutExpansion setActiveTab={setActiveTab} />
+            <Blog />
+            <Contact />
+          </>
+        )}
+
+        {activeTab === 'blog' && (
+          <>
+            <Blog />
+            <BlogExpansion setActiveTab={setActiveTab} />
+            <Portfolio setActiveTab={setActiveTab} />
+            <Contact />
+          </>
+        )}
+
+        {activeTab === 'testimonials' && (
+          <>
+            <Testimonials />
+            <TestimonialsExpansion setActiveTab={setActiveTab} />
+            <Services setActiveTab={setActiveTab} />
+            <Contact />
+          </>
+        )}
+
+        {activeTab === 'contact' && (
+          <>
+            <Contact />
+            <ContactExpansion setActiveTab={setActiveTab} />
+            <Testimonials />
+          </>
+        )}
       </main>
 
       <Footer setActiveTab={setActiveTab} />
