@@ -321,6 +321,57 @@ a {
   color: #fff;
 }
 
+/* Standalone Blog Detail Page Typography & Layout */
+.article-body-standalone h2 {
+  font-size: 1.85rem;
+  font-weight: 800;
+  margin: 2.5rem 0 1rem 0;
+  color: var(--text-main);
+  letter-spacing: -0.01em;
+}
+
+.article-body-standalone p {
+  color: var(--text-muted);
+  font-size: 1.12rem;
+  line-height: 1.9;
+  margin-bottom: 1.6rem;
+}
+
+.article-body-standalone strong {
+  color: var(--text-main);
+  font-weight: 700;
+}
+
+.article-body-standalone ul {
+  margin-bottom: 1.8rem;
+  padding-left: 1.5rem;
+}
+
+.article-body-standalone li {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 0.75rem;
+}
+
+.article-body-standalone code {
+  background: var(--surface-color);
+  border: 1px solid var(--border-color);
+  padding: 0.2rem 0.45rem;
+  border-radius: 6px;
+  font-family: monospace;
+  font-size: 0.9em;
+  color: var(--primary);
+}
+
+.blog-card-thumb {
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.agency-card:hover .blog-card-thumb {
+  transform: scale(1.05);
+}
+
 /* ==========================================================
    ROCK-SOLID MOBILE RESPONSIVENESS (UI-UX Pro Max Standards)
    ========================================================== */

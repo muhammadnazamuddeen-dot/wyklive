@@ -5,6 +5,7 @@ import Services from './components/Services';
 import Portfolio from './components/Portfolio';
 import About from './components/About';
 import Blog from './components/Blog';
+import BlogDetail from './components/BlogDetail';
 import Testimonials from './components/Testimonials';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
@@ -21,6 +22,7 @@ import {
 export default function App() {
   const [isDark, setIsDark] = useState(true);
   const [activeTab, setActiveTab] = useState('home');
+  const [activeArticle, setActiveArticle] = useState(null);
 
   useEffect(() => {
     if (isDark) {
@@ -33,6 +35,13 @@ export default function App() {
   // Scroll to top cleanly when navigating to any single page
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
+  }, [activeTab]);
+
+  // Reset activeArticle if user leaves blog-detail
+  useEffect(() => {
+    if (activeTab !== 'blog-detail') {
+      setActiveArticle(null);
+    }
   }, [activeTab]);
 
   // Clean, subtle scroll reveal observer across the active page
@@ -107,9 +116,25 @@ export default function App() {
 
         {activeTab === 'blog' && (
           <>
-            <Blog />
+            <Blog onArticleClick={(art) => {
+              setActiveArticle(art);
+              setActiveTab('blog-detail');
+            }} />
             <BlogExpansion setActiveTab={setActiveTab} />
             <Portfolio setActiveTab={setActiveTab} />
+            <Contact />
+          </>
+        )}
+
+        {activeTab === 'blog-detail' && activeArticle && (
+          <>
+            <BlogDetail 
+              article={activeArticle} 
+              onBack={() => {
+                setActiveTab('blog');
+                setActiveArticle(null);
+              }} 
+            />
             <Contact />
           </>
         )}
