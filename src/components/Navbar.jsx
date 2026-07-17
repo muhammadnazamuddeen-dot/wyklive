@@ -31,7 +31,6 @@ export default function Navbar({ activeTab, setActiveTab }) {
     { id: 'services', label: 'Capabilities' },
     { id: 'portfolio', label: 'Selected Work' },
     { id: 'about', label: 'Leadership & HQ' },
-    { id: 'blog', label: 'Insights' },
     { id: 'testimonials', label: 'Impact' }
   ];
 
