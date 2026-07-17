@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Mail, Phone, MapPin, Send, MessageSquare, Clock } from 'lucide-react';
+import { Mail, Phone, MapPin, Send, MessageSquare, Clock, ShieldAlert } from 'lucide-react';
 import { siteData } from '../data/siteData';
 
 export default function Contact() {
@@ -10,15 +10,106 @@ export default function Contact() {
     service: 'Web Design & Development',
     message: ''
   });
+
+  const [honeypot, setHoneypot] = useState('');
+  const [errors, setErrors] = useState({
+    name: '',
+    email: '',
+    phone: '',
+    message: ''
+  });
+
   const [status, setStatus] = useState({ submitted: false, loading: false });
 
+  // Escape HTML inputs to prevent XSS attacks
+  const sanitizeInput = (text) => {
+    return text
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#039;");
+  };
+
   const handleChange = (e) => {
-    setFormData({ ...formData, [e.target.name]: e.target.value });
+    const { name, value } = e.target;
+    setFormData({ ...formData, [name]: value });
+
+    // Clear validation error on type
+    if (errors[name]) {
+      setErrors({ ...errors, [name]: '' });
+    }
+  };
+
+  // Form Validation Logic
+  const validateForm = () => {
+    let isValid = true;
+    const tempErrors = { name: '', email: '', phone: '', message: '' };
+
+    // Name check: only letters and spaces, min 3 chars
+    const nameRegex = /^[a-zA-Z\s]{3,50}$/;
+    if (!formData.name.trim()) {
+      tempErrors.name = 'Full name is required';
+      isValid = false;
+    } else if (!nameRegex.test(formData.name.trim())) {
+      tempErrors.name = 'Name must be 3-50 letters only (no numbers/special characters)';
+      isValid = false;
+    }
+
+    // Email check
+    const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+    if (!formData.email.trim()) {
+      tempErrors.email = 'Email address is required';
+      isValid = false;
+    } else if (!emailRegex.test(formData.email.trim())) {
+      tempErrors.email = 'Please enter a valid business email address';
+      isValid = false;
+    }
+
+    // Phone check
+    const phoneRegex = /^[\+]?[0-9\s\-]{7,18}$/;
+    if (!formData.phone.trim()) {
+      tempErrors.phone = 'Phone number is required';
+      isValid = false;
+    } else if (!phoneRegex.test(formData.phone.trim())) {
+      tempErrors.phone = 'Please enter a valid phone number (digits, spaces, or dashes only)';
+      isValid = false;
+    }
+
+    // Message check: minimum 15 characters
+    if (!formData.message.trim()) {
+      tempErrors.message = 'Project details are required';
+      isValid = false;
+    } else if (formData.message.trim().length < 15) {
+      tempErrors.message = 'Please provide a bit more detail (minimum 15 characters)';
+      isValid = false;
+    }
+
+    setErrors(tempErrors);
+    return isValid;
   };
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+
+    // Spam prevention honeypot trigger
+    if (honeypot) {
+      console.warn("Spam submission blocked via honeypot.");
+      setStatus({ submitted: true, loading: false }); // Show fake success to bot
+      return;
+    }
+
+    if (!validateForm()) {
+      return;
+    }
+
     setStatus({ submitted: false, loading: true });
+
+    // Sanitize values to mitigate payload injection risk
+    const cleanName = sanitizeInput(formData.name.trim());
+    const cleanEmail = sanitizeInput(formData.email.trim());
+    const cleanPhone = sanitizeInput(formData.phone.trim());
+    const cleanMessage = sanitizeInput(formData.message.trim());
 
     try {
       const response = await fetch("https://api.web3forms.com/submit", {
@@ -29,12 +120,12 @@ export default function Contact() {
         },
         body: JSON.stringify({
           access_key: "07bbe468-d38e-4154-99c2-d2a39a01a960",
-          name: formData.name,
-          email: formData.email,
-          phone: formData.phone,
+          name: cleanName,
+          email: cleanEmail,
+          phone: cleanPhone,
           service: formData.service,
-          message: formData.message,
-          subject: `🚀 New Project Inquiry from ${formData.name} - ${formData.service}`,
+          message: cleanMessage,
+          subject: `🚀 Secure Project Brief from ${cleanName} - ${formData.service}`,
           from_name: "Wyklive Agency Brief"
         })
       });
@@ -148,7 +239,7 @@ export default function Contact() {
                 <div style={{ width: '56px', height: '56px', borderRadius: '50%', background: 'var(--primary)', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 1.25rem auto' }}>
                   <Send size={26} />
                 </div>
-                <h4 style={{ fontSize: '1.5rem', marginBottom: '0.5rem', color: 'var(--text-main)' }}>Brief Received</h4>
+                <h4 style={{ fontSize: '1.5rem', marginBottom: '0.5rem', color: 'var(--text-main)' }}>Brief Received Successfully</h4>
                 <p style={{ color: 'var(--text-muted)', fontSize: '0.98rem', maxWidth: '380px', margin: '0 auto 1.8rem auto' }}>
                   Thank you for reaching out. CEO Muhammad Nazam Ud deen or our senior strategist will contact you shortly.
                 </p>
@@ -162,70 +253,107 @@ export default function Contact() {
               </div>
             ) : (
               <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '1.4rem' }}>
+                
+                {/* Honeypot hidden input for spam bots */}
+                <input 
+                  type="text" 
+                  name="user_middlename"
+                  value={honeypot} 
+                  onChange={(e) => setHoneypot(e.target.value)} 
+                  style={{ display: 'none' }} 
+                  autoComplete="off" 
+                  tabIndex="-1"
+                />
+
                 <div>
-                  <label style={{ display: 'block', fontSize: '0.88rem', fontWeight: 600, marginBottom: '0.45rem', color: 'var(--text-main)' }}>
+                  <label htmlFor="name-input" style={{ display: 'block', fontSize: '0.88rem', fontWeight: 600, marginBottom: '0.45rem', color: 'var(--text-main)' }}>
                     Your Full Name *
                   </label>
                   <input
+                    id="name-input"
                     type="text"
                     name="name"
                     value={formData.name}
                     onChange={handleChange}
                     required
+                    maxLength={50}
                     placeholder="e.g. Muhammad Nazam"
                     style={{
                       width: '100%', padding: '0.85rem 1.1rem', borderRadius: '8px',
-                      background: 'var(--bg-color)', border: '1px solid var(--border-color)',
+                      background: 'var(--bg-color)', border: errors.name ? '1px solid var(--primary)' : '1px solid var(--border-color)',
                       color: 'var(--text-main)', fontSize: '0.96rem', outline: 'none', transition: 'border-color 0.15s ease'
                     }}
                   />
+                  {errors.name && (
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.3rem', marginTop: '0.4rem', color: 'var(--primary)' }}>
+                      <ShieldAlert size={14} />
+                      <span style={{ fontSize: '0.82rem', fontWeight: 500 }}>{errors.name}</span>
+                    </div>
+                  )}
                 </div>
 
                 <div className="grid-2" style={{ gap: '1.25rem' }}>
                   <div>
-                    <label style={{ display: 'block', fontSize: '0.88rem', fontWeight: 600, marginBottom: '0.45rem', color: 'var(--text-main)' }}>
+                    <label htmlFor="email-input" style={{ display: 'block', fontSize: '0.88rem', fontWeight: 600, marginBottom: '0.45rem', color: 'var(--text-main)' }}>
                       Email Address *
                     </label>
                     <input
+                      id="email-input"
                       type="email"
                       name="email"
                       value={formData.email}
                       onChange={handleChange}
                       required
+                      maxLength={80}
                       placeholder="nizam@wyklive.dev"
                       style={{
                         width: '100%', padding: '0.85rem 1.1rem', borderRadius: '8px',
-                        background: 'var(--bg-color)', border: '1px solid var(--border-color)',
+                        background: 'var(--bg-color)', border: errors.email ? '1px solid var(--primary)' : '1px solid var(--border-color)',
                         color: 'var(--text-main)', fontSize: '0.96rem', outline: 'none'
                       }}
                     />
+                    {errors.email && (
+                      <div style={{ display: 'flex', alignItems: 'center', gap: '0.3rem', marginTop: '0.4rem', color: 'var(--primary)' }}>
+                        <ShieldAlert size={14} />
+                        <span style={{ fontSize: '0.82rem', fontWeight: 500 }}>{errors.email}</span>
+                      </div>
+                    )}
                   </div>
 
                   <div>
-                    <label style={{ display: 'block', fontSize: '0.88rem', fontWeight: 600, marginBottom: '0.45rem', color: 'var(--text-main)' }}>
+                    <label htmlFor="phone-input" style={{ display: 'block', fontSize: '0.88rem', fontWeight: 600, marginBottom: '0.45rem', color: 'var(--text-main)' }}>
                       Phone / WhatsApp *
                     </label>
                     <input
+                      id="phone-input"
                       type="tel"
                       name="phone"
                       value={formData.phone}
                       onChange={handleChange}
                       required
+                      maxLength={20}
                       placeholder="+92 315 7188060"
                       style={{
                         width: '100%', padding: '0.85rem 1.1rem', borderRadius: '8px',
-                        background: 'var(--bg-color)', border: '1px solid var(--border-color)',
+                        background: 'var(--bg-color)', border: errors.phone ? '1px solid var(--primary)' : '1px solid var(--border-color)',
                         color: 'var(--text-main)', fontSize: '0.96rem', outline: 'none'
                       }}
                     />
+                    {errors.phone && (
+                      <div style={{ display: 'flex', alignItems: 'center', gap: '0.3rem', marginTop: '0.4rem', color: 'var(--primary)' }}>
+                        <ShieldAlert size={14} />
+                        <span style={{ fontSize: '0.82rem', fontWeight: 500 }}>{errors.phone}</span>
+                      </div>
+                    )}
                   </div>
                 </div>
 
                 <div>
-                  <label style={{ display: 'block', fontSize: '0.88rem', fontWeight: 600, marginBottom: '0.45rem', color: 'var(--text-main)' }}>
+                  <label htmlFor="service-select" style={{ display: 'block', fontSize: '0.88rem', fontWeight: 600, marginBottom: '0.45rem', color: 'var(--text-main)' }}>
                     Primary Capability Needed
                   </label>
                   <select
+                    id="service-select"
                     name="service"
                     value={formData.service}
                     onChange={handleChange}
@@ -244,22 +372,30 @@ export default function Contact() {
                 </div>
 
                 <div>
-                  <label style={{ display: 'block', fontSize: '0.88rem', fontWeight: 600, marginBottom: '0.45rem', color: 'var(--text-main)' }}>
+                  <label htmlFor="message-textarea" style={{ display: 'block', fontSize: '0.88rem', fontWeight: 600, marginBottom: '0.45rem', color: 'var(--text-main)' }}>
                     Project Details & Goals *
                   </label>
                   <textarea
+                    id="message-textarea"
                     name="message"
                     value={formData.message}
                     onChange={handleChange}
                     required
+                    maxLength={1000}
                     rows={4}
                     placeholder="Tell us about your timeline, current challenge, and expected outcomes..."
                     style={{
                       width: '100%', padding: '0.85rem 1.1rem', borderRadius: '8px',
-                      background: 'var(--bg-color)', border: '1px solid var(--border-color)',
+                      background: 'var(--bg-color)', border: errors.message ? '1px solid var(--primary)' : '1px solid var(--border-color)',
                       color: 'var(--text-main)', fontSize: '0.96rem', outline: 'none', resize: 'vertical'
                     }}
                   />
+                  {errors.message && (
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.3rem', marginTop: '0.4rem', color: 'var(--primary)' }}>
+                      <ShieldAlert size={14} />
+                      <span style={{ fontSize: '0.82rem', fontWeight: 500 }}>{errors.message}</span>
+                    </div>
+                  )}
                 </div>
 
                 <button
