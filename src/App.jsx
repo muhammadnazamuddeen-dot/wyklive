@@ -22,19 +22,12 @@ export default function App() {
     }
   }, [isDark]);
 
-  // Handle scrolling when activeTab changes
+  // Scroll to top cleanly when navigating to any single page
   useEffect(() => {
-    if (activeTab === 'home') {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    } else {
-      const element = document.getElementById(activeTab);
-      if (element) {
-        element.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }
-    }
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   }, [activeTab]);
 
-  // Clean, subtle scroll reveal observer across the entire site
+  // Clean, subtle scroll reveal observer across the active page
   useEffect(() => {
     const targets = document.querySelectorAll('.section-header, .agency-card, .hero-left-content, .coasters-container');
     targets.forEach(t => t.classList.add('reveal-on-scroll'));
@@ -43,7 +36,6 @@ export default function App() {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
           entry.target.classList.add('is-revealed');
-          // Once revealed, unobserve for clean performance without re-triggering on scroll up
           observer.unobserve(entry.target);
         }
       });
@@ -66,14 +58,14 @@ export default function App() {
         setActiveTab={setActiveTab} 
       />
 
-      <main>
-        <Hero setActiveTab={setActiveTab} />
-        <Services setActiveTab={setActiveTab} />
-        <Portfolio setActiveTab={setActiveTab} />
-        <About setActiveTab={setActiveTab} />
-        <Blog />
-        <Testimonials />
-        <Contact />
+      <main style={{ minHeight: 'calc(100vh - 180px)' }}>
+        {activeTab === 'home' && <Hero setActiveTab={setActiveTab} />}
+        {activeTab === 'services' && <Services setActiveTab={setActiveTab} />}
+        {activeTab === 'portfolio' && <Portfolio setActiveTab={setActiveTab} />}
+        {activeTab === 'about' && <About setActiveTab={setActiveTab} />}
+        {activeTab === 'blog' && <Blog />}
+        {activeTab === 'testimonials' && <Testimonials />}
+        {activeTab === 'contact' && <Contact />}
       </main>
 
       <Footer setActiveTab={setActiveTab} />

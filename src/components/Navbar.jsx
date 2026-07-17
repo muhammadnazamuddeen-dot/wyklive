@@ -86,16 +86,6 @@ export default function Navbar({ activeTab, setActiveTab }) {
               }}
               className="header-logo-img"
             />
-            <span style={{
-              position: 'absolute',
-              bottom: 0,
-              right: 0,
-              width: '10px',
-              height: '10px',
-              background: '#22c55e',
-              border: '2px solid var(--bg-color)',
-              borderRadius: '50%'
-            }} title="Agency Online & Active" />
           </div>
           <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start' }}>
             <span style={{ fontSize: '1.45rem', fontWeight: 800, color: 'var(--text-main)', letterSpacing: '-0.04em', lineHeight: 1 }}>
