@@ -4,6 +4,7 @@ import Hero from './components/Hero';
 import Services from './components/Services';
 import Portfolio from './components/Portfolio';
 import About from './components/About';
+import Blog from './components/Blog';
 import Testimonials from './components/Testimonials';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
@@ -12,6 +13,7 @@ import {
   CapabilitiesExpansion,
   PortfolioExpansion,
   AboutExpansion,
+  BlogExpansion,
   TestimonialsExpansion,
   ContactExpansion
 } from './components/PageSections';
@@ -99,6 +101,15 @@ export default function App() {
             <About setActiveTab={setActiveTab} />
             <AboutExpansion setActiveTab={setActiveTab} />
             <Testimonials />
+            <Contact />
+          </>
+        )}
+
+        {activeTab === 'blog' && (
+          <>
+            <Blog />
+            <BlogExpansion setActiveTab={setActiveTab} />
+            <Portfolio setActiveTab={setActiveTab} />
             <Contact />
           </>
         )}

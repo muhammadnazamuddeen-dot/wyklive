@@ -44,13 +44,13 @@ export default function Footer({ setActiveTab }) {
               Navigation
             </h4>
             <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '0.85rem' }}>
-              {['home', 'services', 'portfolio', 'about', 'contact'].map((tab) => (
+              {['home', 'services', 'portfolio', 'about', 'blog', 'contact'].map((tab) => (
                 <li key={tab}>
                   <button
                     onClick={() => { setActiveTab(tab); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
                     style={{ background: 'none', border: 'none', color: 'var(--text-muted)', fontSize: '0.94rem', textTransform: 'capitalize', transition: 'color 0.15s ease', cursor: 'pointer', padding: '0.2rem 0' }}
                   >
-                    {tab === 'portfolio' ? 'Case Studies' : tab === 'about' ? 'Leadership & HQ' : tab}
+                    {tab === 'portfolio' ? 'Case Studies' : tab === 'about' ? 'Leadership & HQ' : tab === 'blog' ? 'Insights' : tab}
                   </button>
                 </li>
               ))}
