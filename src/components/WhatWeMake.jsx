@@ -25,7 +25,7 @@ const items = [
 
 export default function WhatWeMake() {
   return (
-    <section className="section" id="what-we-make">
+    <section className="section section-cream" id="what-we-make">
       <div className="container">
         <div className="section-header">
           <div className="minimal-badge">What We Make</div>

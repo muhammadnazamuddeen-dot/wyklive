@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
 
 :root {
   /* Exact Wyklive Brand Palette extracted from logo.png (#fb380b and #fef2e4) */
@@ -62,12 +62,25 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1, h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  color: var(--text-main);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: 0;
+}
+
+h3, h4, h5, h6 {
   font-family: 'Plus Jakarta Sans', sans-serif;
   color: var(--text-main);
   font-weight: 700;
   line-height: 1.25;
   letter-spacing: -0.025em;
+}
+
+/* Editorial section: cream background, used to alternate sections */
+.section-cream {
+  background: var(--cream-accent);
 }
 
 a {
@@ -114,21 +127,29 @@ a {
   line-height: 1.7;
 }
 
-/* Minimal Badge */
+/* Editorial eyebrow label — plain small caps with an orange rule, no pill */
 .minimal-badge {
   display: inline-flex;
   align-items: center;
-  gap: 0.45rem;
-  padding: 0.4rem 0.9rem;
-  background-color: var(--primary-subtle);
-  border: 1px solid var(--primary-border);
+  gap: 0.75rem;
+  padding: 0;
+  background: none;
+  border: none;
   color: var(--primary);
-  border-radius: 9999px;
+  border-radius: 0;
   font-size: 0.8rem;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.18em;
   margin-bottom: 1.2rem;
+}
+
+.minimal-badge::before {
+  content: '';
+  display: inline-block;
+  width: 32px;
+  height: 2px;
+  background: var(--primary);
 }
 
 /* Buttons - Clean, accessible, zero bounce/float */
@@ -176,9 +197,9 @@ a {
 
 /* Agency Card Structure - Simple, Clean, Solid Border */
 .agency-card {
-  background: var(--surface-color);
+  background: var(--bg-color);
   border: 1px solid var(--border-color);
-  border-radius: var(--radius-lg);
+  border-radius: 4px;
   padding: 2.2rem;
   transition: border-color var(--transition-fast), background-color var(--transition-fast);
 }
@@ -374,7 +395,7 @@ a {
 }
 
 /* ==========================================================
-   ROCK-SOLID MOBILE RESPONSIVENESS (UI-UX Pro Max Standards)
+   MOBILE RESPONSIVENESS
    ========================================================== */
 @media (max-width: 992px) {
   .grid-3, .grid-4 {

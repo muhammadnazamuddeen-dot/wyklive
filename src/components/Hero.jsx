@@ -1,139 +1,143 @@
 import React from 'react';
-import { ArrowRight, MapPin, CheckCircle2 } from 'lucide-react';
-import heroImg from '../assets/hero.png';
+
+const HERO_PHOTO =
+  'https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=1400&q=80';
+
+const miniServices = [
+  { title: 'Web Design', desc: 'Custom websites built for conversion' },
+  { title: 'Web Development', desc: 'Modern, fast, responsive builds' },
+  { title: 'Brand Identity', desc: 'Logos, visuals, and brand systems' },
+  { title: 'SEO & Growth', desc: 'Visibility that brings qualified leads' },
+];
 
 export default function Hero({ setActiveTab }) {
-  const goToWhatWeMake = () => {
-    setActiveTab('home');
-    setTimeout(() => {
-      document.getElementById('what-we-make')?.scrollIntoView({ behavior: 'smooth' });
-    }, 100);
-  };
-
   return (
-    <section className="section hero-section" style={{ paddingTop: '5rem', paddingBottom: '5rem' }}>
-      <div className="container">
-        <div className="hero-split-grid">
-          <div className="hero-left-content">
-            <div className="minimal-badge" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.6rem', padding: '0.45rem 1.1rem', background: 'var(--surface-color)', border: '1px solid var(--primary-border)', marginBottom: '2rem' }}>
-              <span style={{ width: '8px', height: '8px', borderRadius: '50%', background: 'var(--primary)', display: 'inline-block' }} />
-              <span style={{ fontWeight: 700, letterSpacing: '0.04em', fontSize: '0.82rem' }}>Web design, logo and marketing — Gujrat, Pakistan</span>
+    <section className="editorial-hero">
+      <div className="editorial-hero-left hero-left-content">
+        <h1 className="editorial-hero-heading">
+          We build websites that bring you customers.
+        </h1>
+
+        <div className="editorial-rule" />
+
+        <p className="editorial-hero-sub">
+          Strategy. Design. Development. Delivered with precision and care.
+        </p>
+
+        <div className="editorial-mini-services">
+          {miniServices.map((s) => (
+            <div key={s.title} className="editorial-mini-service">
+              <h3>{s.title}</h3>
+              <p>{s.desc}</p>
             </div>
-
-            <h1
-              className="hero-heading"
-              style={{
-                fontSize: 'clamp(2.6rem, 5.5vw, 4.4rem)',
-                fontWeight: 800,
-                letterSpacing: '-0.045em',
-                lineHeight: 1.12,
-                color: 'var(--text-main)',
-                marginBottom: '1.5rem'
-              }}
-            >
-              We build websites <br />
-              <span style={{ color: 'var(--primary)' }}>
-                that bring you customers.
-              </span>
-            </h1>
-
-            <p
-              className="hero-subtitle"
-              style={{
-                fontSize: 'clamp(1.05rem, 1.8vw, 1.25rem)',
-                color: 'var(--text-muted)',
-                lineHeight: 1.7,
-                marginBottom: '2.5rem',
-                maxWidth: '580px'
-              }}
-            >
-              Website design, logo and social media marketing for small businesses in the US, UK and UAE.
-            </p>
-
-            <div className="hero-buttons" style={{ display: 'flex', alignItems: 'center', gap: '1rem', flexWrap: 'wrap', marginBottom: '2.5rem' }}>
-              <button
-                onClick={() => setActiveTab('contact')}
-                className="btn-primary"
-                style={{ padding: '1rem 2.4rem', fontSize: '1rem', borderRadius: '9999px', display: 'flex', alignItems: 'center', gap: '0.6rem' }}
-              >
-                <span>Book a Free Call</span>
-                <ArrowRight size={18} />
-              </button>
-
-              <button
-                onClick={goToWhatWeMake}
-                className="btn-secondary"
-                style={{ padding: '1rem 2.2rem', fontSize: '1rem', borderRadius: '9999px' }}
-              >
-                <span>See What We Make</span>
-              </button>
-            </div>
-
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem' }}>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.95rem', fontWeight: 600, color: 'var(--text-main)' }}>
-                <CheckCircle2 size={18} color="var(--primary)" />
-                <span>Fast, mobile-friendly websites</span>
-              </div>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.95rem', fontWeight: 600, color: 'var(--text-main)' }}>
-                <CheckCircle2 size={18} color="var(--primary)" />
-                <span>Clear price before we start</span>
-              </div>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.95rem', fontWeight: 600, color: 'var(--text-main)' }}>
-                <MapPin size={18} color="var(--primary)" />
-                <span>Based in Gujrat, working worldwide</span>
-              </div>
-            </div>
-          </div>
-
-          <div>
-            <div style={{ borderRadius: '20px', overflow: 'hidden', border: '1px solid var(--border-color)', background: 'var(--surface-color)' }}>
-              <img
-                src={heroImg}
-                alt="A website designed by Wyklive"
-                style={{ width: '100%', height: 'auto', display: 'block' }}
-              />
-            </div>
-            <p style={{ marginTop: '1rem', fontSize: '0.9rem', color: 'var(--text-dim)', textAlign: 'center' }}>
-              Clean design, made for your business.
-            </p>
-          </div>
+          ))}
         </div>
+
+        <button
+          onClick={() => setActiveTab('contact')}
+          className="btn-primary editorial-hero-btn"
+        >
+          <span>Let&rsquo;s Talk</span>
+        </button>
+      </div>
+
+      <div className="editorial-hero-right">
+        <img
+          src={HERO_PHOTO}
+          alt="A designer working on a website on a laptop"
+          className="editorial-hero-photo"
+        />
       </div>
 
       <style>{`
-        .hero-split-grid {
+        .editorial-hero {
           display: grid;
-          grid-template-columns: 1.1fr 0.9fr;
-          gap: 4rem;
-          align-items: center;
+          grid-template-columns: 1fr 1fr;
+          min-height: calc(100vh - 84px);
+          background: var(--cream-accent);
         }
-        .hero-left-content {
-          text-align: left;
+        .editorial-hero-left {
+          background: var(--cream-accent);
+          padding: 4.5rem 4rem 4rem 4.5rem;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+        }
+        .editorial-hero-heading {
+          font-family: 'Playfair Display', Georgia, serif;
+          font-weight: 600;
+          font-size: clamp(2.6rem, 4.6vw, 4.1rem);
+          line-height: 1.12;
+          color: var(--text-main);
+          margin-bottom: 1.6rem;
+        }
+        .editorial-rule {
+          width: 64px;
+          height: 2px;
+          background: var(--primary);
+          margin-bottom: 1.6rem;
+        }
+        .editorial-hero-sub {
+          font-size: clamp(1.05rem, 1.5vw, 1.25rem);
+          color: var(--text-main);
+          line-height: 1.6;
+          margin-bottom: 3rem;
+          max-width: 480px;
+        }
+        .editorial-mini-services {
+          display: grid;
+          grid-template-columns: repeat(4, 1fr);
+          gap: 1.25rem;
+          margin-bottom: 3rem;
+        }
+        .editorial-mini-service {
+          border-top: 2px solid var(--primary);
+          padding-top: 0.9rem;
+        }
+        .editorial-mini-service h3 {
+          font-size: 0.95rem;
+          margin-bottom: 0.4rem;
+        }
+        .editorial-mini-service p {
+          font-size: 0.82rem;
+          color: var(--text-muted);
+          line-height: 1.55;
+        }
+        .editorial-hero-btn {
+          align-self: flex-start;
+          border-radius: 4px;
+          padding: 1rem 2.6rem;
+          font-size: 1rem;
+        }
+        .editorial-hero-right {
+          border-left: 2px solid var(--primary);
+          min-height: 100%;
+        }
+        .editorial-hero-photo {
+          width: 100%;
+          height: 100%;
+          min-height: 560px;
+          object-fit: cover;
+          display: block;
         }
         @media (max-width: 992px) {
-          .hero-split-grid {
+          .editorial-hero {
             grid-template-columns: 1fr;
-            gap: 3rem;
+            min-height: 0;
           }
-          .hero-left-content {
-            text-align: center;
+          .editorial-hero-left {
+            padding: 3.5rem 1.5rem;
           }
-          .hero-buttons {
-            justify-content: center;
+          .editorial-mini-services {
+            grid-template-columns: repeat(2, 1fr);
           }
-        }
-        @media (max-width: 768px) {
-          .hero-section {
-            padding-top: 3rem !important;
-            padding-bottom: 3.5rem !important;
+          .editorial-hero-right {
+            border-left: none;
+            border-top: 2px solid var(--primary);
           }
-          .hero-heading {
-            font-size: clamp(2rem, 7vw, 3rem) !important;
-            line-height: 1.18 !important;
-          }
-          .hero-split-grid {
-            grid-template-columns: 1fr !important;
-            gap: 2.5rem !important;
+          .editorial-hero-photo {
+            min-height: 0;
+            height: 340px;
           }
         }
       `}</style>

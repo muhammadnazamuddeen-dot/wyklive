@@ -6,7 +6,7 @@ export default function About({ setActiveTab }) {
   const { ceo } = siteData;
 
   return (
-    <section className="section" id="about">
+    <section className="section section-cream" id="about">
       <div className="container">
         <div className="section-header">
           <div className="minimal-badge">About Wyklive</div>

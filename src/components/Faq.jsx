@@ -6,7 +6,7 @@ export default function Faq() {
   const [openFaq, setOpenFaq] = useState(0);
 
   return (
-    <section className="section" id="faq">
+    <section className="section section-cream" id="faq">
       <div className="container">
         <div className="section-header">
           <div className="minimal-badge">Questions</div>
