@@ -57,9 +57,9 @@ export default function Hero({ setActiveTab }) {
                   color: 'var(--text-main)'
                 }}
               >
-                We Are on a Mission to <br />
+                We build websites <br />
                 <span style={{ color: 'var(--primary)', position: 'relative', display: 'inline-block' }}>
-                  Transform Digital Experiences.
+                  that bring you customers.
                   
                   {/* Hand-Drawn Underline Swoop Vector Doodle */}
                   <svg 
