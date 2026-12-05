@@ -7,6 +7,20 @@ export default function BlogDetail({ article, onBack }) {
     window.scrollTo(0, 0);
   }, [article]);
 
+  // SEO: set page title and meta description from the post
+  useEffect(() => {
+    if (!article) return;
+    const prevTitle = document.title;
+    const meta = document.querySelector('meta[name="description"]');
+    const prevDesc = meta ? meta.getAttribute('content') : '';
+    document.title = `${article.title} | Wyklive`;
+    if (meta && article.excerpt) meta.setAttribute('content', article.excerpt);
+    return () => {
+      document.title = prevTitle;
+      if (meta) meta.setAttribute('content', prevDesc);
+    };
+  }, [article]);
+
   if (!article) return null;
 
   return (
