@@ -7,17 +7,21 @@ export default function BlogDetail({ article, onBack }) {
     window.scrollTo(0, 0);
   }, [article]);
 
-  // SEO: set page title and meta description from the post
+  // SEO: set page title, meta description and canonical URL from the post
   useEffect(() => {
     if (!article) return;
     const prevTitle = document.title;
     const meta = document.querySelector('meta[name="description"]');
     const prevDesc = meta ? meta.getAttribute('content') : '';
+    const canonical = document.querySelector('link[rel="canonical"]');
+    const prevCanon = canonical ? canonical.getAttribute('href') : '';
     document.title = `${article.title} | Wyklive`;
     if (meta && article.excerpt) meta.setAttribute('content', article.excerpt);
+    if (canonical && article.slug) canonical.setAttribute('href', `https://wyklive.dev/blog/${article.slug}`);
     return () => {
       document.title = prevTitle;
       if (meta) meta.setAttribute('content', prevDesc);
+      if (canonical) canonical.setAttribute('href', prevCanon);
     };
   }, [article]);
 
