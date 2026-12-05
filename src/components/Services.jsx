@@ -11,7 +11,7 @@ const iconMap = {
 
 export default function Services({ setActiveTab }) {
   return (
-    <section className="section" id="services">
+    <section className="section section-white" id="services">
       <div className="container">
         
         {/* Section Header */}
@@ -33,7 +33,7 @@ export default function Services({ setActiveTab }) {
                   {/* Service Icon & Number */}
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '2rem' }}>
                     <div style={{
-                      width: '56px', height: '56px', borderRadius: '12px',
+                      width: '56px', height: '56px', borderRadius: 0,
                       background: 'var(--primary-subtle)',
                       border: '1px solid var(--primary-border)',
                       display: 'flex', alignItems: 'center', justifyContent: 'center',

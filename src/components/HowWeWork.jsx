@@ -20,7 +20,7 @@ const steps = [
 
 export default function HowWeWork() {
   return (
-    <section className="section" id="how-we-work">
+    <section className="section section-white" id="how-we-work">
       <div className="container">
         <div className="section-header">
           <div className="minimal-badge">How We Work</div>

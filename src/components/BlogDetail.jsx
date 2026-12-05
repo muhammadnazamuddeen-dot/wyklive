@@ -45,7 +45,7 @@ export default function BlogDetail({ article, onBack }) {
               color: 'var(--primary)',
               background: 'var(--primary-subtle)',
               padding: '0.4rem 1rem',
-              borderRadius: '9999px',
+              borderRadius: 0,
               border: '1px solid var(--primary-border)',
               textTransform: 'uppercase',
               letterSpacing: '0.05em'
@@ -75,7 +75,7 @@ export default function BlogDetail({ article, onBack }) {
             padding: '1.5rem 2rem',
             background: 'var(--surface-color)',
             border: '1px solid var(--border-color)',
-            borderRadius: '16px',
+            borderRadius: 0,
             marginBottom: '3rem'
           }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.8rem' }}>
@@ -121,7 +121,7 @@ export default function BlogDetail({ article, onBack }) {
           <div style={{ 
             width: '100%', 
             maxHeight: '480px', 
-            borderRadius: '24px', 
+            borderRadius: 0, 
             overflow: 'hidden', 
             border: '1px solid var(--border-color)',
             marginBottom: '4rem',
@@ -155,7 +155,7 @@ export default function BlogDetail({ article, onBack }) {
           padding: '2.5rem',
           background: 'var(--surface-color)',
           border: '1px solid var(--border-color)',
-          borderRadius: '24px',
+          borderRadius: 0,
           marginTop: '4rem'
         }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1.5rem' }}>
@@ -242,7 +242,7 @@ export default function BlogDetail({ article, onBack }) {
                 background: 'transparent',
                 border: '1px solid var(--border-color)',
                 padding: '0.6rem 1.2rem',
-                borderRadius: '8px',
+                borderRadius: 0,
                 color: 'var(--text-main)',
                 fontWeight: 600,
                 fontSize: '0.88rem',

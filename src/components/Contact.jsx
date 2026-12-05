@@ -146,7 +146,7 @@ export default function Contact() {
   };
 
   return (
-    <section className="section" id="contact">
+    <section className="section section-white" id="contact">
       <div className="container">
         
         {/* Section Header */}
@@ -177,7 +177,7 @@ export default function Contact() {
               {/* Direct CEO & Agency Details */}
               <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem', paddingTop: '2rem', borderTop: '1px solid var(--border-color)' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
-                  <div style={{ width: '46px', height: '46px', borderRadius: '10px', background: 'var(--primary-subtle)', color: 'var(--primary)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                  <div style={{ width: '46px', height: '46px', borderRadius: 0, background: 'var(--primary-subtle)', color: 'var(--primary)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                     <Mail size={22} />
                   </div>
                   <div>
@@ -187,7 +187,7 @@ export default function Contact() {
                 </div>
 
                 <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
-                  <div style={{ width: '46px', height: '46px', borderRadius: '10px', background: 'var(--primary-subtle)', color: 'var(--primary)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                  <div style={{ width: '46px', height: '46px', borderRadius: 0, background: 'var(--primary-subtle)', color: 'var(--primary)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                     <Phone size={22} />
                   </div>
                   <div>
@@ -197,7 +197,7 @@ export default function Contact() {
                 </div>
 
                 <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
-                  <div style={{ width: '46px', height: '46px', borderRadius: '10px', background: 'var(--primary-subtle)', color: 'var(--primary)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                  <div style={{ width: '46px', height: '46px', borderRadius: 0, background: 'var(--primary-subtle)', color: 'var(--primary)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                     <Clock size={22} />
                   </div>
                   <div>
@@ -235,7 +235,7 @@ export default function Contact() {
             </p>
 
             {status.submitted ? (
-              <div style={{ padding: '2.5rem', textAlign: 'center', background: 'var(--primary-subtle)', borderRadius: '12px', border: '1px solid var(--primary-border)' }}>
+              <div style={{ padding: '2.5rem', textAlign: 'center', background: 'var(--primary-subtle)', borderRadius: 0, border: '1px solid var(--primary-border)' }}>
                 <div style={{ width: '56px', height: '56px', borderRadius: '50%', background: 'var(--primary)', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 1.25rem auto' }}>
                   <Send size={26} />
                 </div>
@@ -279,7 +279,7 @@ export default function Contact() {
                     maxLength={50}
                     placeholder="e.g. Sarah Ahmed"
                     style={{
-                      width: '100%', padding: '0.85rem 1.1rem', borderRadius: '8px',
+                      width: '100%', padding: '0.85rem 1.1rem', borderRadius: 0,
                       background: 'var(--bg-color)', border: errors.name ? '1px solid var(--primary)' : '1px solid var(--border-color)',
                       color: 'var(--text-main)', fontSize: '0.96rem', outline: 'none', transition: 'border-color 0.15s ease'
                     }}
@@ -307,7 +307,7 @@ export default function Contact() {
                       maxLength={80}
                       placeholder="you@yourbusiness.com"
                       style={{
-                        width: '100%', padding: '0.85rem 1.1rem', borderRadius: '8px',
+                        width: '100%', padding: '0.85rem 1.1rem', borderRadius: 0,
                         background: 'var(--bg-color)', border: errors.email ? '1px solid var(--primary)' : '1px solid var(--border-color)',
                         color: 'var(--text-main)', fontSize: '0.96rem', outline: 'none'
                       }}
@@ -334,7 +334,7 @@ export default function Contact() {
                       maxLength={20}
                       placeholder="+92 315 7188060"
                       style={{
-                        width: '100%', padding: '0.85rem 1.1rem', borderRadius: '8px',
+                        width: '100%', padding: '0.85rem 1.1rem', borderRadius: 0,
                         background: 'var(--bg-color)', border: errors.phone ? '1px solid var(--primary)' : '1px solid var(--border-color)',
                         color: 'var(--text-main)', fontSize: '0.96rem', outline: 'none'
                       }}
@@ -358,7 +358,7 @@ export default function Contact() {
                     value={formData.service}
                     onChange={handleChange}
                     style={{
-                      width: '100%', padding: '0.85rem 1.1rem', borderRadius: '8px',
+                      width: '100%', padding: '0.85rem 1.1rem', borderRadius: 0,
                       background: 'var(--bg-color)', border: '1px solid var(--border-color)',
                       color: 'var(--text-main)', fontSize: '0.96rem', outline: 'none'
                     }}
@@ -385,7 +385,7 @@ export default function Contact() {
                     rows={4}
                     placeholder="Tell us about your business, what you need, and when you need it..."
                     style={{
-                      width: '100%', padding: '0.85rem 1.1rem', borderRadius: '8px',
+                      width: '100%', padding: '0.85rem 1.1rem', borderRadius: 0,
                       background: 'var(--bg-color)', border: errors.message ? '1px solid var(--primary)' : '1px solid var(--border-color)',
                       color: 'var(--text-main)', fontSize: '0.96rem', outline: 'none', resize: 'vertical'
                     }}

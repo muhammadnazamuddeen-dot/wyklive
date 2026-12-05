@@ -7,7 +7,7 @@ export default function Blog({ onArticleClick, onViewAll, limit }) {
   const articles = limit ? allArticles.slice(0, limit) : allArticles;
 
   return (
-    <section className="section" id="blog" style={{ paddingTop: '8rem' }}>
+    <section className="section section-white" id="blog" style={{ paddingTop: '8rem' }}>
       <div className="container">
 
         {/* Section Header */}
@@ -42,7 +42,7 @@ export default function Blog({ onArticleClick, onViewAll, limit }) {
                       position: 'absolute', top: '1rem', left: '1rem',
                       fontSize: '0.78rem', fontWeight: 700, color: 'var(--primary)', 
                       background: 'rgba(9, 9, 11, 0.88)', backdropFilter: 'blur(8px)',
-                      padding: '0.35rem 0.85rem', borderRadius: '9999px', border: '1px solid var(--primary-border)' 
+                      padding: '0.35rem 0.85rem', borderRadius: 0, border: '1px solid var(--primary-border)' 
                     }}>
                       {art.category}
                     </span>
