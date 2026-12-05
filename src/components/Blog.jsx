@@ -2,19 +2,20 @@ import React from 'react';
 import { Calendar, ArrowRight, Clock, User } from 'lucide-react';
 import { siteData } from '../data/siteData';
 
-export default function Blog({ onArticleClick }) {
-  const articles = siteData.articles || [];
+export default function Blog({ onArticleClick, onViewAll, limit }) {
+  const allArticles = siteData.articles || [];
+  const articles = limit ? allArticles.slice(0, limit) : allArticles;
 
   return (
     <section className="section" id="blog" style={{ paddingTop: '8rem' }}>
       <div className="container">
-        
+
         {/* Section Header */}
         <div className="section-header">
-          <div className="minimal-badge">Engineering & Growth Intelligence</div>
-          <h2>Thought Leadership & Technical Teardowns</h2>
+          <div className="minimal-badge">Blog</div>
+          <h2>From the blog</h2>
           <p>
-            Well-structured, clinical breakdowns on web architecture, core web vitals, UI psychology, and commercial dominance from our executive lab.
+            Simple tips about websites, branding and marketing for small business owners.
           </p>
         </div>
 
@@ -82,13 +83,26 @@ export default function Blog({ onArticleClick }) {
                   <span>{art.author || 'Wyklive Team'}</span>
                 </div>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', color: 'var(--primary)', fontWeight: 700, fontSize: '0.9rem' }}>
-                  <span>Read Article</span>
+                  <span>Read more</span>
                   <ArrowRight size={16} />
                 </div>
               </div>
             </div>
           ))}
         </div>
+
+        {limit && onViewAll && (
+          <div style={{ textAlign: 'center', marginTop: '3rem' }}>
+            <button
+              onClick={onViewAll}
+              className="btn-secondary"
+              style={{ padding: '0.9rem 2rem', fontSize: '0.96rem' }}
+            >
+              <span>View all articles</span>
+              <ArrowRight size={16} />
+            </button>
+          </div>
+        )}
 
       </div>
     </section>

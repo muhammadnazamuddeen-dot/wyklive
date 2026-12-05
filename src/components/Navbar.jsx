@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X, Sun, Moon, Sparkles, ArrowRight } from 'lucide-react';
+import { Menu, X, Sun, Moon, ArrowRight } from 'lucide-react';
 import { siteData } from '../data/siteData';
 import logoImg from '../assets/logo.png';
 
@@ -31,14 +31,21 @@ export default function Navbar({ activeTab, setActiveTab }) {
 
   const navLinks = [
     { id: 'home', label: 'Home' },
-    { id: 'services', label: 'Capabilities' },
-    { id: 'portfolio', label: 'Selected Work' },
-    { id: 'about', label: 'Leadership & HQ' },
-    { id: 'blog', label: 'Insights' },
-    { id: 'testimonials', label: 'Impact' }
+    { id: 'services', label: 'Services' },
+    { id: 'what-we-make', label: 'What We Make' },
+    { id: 'blog', label: 'Blog' },
+    { id: 'contact', label: 'Contact' }
   ];
 
   const handleNavClick = (tabId) => {
+    if (tabId === 'what-we-make') {
+      setActiveTab('home');
+      setMobileMenuOpen(false);
+      setTimeout(() => {
+        document.getElementById('what-we-make')?.scrollIntoView({ behavior: 'smooth' });
+      }, 100);
+      return;
+    }
     setActiveTab(tabId);
     setMobileMenuOpen(false);
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -95,7 +102,7 @@ export default function Navbar({ activeTab, setActiveTab }) {
               {siteData.agencyName}
             </span>
             <span style={{ fontSize: '0.68rem', fontWeight: 600, color: 'var(--primary)', letterSpacing: '0.08em', textTransform: 'uppercase', marginTop: '3px' }}>
-              Digital Engineering
+              Web Design & Marketing
             </span>
           </div>
         </button>
@@ -154,8 +161,7 @@ export default function Navbar({ activeTab, setActiveTab }) {
             className="btn-primary"
             style={{ padding: '0.65rem 1.35rem', fontSize: '0.88rem', borderRadius: '9999px', display: 'flex', alignItems: 'center', gap: '0.5rem' }}
           >
-            <Sparkles size={15} />
-            <span>Start Project</span>
+            <span>Book a Free Call</span>
             <ArrowRight size={15} />
           </button>
         </div>
@@ -251,8 +257,7 @@ export default function Navbar({ activeTab, setActiveTab }) {
             className="btn-primary"
             style={{ width: '100%', justifyContent: 'center', padding: '1rem', marginTop: '0.5rem', borderRadius: '12px' }}
           >
-            <Sparkles size={17} />
-            <span>Start Your Project</span>
+            <span>Book a Free Call</span>
           </button>
         </div>
       )}

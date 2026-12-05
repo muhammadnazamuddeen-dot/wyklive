@@ -16,10 +16,10 @@ export default function Services({ setActiveTab }) {
         
         {/* Section Header */}
         <div className="section-header">
-          <div className="minimal-badge">Our Capabilities</div>
-          <h2>Engineered for Digital Dominance</h2>
+          <div className="minimal-badge">Services</div>
+          <h2>What we do</h2>
           <p>
-            We deliver state-of-the-art web applications, high-converting design systems, and aggressive growth marketing strategies tailored for industry leaders.
+            Four services, one team. You tell us what you need, and we make it for your business.
           </p>
         </div>
 
@@ -74,7 +74,7 @@ export default function Services({ setActiveTab }) {
                     transition: 'gap 0.15s ease', cursor: 'pointer'
                   }}
                 >
-                  <span>Inquire About {svc.title.split(' ')[0]}</span>
+                  <span>Ask about this service</span>
                   <ArrowRight size={16} />
                 </button>
               </div>

@@ -125,8 +125,8 @@ export default function Contact() {
           phone: cleanPhone,
           service: formData.service,
           message: cleanMessage,
-          subject: `🚀 Secure Project Brief from ${cleanName} - ${formData.service}`,
-          from_name: "Wyklive Agency Brief"
+          subject: `New project enquiry from ${cleanName} - ${formData.service}`,
+          from_name: "Wyklive Website"
         })
       });
 
@@ -151,10 +151,10 @@ export default function Contact() {
         
         {/* Section Header */}
         <div className="section-header">
-          <div className="minimal-badge">Start Your Project</div>
-          <h2>Initiate Executive Consultation</h2>
+          <div className="minimal-badge">Contact</div>
+          <h2>Book a Free Call</h2>
           <p>
-            Ready to scale? Connect directly with CEO Muhammad Nazam Ud deen or submit our project brief form below.
+            Tell us about your business. We will reply with a clear plan and price.
           </p>
         </div>
 
@@ -165,13 +165,13 @@ export default function Contact() {
             <div className="agency-card agency-card-top-accent" style={{ marginBottom: '2rem' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', color: 'var(--primary)', fontWeight: 700, marginBottom: '0.6rem', fontSize: '0.88rem', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
                 <MapPin size={17} />
-                <span>Headquarters & Executive Office</span>
+                <span>Our Office</span>
               </div>
               <h3 style={{ fontSize: '1.75rem', marginBottom: '1rem', color: 'var(--text-main)' }}>
                 {siteData.location}
               </h3>
               <p style={{ color: 'var(--text-muted)', fontSize: '1rem', lineHeight: 1.7, marginBottom: '2.5rem' }}>
-                Operating out of Gujrat, Pakistan with dedicated client communication channels serving North America, UK, Europe, and GCC regions.
+                We are based in Gujrat, Pakistan and work with clients in the US, UK, Europe and UAE.
               </p>
 
               {/* Direct CEO & Agency Details */}
@@ -181,7 +181,7 @@ export default function Contact() {
                     <Mail size={22} />
                   </div>
                   <div>
-                    <div style={{ fontSize: '0.82rem', color: 'var(--text-dim)', fontWeight: 600, textTransform: 'uppercase' }}>Direct CEO Email</div>
+                    <div style={{ fontSize: '0.82rem', color: 'var(--text-dim)', fontWeight: 600, textTransform: 'uppercase' }}>Email</div>
                     <a href={`mailto:${siteData.email}`} style={{ fontSize: '1.15rem', fontWeight: 700, color: 'var(--text-main)', transition: 'color 0.15s ease' }}>{siteData.email}</a>
                   </div>
                 </div>
@@ -191,7 +191,7 @@ export default function Contact() {
                     <Phone size={22} />
                   </div>
                   <div>
-                    <div style={{ fontSize: '0.82rem', color: 'var(--text-dim)', fontWeight: 600, textTransform: 'uppercase' }}>Helpline & Phone</div>
+                    <div style={{ fontSize: '0.82rem', color: 'var(--text-dim)', fontWeight: 600, textTransform: 'uppercase' }}>Phone</div>
                     <a href={`tel:${siteData.phone}`} style={{ fontSize: '1.15rem', fontWeight: 700, color: 'var(--text-main)', transition: 'color 0.15s ease' }}>{siteData.phone}</a>
                   </div>
                 </div>
@@ -201,8 +201,8 @@ export default function Contact() {
                     <Clock size={22} />
                   </div>
                   <div>
-                    <div style={{ fontSize: '0.82rem', color: 'var(--text-dim)', fontWeight: 600, textTransform: 'uppercase' }}>Response SLA</div>
-                    <div style={{ fontSize: '1.05rem', fontWeight: 600, color: 'var(--text-main)' }}>Under 2 Hours (24/7 Priority Support)</div>
+                    <div style={{ fontSize: '0.82rem', color: 'var(--text-dim)', fontWeight: 600, textTransform: 'uppercase' }}>Reply time</div>
+                    <div style={{ fontSize: '1.05rem', fontWeight: 600, color: 'var(--text-main)' }}>We usually reply within one working day</div>
                   </div>
                 </div>
               </div>
@@ -211,8 +211,8 @@ export default function Contact() {
             {/* Instant WhatsApp Card */}
             <div className="agency-card" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '1.5rem', background: 'var(--primary-subtle)', border: '1px solid var(--primary-border)' }}>
               <div>
-                <h4 style={{ fontSize: '1.18rem', marginBottom: '0.25rem', color: 'var(--text-main)' }}>Instant WhatsApp Connect</h4>
-                <p style={{ fontSize: '0.88rem', color: 'var(--text-muted)' }}>Chat directly with our lead engineering team</p>
+                <h4 style={{ fontSize: '1.18rem', marginBottom: '0.25rem', color: 'var(--text-main)' }}>Chat on WhatsApp</h4>
+                <p style={{ fontSize: '0.88rem', color: 'var(--text-muted)' }}>Send us a message on WhatsApp</p>
               </div>
               <a
                 href="https://wa.me/923157188060?text=Hello%20Wyklive%20Agency,%20I%20would%20like%20to%20discuss%20a%20new%20project."
@@ -229,9 +229,9 @@ export default function Contact() {
 
           {/* Right Column - Project Brief Form */}
           <div className="agency-card">
-            <h3 style={{ fontSize: '1.65rem', marginBottom: '0.5rem', color: 'var(--text-main)' }}>Project Brief</h3>
+            <h3 style={{ fontSize: '1.65rem', marginBottom: '0.5rem', color: 'var(--text-main)' }}>Tell us about your project</h3>
             <p style={{ color: 'var(--text-muted)', fontSize: '0.94rem', marginBottom: '2.2rem' }}>
-              Fill out your requirements below and our strategy team will prepare a custom proposal and estimate.
+              Fill in the form below and we will get back to you with a clear plan and price.
             </p>
 
             {status.submitted ? (
@@ -239,16 +239,16 @@ export default function Contact() {
                 <div style={{ width: '56px', height: '56px', borderRadius: '50%', background: 'var(--primary)', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 1.25rem auto' }}>
                   <Send size={26} />
                 </div>
-                <h4 style={{ fontSize: '1.5rem', marginBottom: '0.5rem', color: 'var(--text-main)' }}>Brief Received Successfully</h4>
+                <h4 style={{ fontSize: '1.5rem', marginBottom: '0.5rem', color: 'var(--text-main)' }}>Message Sent</h4>
                 <p style={{ color: 'var(--text-muted)', fontSize: '0.98rem', maxWidth: '380px', margin: '0 auto 1.8rem auto' }}>
-                  Thank you for reaching out. CEO Muhammad Nazam Ud deen or our senior strategist will contact you shortly.
+                  Thank you for reaching out. We will get back to you soon.
                 </p>
                 <button
                   onClick={() => setStatus({ submitted: false, loading: false })}
                   className="btn-secondary"
                   style={{ padding: '0.7rem 1.5rem', fontSize: '0.9rem' }}
                 >
-                  Send Another Brief
+                  Send Another Message
                 </button>
               </div>
             ) : (
@@ -277,7 +277,7 @@ export default function Contact() {
                     onChange={handleChange}
                     required
                     maxLength={50}
-                    placeholder="e.g. Muhammad Nazam"
+                    placeholder="e.g. Sarah Ahmed"
                     style={{
                       width: '100%', padding: '0.85rem 1.1rem', borderRadius: '8px',
                       background: 'var(--bg-color)', border: errors.name ? '1px solid var(--primary)' : '1px solid var(--border-color)',
@@ -305,7 +305,7 @@ export default function Contact() {
                       onChange={handleChange}
                       required
                       maxLength={80}
-                      placeholder="nizam@wyklive.dev"
+                      placeholder="you@yourbusiness.com"
                       style={{
                         width: '100%', padding: '0.85rem 1.1rem', borderRadius: '8px',
                         background: 'var(--bg-color)', border: errors.email ? '1px solid var(--primary)' : '1px solid var(--border-color)',
@@ -350,7 +350,7 @@ export default function Contact() {
 
                 <div>
                   <label htmlFor="service-select" style={{ display: 'block', fontSize: '0.88rem', fontWeight: 600, marginBottom: '0.45rem', color: 'var(--text-main)' }}>
-                    Primary Capability Needed
+                    What do you need?
                   </label>
                   <select
                     id="service-select"
@@ -364,10 +364,10 @@ export default function Contact() {
                     }}
                   >
                     <option value="Web Design & Development">Web Design & Development</option>
-                    <option value="SEO & Organic Dominance">SEO & Organic Dominance</option>
-                    <option value="Performance Marketing & Ads">Performance Marketing & Ads</option>
-                    <option value="Brand Identity & UI/UX">Brand Identity & UI/UX Strategy</option>
-                    <option value="Full Digital Transformation">Full Digital Transformation</option>
+                    <option value="Graphic Design & Brand Identity">Graphic Design & Brand Identity</option>
+                    <option value="Social Media Marketing">Social Media Marketing</option>
+                    <option value="SEO">SEO</option>
+                    <option value="Something else">Something else</option>
                   </select>
                 </div>
 
@@ -383,7 +383,7 @@ export default function Contact() {
                     required
                     maxLength={1000}
                     rows={4}
-                    placeholder="Tell us about your timeline, current challenge, and expected outcomes..."
+                    placeholder="Tell us about your business, what you need, and when you need it..."
                     style={{
                       width: '100%', padding: '0.85rem 1.1rem', borderRadius: '8px',
                       background: 'var(--bg-color)', border: errors.message ? '1px solid var(--primary)' : '1px solid var(--border-color)',
@@ -405,10 +405,10 @@ export default function Contact() {
                   style={{ padding: '1rem', justifyContent: 'center', fontSize: '1rem', marginTop: '0.5rem' }}
                 >
                   {status.loading ? (
-                    <span>Submitting Project Brief...</span>
+                    <span>Submitting...</span>
                   ) : (
                     <>
-                      <span>Submit Project Brief</span>
+                      <span>Send Message</span>
                       <Send size={18} />
                     </>
                   )}

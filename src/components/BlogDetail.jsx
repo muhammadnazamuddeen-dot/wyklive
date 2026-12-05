@@ -33,7 +33,7 @@ export default function BlogDetail({ article, onBack }) {
           className="back-btn"
         >
           <ArrowLeft size={18} />
-          <span>Back to Insights</span>
+          <span>Back to Blog</span>
         </button>
 
         {/* Article Header */}
@@ -172,13 +172,13 @@ export default function BlogDetail({ article, onBack }) {
                 marginBottom: '0.5rem' 
               }}>
                 <Sparkles size={14} />
-                <span>Consultation Pipeline</span>
+                <span>Get help with this</span>
               </span>
               <h3 style={{ fontSize: '1.5rem', color: 'var(--text-main)', fontWeight: 800, marginBottom: '0.4rem' }}>
-                Want to Implement This Strategy?
+                Want help with this?
               </h3>
               <p style={{ fontSize: '0.94rem', color: 'var(--text-dim)', margin: 0 }}>
-                Get in touch directly with Muhammad Nazam Ud deen to discuss your roadmap.
+                Get in touch with Muhammad Nazam Ud deen to talk about your business.
               </p>
             </div>
             
@@ -219,7 +219,7 @@ export default function BlogDetail({ article, onBack }) {
               }}
             >
               <ArrowLeft size={16} />
-              <span>Back to all insights</span>
+              <span>Back to all articles</span>
             </button>
 
             <button
