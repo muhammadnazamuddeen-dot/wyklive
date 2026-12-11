@@ -1,87 +1,68 @@
-import React from 'react';
-import { Palette, TrendingUp, Search, Sparkles, Check, ArrowRight } from 'lucide-react';
+import {
+  ArrowUpRight,
+  Monitor,
+  PenTool,
+  Search,
+  Megaphone,
+} from 'lucide-react';
 import { siteData } from '../data/siteData';
 
-const iconMap = {
-  Palette: Palette,
-  TrendingUp: TrendingUp,
-  Search: Search,
-  Sparkles: Sparkles
+const icons = {
+  'web-design': Monitor,
+  'digital-marketing': Megaphone,
+  'seo-optimization': Search,
+  branding: PenTool,
 };
-
-export default function Services({ setActiveTab }) {
+export default function Services({ standalone = false }) {
+  const Heading = standalone ? 'h1' : 'h2';
   return (
-    <section className="section section-white" id="services">
-      <div className="container">
-        
-        {/* Section Header */}
-        <div className="section-header">
-          <div className="minimal-badge">Services</div>
-          <h2>What we do</h2>
-          <p>
-            Four services, one team. You tell us what you need, and we make it for your business.
-          </p>
+    <section
+      className={'section services' + (standalone ? ' standalone' : '')}
+      id="services"
+    >
+      <div className="wrap">
+        <div className="section-head">
+          <div>
+            <p className="eyebrow">
+              <span className="dash" />
+              Services
+            </p>
+            <Heading>
+              What we do<span className="dot">.</span>
+            </Heading>
+          </div>
+          {!standalone && (
+            <a className="text-link" href="/services">
+              All services <ArrowUpRight size={16} />
+            </a>
+          )}
         </div>
-
-        {/* Services Grid */}
-        <div className="grid-2" style={{ gap: '2rem' }}>
-          {siteData.services.map((svc, idx) => {
-            const IconComponent = iconMap[svc.iconName] || Sparkles;
+        <div className="service-grid">
+          {siteData.services.map((service) => {
+            const Icon = icons[service.id];
             return (
-              <div key={svc.id} className="agency-card agency-card-top-accent" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
+              <article key={service.id} className="service">
+                <Icon size={28} strokeWidth={1.5} />
                 <div>
-                  {/* Service Icon & Number */}
-                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '2rem' }}>
-                    <div style={{
-                      width: '56px', height: '56px', borderRadius: 0,
-                      background: 'var(--primary-subtle)',
-                      border: '1px solid var(--primary-border)',
-                      display: 'flex', alignItems: 'center', justifyContent: 'center',
-                      color: 'var(--primary)'
-                    }}>
-                      <IconComponent size={26} />
-                    </div>
-                    <span style={{ fontSize: '1.75rem', fontWeight: 800, color: 'var(--border-color)' }}>
-                      0{idx + 1}
-                    </span>
-                  </div>
-
-                  {/* Title & Description */}
-                  <h3 style={{ fontSize: '1.6rem', marginBottom: '0.9rem', color: 'var(--text-main)' }}>{svc.title}</h3>
-                  <p style={{ color: 'var(--text-muted)', marginBottom: '2rem', fontSize: '1.02rem', lineHeight: 1.7 }}>
-                    {svc.desc}
-                  </p>
-
-                  {/* Features Checklist */}
-                  <ul style={{ listStyle: 'none', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: '0.85rem', marginBottom: '2.5rem' }}>
-                    {svc.features.map((ft, fIndex) => (
-                      <li key={fIndex} style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', fontSize: '0.9rem', fontWeight: 500, color: 'var(--text-main)' }}>
-                        <Check size={16} color="var(--primary)" />
-                        <span>{ft}</span>
-                      </li>
-                    ))}
-                  </ul>
+                  <h3>
+                    <a href={'/contact?service=' + service.id}>
+                      {service.title}
+                      <ArrowUpRight size={19} />
+                    </a>
+                  </h3>
+                  <p>{service.desc}</p>
+                  {standalone && (
+                    <ul className="features">
+                      {service.features.map((feature) => (
+                        <li key={feature}>{feature}</li>
+                      ))}
+                    </ul>
+                  )}
                 </div>
-
-                {/* Card Inquiry Action */}
-                <button
-                  onClick={() => setActiveTab('contact')}
-                  style={{
-                    display: 'inline-flex', alignItems: 'center', gap: '0.5rem',
-                    background: 'none', border: 'none', color: 'var(--primary)',
-                    fontWeight: 700, fontSize: '0.95rem', alignSelf: 'flex-start',
-                    paddingTop: '1.25rem', borderTop: '1px solid var(--border-color)', width: '100%',
-                    transition: 'gap 0.15s ease', cursor: 'pointer'
-                  }}
-                >
-                  <span>Ask about this service</span>
-                  <ArrowRight size={16} />
-                </button>
-              </div>
+              </article>
             );
           })}
         </div>
-
       </div>
     </section>
   );
