@@ -65,7 +65,7 @@ export const siteData = {
     },
     {
       question: "How can I start a project?",
-      answer: "Send us a message using the form on this page, email nizam@wyklive.dev, or chat with us on WhatsApp at +92 315 7188060. We will reply with a clear plan and price."
+      answer: "Send us a message using the project brief on our contact page, email nizam@wyklive.dev, or chat with us on WhatsApp at +92 315 7188060. We will reply with a clear plan and price."
     },
     {
       question: "What makes Wyklive different?",
@@ -87,7 +87,7 @@ export const siteData = {
       date: "December 10, 2026",
       readTime: "7 min read",
       author: "Muhammad Nazam Ud deen",
-      thumbnail: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80",
+      thumbnail: "/journal/photo-1551288049-bebda4e38f71.webp",
       iconName: "Globe",
       content: `
         <p>Think about the last time you needed something. A plumber, a cake for a birthday, a dentist near your home. What did you do first? You probably picked up your phone and searched on Google. Your customers do the same thing every single day.</p>
@@ -144,7 +144,7 @@ export const siteData = {
       date: "December 9, 2026",
       readTime: "8 min read",
       author: "Muhammad Nazam Ud deen",
-      thumbnail: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80",
+      thumbnail: "/journal/photo-1554224155-6726b3ff858f.webp",
       iconName: "TrendingUp",
       content: `
         <p>If you have ever asked a few agencies for a website price, you already know the problem. One person says a few hundred dollars. Another says a few thousand. A third asks for a monthly fee. And nobody explains why. It feels like nobody wants to give you a straight answer.</p>
@@ -208,7 +208,7 @@ export const siteData = {
       date: "December 8, 2026",
       readTime: "6 min read",
       author: "Muhammad Nazam Ud deen",
-      thumbnail: "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1200&q=80",
+      thumbnail: "/journal/photo-1561070791-2526d30994b5.webp",
       iconName: "Palette",
       content: `
         <p>Look at the logos you remember. The coffee shop you visit every week. The delivery company whose van you see on the road. The app on your phone. Chances are, those logos are simple. You can describe them in one sentence, and you would recognise them even in black and white.</p>
@@ -259,7 +259,7 @@ export const siteData = {
       date: "December 7, 2026",
       readTime: "7 min read",
       author: "Muhammad Nazam Ud deen",
-      thumbnail: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80",
+      thumbnail: "/journal/photo-1460925895917-afdab827c52f.webp",
       iconName: "Search",
       content: `
         <p>SEO is one of those words that scares small business owners. It sounds technical, expensive, and full of tricks. People sell it like magic. The truth is much simpler, and much less scary.</p>
@@ -310,7 +310,7 @@ export const siteData = {
       date: "December 6, 2026",
       readTime: "7 min read",
       author: "Muhammad Nazam Ud deen",
-      thumbnail: "https://images.unsplash.com/photo-1611926653458-09294b3142bf?auto=format&fit=crop&w=1200&q=80",
+      thumbnail: "/journal/photo-1611926653458-09294b3142bf.webp",
       iconName: "TrendingUp",
       content: `
         <p>Most small business owners feel the same way about social media. They know they should post, but they never know what to post. So they post nothing for weeks, then post five times in one day, then go quiet again. Or they post the same "buy from us" message again and again, and wonder why nobody reacts.</p>
@@ -366,7 +366,7 @@ export const siteData = {
       date: "December 5, 2026",
       readTime: "7 min read",
       author: "Muhammad Nazam Ud deen",
-      thumbnail: "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=1200&q=80",
+      thumbnail: "/journal/photo-1499951360447-b19be8fe80f5.webp",
       iconName: "Sparkles",
       content: `
         <p>Here is a painful truth about websites. Most businesses do not lose customers because their website looks ugly. They lose customers because of small, fixable mistakes. A slow page. A hidden phone number. Words nobody understands. A form that asks too much.</p>
