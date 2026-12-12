@@ -876,6 +876,22 @@ footer p,
     gap: 7px 28px;
   }
   .nav-inner {
-    gap: 6px;
+    gap: 10px;
+  }
+  .wordmark {
+    flex-shrink: 0;
+  }
+  .nav-cta {
+    padding: 6px 10px;
+    font-size: 0.8125rem;
+    white-space: nowrap;
+  }
+  .nav-cta svg {
+    display: none;
+  }
+}
+@media (max-width: 349px) {
+  .nav-cta {
+    display: none;
   }
 }
