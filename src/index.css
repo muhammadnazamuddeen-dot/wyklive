@@ -579,9 +579,11 @@ footer a:hover,
   font: 1.17rem/1.75 var(--serif);
 }
 .prose p,
+.prose ol,
 .prose ul {
   margin-block: 1em;
 }
+.prose ol,
 .prose ul {
   padding-left: 1.3em;
 }
@@ -894,4 +896,18 @@ footer p,
   .nav-cta {
     display: none;
   }
+}
+
+.prose a {
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+.prose a:hover {
+  text-decoration-color: var(--orange);
+}
+.prose blockquote {
+  margin: 1.5em 0;
+  padding-inline-start: 1em;
+  border-left: 3px solid var(--orange);
+  font-style: italic;
 }

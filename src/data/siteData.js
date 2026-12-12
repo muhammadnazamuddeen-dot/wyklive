@@ -1,3 +1,4 @@
+import { journal } from './journal';
 import ceoImage from '../assets/ceo-profile.jpeg';
 
 export const siteData = {
@@ -78,6 +79,7 @@ export const siteData = {
   ],
 
   articles: [
+    ...journal,
     {
       id: 1,
       slug: "how-small-business-website-brings-customers",
