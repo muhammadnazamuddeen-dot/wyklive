@@ -1,3 +1,4 @@
+import { tools } from './tools';
 import { servicePages, servicePath } from './servicePages';
 
 export const pages = {
@@ -16,7 +17,7 @@ export const pages = {
   ],
   '/tool': ['Tool | CipherLab by Wyklive', 'Explore ten ciphers with interactive encryption, decryption and printable step-by-step calculations.'],
   '/tools': ['Free Online Tools | Wyklive', 'Explore free interactive tools from Wyklive.'],
-  '/tools/cipherlab': ['CipherLab | Wyklive', 'Encrypt and decrypt with ten classical ciphers, with step-by-step calculations and printable solutions.'],
+  ...Object.fromEntries(tools.map(t => ['/tools/' + t.slug, [t.name + ' | Wyklive', t.description]])),
   '/blog': [
     'Small Business Web Design & Marketing Guides | Wyklive',
     'Practical guides for small businesses on website design, customer enquiries, branding, social media and local SEO.',

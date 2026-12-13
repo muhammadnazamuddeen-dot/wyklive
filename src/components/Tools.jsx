@@ -1,25 +1,44 @@
-export default function Tools({ workbook }) {
-  if (workbook) {
-    return (
-      <section className="tool-page">
-        <div className="tool-heading">
-          <h1>CipherLab</h1>
-          <a href="/assets/cipherlab.html" target="_blank" rel="noopener">Open full screen ↗</a>
-        </div>
-        <iframe className="cipher-workbook" title="CipherLab interactive workbook"
-          allow="clipboard-write" src="/assets/cipherlab.html" />
-      </section>
-    );
-  }
+import { tools } from '../data/tools';
+import '../tools/tools.css';
+
+const components = import.meta.glob('../tools/*/index.jsx', {
+  eager: true,
+  import: 'default',
+});
+
+export default function Tools({ path }) {
+  const tool = tools.find(
+    (t) => t.slug === (path === '/tool' ? 'cipherlab' : path.split('/')[2]),
+  );
+  const Component = tool && components['../tools/' + tool.slug + '/index.jsx'];
   return (
-    <section className="journal section standalone">
-      <div className="wrap">
-        <p className="eyebrow"><span className="dash" />Wyklive tools</p>
-        <h1>Free tools</h1>
-        <h2>CipherLab</h2>
-        <p>Encrypt a name, decode a message and follow each step across ten classical ciphers.</p>
-        <a className="button dark" href="/tool">Open CipherLab →</a>
+    <section className="wrap wy-tools">
+      <div className="wt-title">
+        <div>
+          <a href="/tools" className="eyebrow">
+            <span className="dash" /> {tool ? '← All tools' : 'Wyklive tools'}
+          </a>
+          <h1>
+            {tool?.name || 'Free tools'}
+            <span className="dot">.</span>
+          </h1>
+        </div>
+        {tool && <p className="lead">{tool.description}</p>}
       </div>
+      {tool ? (
+        <Component />
+      ) : (
+        tools.map((t) => (
+          <a
+            key={t.slug}
+            className="wt-list"
+            href={t.slug === 'cipherlab' ? '/tool' : '/tools/' + t.slug}
+          >
+            <h2>{t.name} ↗</h2>
+            <p className="lead">{t.description}</p>
+          </a>
+        ))
+      )}
     </section>
   );
 }
