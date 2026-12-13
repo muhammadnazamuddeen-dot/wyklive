@@ -291,3 +291,9 @@
     padding: 0;
   }
 }
+.cl-theory {border-left:3px solid var(--orange);padding:12px 18px;background:var(--cream);margin-block:16px}
+.cl-theory p,.cl-theory details {margin:6px 0}
+.cl-theory a,.cl-screen a {text-decoration:underline}
+.cl .cl-try {margin-bottom:14px}
+.cl-preview {font:14px/1.8 monospace}
+.prose h2[id] {scroll-margin-top:110px}

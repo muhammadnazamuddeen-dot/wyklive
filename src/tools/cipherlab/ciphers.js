@@ -14,6 +14,12 @@ export const A = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ',
     'Running key',
   ];
 export function run(j, input, { k, d, source }, back = false) {
+  if (back && ![6, 7, 8].includes(j) && /[^a-z\s]/i.test(input))
+    throw Error(
+      'Use only A–Z and spaces for this ciphertext. Check for extra digits or punctuation.',
+    );
+  if (back && j === 8 && !/^\d+(?:\s+\d+)*$/.test(input.trim()))
+    throw Error('Use whole-number book positions separated by spaces.');
   let binary = j === 6 || j === 7 || j === 8,
     t = back && binary ? input.trim().split(/\s+/) : [...clean(input)],
     n = t.length;
@@ -141,8 +147,8 @@ export function run(j, input, { k, d, source }, back = false) {
         : j < 3
           ? 'Caesar and Shift both use the last digit, ' + d + '.'
           : j === 5
-            ? 'Repeat the surname to form ' + stream.slice(0, n) + '.'
-            : 'Continue the surname with passage letters to form ' +
+            ? 'Repeat the text key to form ' + stream.slice(0, n) + '.'
+            : 'Continue the text key with passage letters to form ' +
               stream.slice(0, n) +
               '.') +
       ' Use A = 0 to Z = 25. Add to encrypt and subtract to decrypt, wrapping modulo 26.';

@@ -1,3 +1,4 @@
+import { guide, lessons } from './lessons';
 import { useState, useEffect, useRef } from 'react';
 import { clean, names, run } from './ciphers';
 
@@ -9,7 +10,7 @@ const example = {
 };
 function solve(fields) {
   const p = clean(fields.name),
-    k = clean(fields.key || fields.name.trim().split(/\s+/).pop()),
+    k = clean(fields.key.trim() || fields.name.trim().split(/\s+/).pop()),
     digit = fields.roll.trim().slice(-1);
   if (!p || !k || !/[0-9]/.test(digit)) return null;
   const keys = { k, d: Number(digit), source: k + clean(fields.book) };
@@ -223,6 +224,18 @@ function Method({ data, i }) {
           Decrypt
         </button>
       </div>
+      <div className="cl-theory">
+        <b>How it works</b>
+        <p>{lessons[i].text}</p>
+        <details>
+          <summary>
+            Worked example · {lessons[i].message} → {lessons[i].cipher}
+          </summary>
+          <p>{lessons[i].forward}</p>
+          <p>{lessons[i].reverse}</p>
+          <a href={guide + '#' + lessons[i].id}>Read the guide ↗</a>
+        </details>
+      </div>
       {back && (
         <form onSubmit={decode}>
           <label>
@@ -239,6 +252,13 @@ function Method({ data, i }) {
           </label>
           <button>Decode</button>
         </form>
+      )}
+      {back && r?.value && (
+        <p role="status">
+          {r.value === data.p
+            ? 'Matches the normalized plaintext.'
+            : 'Different from the current plaintext. Check your key if you expected a match.'}
+        </p>
       )}
       {r?.value ? (
         <Steps key={String(back) + r.value} result={r} back={back} />
@@ -266,6 +286,7 @@ function Paper({ data }) {
       {data.results.map((x, i) => (
         <section key={i}>
           <h2>{names[i]}</h2>
+          <p>{lessons[i].text}</p>
           {x.error || (
             <>
               <p>{x.enc.rule}</p>
@@ -290,6 +311,29 @@ export default function CipherLab() {
     [data, save] = useState(() => solve(example)),
     [i, select] = useState(0),
     [error, warn] = useState('');
+  function loadLesson(index) {
+    const l = lessons[index];
+    const values = {
+      name: l.message,
+      key: l.key || 'DOG',
+      roll: l.roll || '3',
+      book: l.book || example.book,
+    };
+    change(values);
+    save(solve(values));
+    select(index);
+    warn('');
+  }
+  useEffect(() => {
+    const id = new URLSearchParams(window.location.search).get('lesson');
+    const index = lessons.findIndex((l) => l.id === id);
+    if (index >= 0) loadLesson(index);
+  }, []);
+  const preview = clean(fields.name);
+  const textKey = clean(
+    fields.key.trim() || fields.name.trim().split(/\s+/).pop(),
+  );
+  const digit = fields.roll.trim().slice(-1);
   function input(key) {
     return {
       value: fields[key],
@@ -316,7 +360,7 @@ export default function CipherLab() {
         <form onSubmit={submit} className="cl-form">
           <div className="cl-fields">
             <label>
-              Complete name
+              Complete name or message
               <input {...input('name')} required maxLength={100} />
             </label>
             <label>
@@ -335,6 +379,22 @@ export default function CipherLab() {
             </label>
             <button className="button accent">Solve all 10 →</button>
           </div>
+          <p className="cl-preview">
+            Plaintext <b>{preview || '—'}</b> · Number{' '}
+            <b>{/\d/.test(digit) ? digit : '—'}</b> · Text key{' '}
+            <b>{textKey || '—'}</b>
+          </p>
+          {/[^a-z\s]/i.test(fields.name + fields.key) && (
+            <p role="status">
+              Only A–Z letters count. Check the preview for omitted characters.
+            </p>
+          )}
+          {digit === '0' && <p>Zero leaves Caesar and Shift unchanged.</p>}
+          {digit && Number(digit) < 2 && (
+            <p>
+              Rail fence needs at least two rails. This result stays unchanged.
+            </p>
+          )}
           <details>
             <summary>Reference passage and key rules</summary>Only A–Z letters
             are used. The last digit and last word supply the keys. Book and
@@ -358,8 +418,9 @@ export default function CipherLab() {
           >
             Load example
           </button>
+          <a href={guide}>Guide to all 10 ciphers ↗</a>
           <a href="/assets/cipherlab.html" download="CipherLab.html">
-            ↓ Offline copy
+            ↓ Classic offline copy
           </a>
           <button disabled={!data} onClick={() => window.print()}>
             Print all / PDF
@@ -393,6 +454,11 @@ export default function CipherLab() {
               ))}
             </select>
             <div className="cl-work">
+              {i < 10 && (
+                <button className="cl-try" onClick={() => loadLesson(i)}>
+                  Load {names[i]} exercise
+                </button>
+              )}
               {i === 10 ? (
                 <>
                   <h2>All results</h2>
@@ -428,7 +494,11 @@ export default function CipherLab() {
                   </div>
                 </>
               ) : (
-                <Method key={i} data={data} i={i} />
+                <Method
+                  key={JSON.stringify([i, data.fields])}
+                  data={data}
+                  i={i}
+                />
               )}
             </div>
           </div>
