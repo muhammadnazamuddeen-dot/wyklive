@@ -577,6 +577,7 @@ footer a:hover,
 }
 .prose {
   font: 1.17rem/1.75 var(--serif);
+  overflow-wrap: anywhere;
 }
 .prose p,
 .prose ol,

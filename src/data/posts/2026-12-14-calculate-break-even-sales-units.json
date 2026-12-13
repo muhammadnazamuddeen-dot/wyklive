@@ -1,0 +1,24 @@
+{
+  "title": "How to Calculate Break-even Sales for a Small Business",
+  "slug": "calculate-break-even-sales-units",
+  "category": "Business",
+  "excerpt": "Use fixed costs, selling price and variable cost to find whole-unit break-even sales, margin and estimated profit.",
+  "thumbnail": "/journal/photo-1554224155-6726b3ff858f.webp",
+  "published": "2026-12-14",
+  "body": [
+    "<p>A break-even sales calculation estimates how many units you must sell in a period to cover the costs of offering them. Divide fixed costs by the contribution earned on each sale. Contribution is the selling price minus the variable cost per unit.</p>",
+    "<p>The <a href='https://www.sba.gov/counseling/plan-your-business/break-even-point-calculator/'>U.S. Small Business Administration</a> explains this formula in its planning calculator. The numbers you enter should reflect the same reporting period and currency.</p>",
+    "<h2>A simple worked example</h2>",
+    "<p>Imagine a small stationery business that sells a product for 50 currency units. Packaging, materials and directly associated selling costs add up to 30 per unit. Fixed monthly expenses are 1,200.</p>",
+    "<ul><li>Contribution per sale: 50 − 30 = 20.</li><li>Break-even quantity: 1,200 ÷ 20 = 60 units.</li><li>Sales revenue at break-even: 60 × 50 = 3,000.</li></ul>",
+    "<p>At 75 sales, the business earns 1,500 in total contribution and pays 1,200 in fixed expenses. Estimated operating profit under these assumptions is 300.</p>",
+    "<h2>How to handle fractional break-even units</h2>",
+    "<p>If fixed costs increase to 1,210, the formula gives 60.5 units. Products are sold in whole units, so use 61. At 60 units you are short by 10, and at 61 you have 10 above fixed costs. The revenue threshold also needs to use 61 when describing the first achievable whole-unit result.</p>",
+    "<h2>Why lower prices can increase the sales target</h2>",
+    "<p>Suppose you reduce the price from 50 to 45 without changing variable costs. Each sale now contributes 15. For 1,200 of fixed costs, the threshold rises to 80 units. Before discounting, compare this with realistic production capacity and demand.</p>",
+    "<h2>What should be included in variable cost?</h2>",
+    "<p>List each expense that changes when you make or sell one additional unit, such as direct material, packaging, per-order fees and outsourced work charged per sale. Review expenses that change in steps with production and represent them using a reasonable scenario. A simple one-product estimate assumes constant contribution and fixed costs throughout the period.</p>",
+    "<p>Use the <a href='/tools/break-even-calculator'>break-even calculator</a> to compare scenarios. Enter a positive contribution, your fixed costs and planned sales. For a business with several products, estimate the expected sales mix separately before using a blended contribution.</p>",
+    "<p>This calculation is for planning. Actual taxes, financing, inventory and timing of cash receipts may change the outcome.</p>"
+  ]
+}

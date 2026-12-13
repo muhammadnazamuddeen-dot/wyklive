@@ -1,0 +1,22 @@
+{
+  "title": "How to Count Words, Characters and Reading Time Accurately",
+  "slug": "word-count-character-count-reading-time",
+  "category": "Writing",
+  "excerpt": "Understand word count, Unicode character count, paragraph count and realistic reading-time estimates for essays and articles.",
+  "thumbnail": "/journal/photo-1499951360447-b19be8fe80f5.webp",
+  "published": "2026-12-14",
+  "body": [
+    "<p>Word count and character count answer different questions. A word count helps you meet an essay length or plan an article, whereas character count matters for short captions, profile descriptions and forms. Reading time estimates how long a reader may spend on a text.</p>",
+    "<h2>Why a space-separated count can be misleading</h2>",
+    "<p>Take the text “Hello, world!” There are two words, thirteen characters including punctuation and the space, and twelve characters without whitespace. A simple space split can count standalone punctuation as words and does not work equally well in languages whose words are not regularly separated by spaces.</p>",
+    "<p>Unicode segmentation offers a more meaningful approach for multilingual writing. The <a href='https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter'>Intl.Segmenter documentation</a> describes word and grapheme boundaries that browsers can use for text analysis.</p>",
+    "<h2>What counts as a character?</h2>",
+    "<p>A visible character can consist of more than one Unicode code point. For example, a letter plus a combining accent may display as one character. Some emoji also combine several code points. Our counter reports user-perceived grapheme clusters rather than simply reporting the number of storage units used by a JavaScript string.</p>",
+    "<p>If an external form uses its own counting system, compare a small sample in the destination before relying on a limit. A social platform, a document editor and a programming interface may apply different rules.</p>",
+    "<h2>Calculate a reading-time estimate</h2>",
+    "<p>For a 660-word article and an assumed speed of 220 words per minute, reading time is three minutes. That same article might take a reader longer if it includes equations, unfamiliar terminology or a step-by-step task. Choose a reading speed appropriate to the intended audience and round the estimated duration up to a whole second.</p>",
+    "<h2>Use counts during editing</h2>",
+    "<p>First check the total length. Next, look at your headings, examples and paragraphs. If a section feels heavy, split the argument or add a concrete example. An arbitrary word target by itself cannot determine whether an article has answered the reader’s question.</p>",
+    "<p>Open the <a href='/tools/word-counter'>word and character counter</a> to paste text, adjust reading speed and compare counts. Paragraphs are separated by blank lines, so make sure your input uses the breaks you intend. For private work, the calculation runs locally in the browser and the text is kept in the tool’s current page state.</p>"
+  ]
+}

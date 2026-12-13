@@ -1,0 +1,23 @@
+{
+  "title": "How to Calculate Days Between Two Dates (Inclusive or Exclusive)",
+  "slug": "calculate-days-between-dates",
+  "category": "Planning",
+  "excerpt": "Work out calendar days, weeks and Monday-to-Friday days between dates, including the difference between inclusive and exclusive counting.",
+  "thumbnail": "/journal/photo-1499951360447-b19be8fe80f5.webp",
+  "published": "2026-12-14",
+  "body": [
+    "<p>The number of days between two calendar dates is the difference between their dates. An exclusive-end count includes the start date and excludes the end date. If you want to count both dates, add one. Stating your counting convention prevents common planning mistakes.</p>",
+    "<h2>A seven-day example</h2>",
+    "<p>Consider Monday, December 14, 2026 to Monday, December 21, 2026. With the end date excluded, the interval is seven calendar days, or one week. It contains five Monday-to-Friday days. If you include both dates, the interval becomes eight days and six weekdays because the second Monday is included.</p>",
+    "<h2>What happens when the start and end are the same?</h2>",
+    "<p>The exclusive-end method returns zero for identical dates. The inclusive method returns one. A one-day event or a daily attendance record usually needs the inclusive interpretation, while a gap between two dates usually uses the difference.</p>",
+    "<h2>Count weekdays for planning work</h2>",
+    "<p>To count Monday to Friday, take each complete seven-day block as five weekdays. Inspect the remaining dates and include those that fall on Monday through Friday. This gives a consistent estimate for planning an ordinary five-day working week.</p>",
+    "<p>Public holidays and different working schedules depend on location and organisation. A weekday calculator cannot know whether your office closes for a specific holiday. Subtract non-working holidays separately and add any planned weekend shifts.</p>",
+    "<h2>Calendar dates are different from elapsed hours</h2>",
+    "<p>When two local clocks span a daylight-saving change, a local calendar day can contain a different number of hours than another. For a simple date-only calculation, compare UTC midnight representations of the selected dates. That preserves the calendar-day meaning without involving the time zone of the device.</p>",
+    "<h2>A practical project planning example</h2>",
+    "<p>If work begins Monday and the delivery deadline is the next Monday, choose whether work can continue on the delivery day. The exclusive count gives five potential weekdays before the deadline, whereas including that Monday gives six. Confirm that decision with your team before allocating tasks.</p>",
+    "<p>Use the <a href='/tools/date-duration-calculator'>date duration calculator</a> to choose dates and your inclusive option. The results include days, full weeks and remaining days, and weekdays. They deliberately leave out public holidays so you can apply the correct holiday calendar for your project.</p>"
+  ]
+}

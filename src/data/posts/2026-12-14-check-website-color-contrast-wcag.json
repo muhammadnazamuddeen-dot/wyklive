@@ -1,0 +1,23 @@
+{
+  "title": "How to Check Website Text Color Contrast Against WCAG",
+  "slug": "check-website-color-contrast-wcag",
+  "category": "Design",
+  "excerpt": "Calculate a text contrast ratio from hex colors and understand WCAG AA and AAA thresholds for normal and large text.",
+  "thumbnail": "/journal/photo-1561070791-2526d30994b5.webp",
+  "published": "2026-12-14",
+  "body": [
+    "<p>Website text contrast depends on the relative luminance of the text and its background. The contrast ratio compares the lighter luminance plus 0.05 with the darker luminance plus 0.05. Under WCAG minimum contrast criteria, most normal text needs at least 4.5:1 for Level AA, and eligible large text needs at least 3:1.</p>",
+    "<p>The <a href='https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html'>W3C explanation of minimum contrast</a> describes the criteria, exceptions and large text definition. Use the thresholds that apply to your specific design.</p>",
+    "<h2>Start with two actual colors</h2>",
+    "<p>Black (#000000) on white (#FFFFFF) gives a contrast ratio of 21:1. If both colors are white, their ratio is 1:1. These cases give you useful reference points when checking an unfamiliar tool or a design system.</p>",
+    "<p>How light a color looks is important, but the calculation uses linearized sRGB values. Two colors that seem visually distinct because of their hue can still have insufficient luminance contrast.</p>",
+    "<h2>Evaluate the result before rounding</h2>",
+    "<p>A ratio close to a boundary might display as 4.5 when shown to only one decimal place. If the true result is lower than 4.5, it fails the normal text threshold at that level. Use an unrounded comparison for the decision and keep enough displayed precision to understand why.</p>",
+    "<h2>Normal text, large text and design systems</h2>",
+    "<p>Check ordinary body text, captions, form placeholders and button labels separately. A headline might qualify as large text while a small button label does not. For interactive components, examine focus, hover and disabled states under the applicable accessibility criteria as well.</p>",
+    "<p>Save approved foreground/background pairs in your design system. If you use a brand orange for decorative accents, test its contrast wherever you want to put text on it. A complementary dark text color may meet a threshold that white text misses.</p>",
+    "<h2>When a color-pair test is not enough</h2>",
+    "<p>A gradient, image, transparency or dynamic background can produce different effective colors behind individual letters. Check the least favorable region in the rendered design. Contrast alone does not establish accessibility; navigation, keyboard behavior, semantics and other requirements also matter.</p>",
+    "<p>Open the <a href='/tools/color-contrast-checker'>WCAG color contrast checker</a> and enter two opaque hex colors. You receive the ratio, AA and AAA text checks and an example of the colors together. Use that evidence to make the actual pairing decision.</p>"
+  ]
+}

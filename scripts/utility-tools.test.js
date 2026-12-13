@@ -1,0 +1,95 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { gpa, finalGrade, breakEven, utm, wordCount, jsonFormat, contrast, tiles, dates, statistics } from '../src/tools/utility/calculations.js';
+
+const metrics = result => Object.fromEntries(result.metrics.map(item => [item.label, item.value]));
+test('GPA weights credit hours, allows zero points, rejects bad rows, zero credits and above-scale values', () => {
+  assert.equal(metrics(gpa({ scale: '4', courses: '4,3\n3.3,4\n3.7,3' }))['Weighted GPA'], '3.6300 / 4');
+  assert.equal(metrics(gpa({ scale: '5', courses: '0,2\n5,2' }))['Weighted GPA'], '2.5000 / 5');
+  for (const courses of ['','4,0','4.01,3','a,3','4,3,2','3,Infinity']) assert.throws(() => gpa({ scale: '4', courses }));
+});
+test('Final grade handles targets and completed courses', () => {
+  assert.equal(metrics(finalGrade({ coursework: '82,25\n90,35', target: '85' }))['Required remaining score'], '82.5%');
+  assert.equal(metrics(finalGrade({ coursework: '82,25\n90,35', target: '95' }))['Required remaining score'], '107.5% (unreachable)');
+  assert.equal(metrics(finalGrade({ coursework: '100,80', target: '70' }))['Required remaining score'], '0%');
+  assert.equal(metrics(finalGrade({ coursework: '80,100', target: '70' }))['Required remaining score'], 'No remaining work');
+  assert.throws(() => finalGrade({ coursework: '70,80\n90,30', target: '90' }));
+  assert.throws(() => finalGrade({ coursework: '70,80', target: '101' }));
+});
+test('Break-even uses integer minor currency units and whole-unit ceilings', () => {
+  const values = { fixed: '1210.00', price: '50', variable: '30', units: '75' };
+  const result = metrics(breakEven(values));
+  assert.equal(result['Break-even units'], '61');
+  assert.equal(result['Revenue at minimum whole-unit threshold'], '3,050.00');
+  assert.equal(result['Profit at planned sales'], '290.00');
+  assert.equal(metrics(breakEven({ fixed: '0.30', price: '0.20', variable: '0.10', units: '3' }))['Break-even units'], '3');
+  assert.equal(metrics(breakEven({ ...values, fixed: '0' }))['Break-even units'], '0');
+  assert.throws(() => breakEven({ ...values, price: '30' }));
+  assert.throws(() => breakEven({ ...values, fixed: '0.001' }));
+  assert.throws(() => breakEven({ ...values, units: '1.5' }));
+});
+test('UTM preserves other query parameters and hash, escapes values and validates URL', () => {
+  const data = { url: 'https://example.com/?plan=one&plan=two&utm_source=old&utm_term=stale#quote', source: 'linked in', medium: 'social', campaign: 'summer & sale', term: '', content: 'a/b' };
+  const result = new URL(utm(data).output);
+  assert.deepEqual(result.searchParams.getAll('plan'), ['one','two']);
+  assert.equal(result.searchParams.get('utm_source'), 'linked in');
+  assert.equal(result.searchParams.get('utm_campaign'), 'summer & sale');
+  assert.equal(result.searchParams.get('utm_content'), 'a/b');
+  assert.equal(result.searchParams.has('utm_term'), false);
+  assert.equal(result.hash, '#quote');
+  for (const url of ['javascript:alert(1)','https://user:password@example.com','example.com','file:///etc/passwd']) assert.throws(() => utm({ ...data, url }));
+  assert.throws(() => utm({ ...data, source: ' ' }));
+});
+test('Word counter handles punctuation, combining characters, emoji, blank text and reading time', () => {
+  const result = metrics(wordCount({ text: 'Hello, world!', speed: '120' }));
+  assert.equal(result.Words,'2'); assert.equal(result.Characters,'13'); assert.equal(result['Characters excluding whitespace'],'12');
+  assert.equal(result['Estimated reading time'],'0m 1s');
+  const unicode = metrics(wordCount({ text: 'e\u0301 👩‍💻\n\n你好', speed: '220' }));
+  assert.equal(unicode.Paragraphs,'2');
+  assert.equal(unicode.Characters,'7');
+  assert.equal(metrics(wordCount({text:'',speed:'220'})).Words,'0');
+  assert.throws(() => wordCount({text:'abc',speed:'0'}));
+});
+test('JSON formatter preserves precision and tokens; rejects invalid or excessive nesting', () => {
+  const sample='{"id":9007199254740993,"exp":1e999,"x":[{},[],"a\\n\\\"b"],"id":1}';
+  for (const indent of ['0','2','4']) {
+    const out=jsonFormat({text:sample,indent}).output;
+    assert.equal(jsonFormat({text:out,indent:'0'}).output,sample);
+    assert.doesNotThrow(() => JSON.parse(out));
+  }
+  for (const text of ['','{"a":1,}','{a:1}','[NaN]',"['x']", '['.repeat(101)+'0'+']'.repeat(101)]) assert.throws(() => jsonFormat({text,indent:'2'}));
+});
+test('WCAG contrast checks exact thresholds and shorthand colors', () => {
+  const result=metrics(contrast({foreground:'#000',background:'#fff'}));
+  assert.equal(result['Contrast ratio'],'21.0000:1'); assert.equal(result['AAA normal text (7:1)'],'Pass');
+  assert.equal(metrics(contrast({foreground:'FFF',background:'FFFFFF'}))['Contrast ratio'],'1.0000:1');
+  assert.equal(metrics(contrast({foreground:'#777',background:'#fff'}))['AA normal text (4.5:1)'],'Fail');
+  assert.equal(metrics(contrast({foreground:'#767676',background:'#fff'}))['AA normal text (4.5:1)'],'Pass');
+  assert.throws(() => contrast({foreground:'#abcd',background:'#fff'}));
+});
+test('Tile calculation rounds exact decimal ratios correctly and validates packs', () => {
+  const input={length:'4',width:'3',tileLength:'60',tileWidth:'60',waste:'10',perBox:'4'};
+  const result=metrics(tiles(input)); assert.equal(result['Estimated tiles'],'37');assert.equal(result['Boxes to buy'],'10');
+  assert.equal(metrics(tiles({...input,length:'1.2',width:'1.2',waste:'0'}))['Estimated tiles'],'4');
+  assert.equal(metrics(tiles({...input,length:'1.200001',width:'1.2',waste:'0'}))['Estimated tiles'],'5');
+  assert.throws(() => tiles({...input,perBox:'1.5'}));assert.throws(() => tiles({...input,tileWidth:'0'}));
+});
+test('Date duration handles leap days, inclusive intervals and weekdays', () => {
+  const input={start:'2026-12-14',end:'2026-12-21',inclusive:'no'};
+  assert.equal(metrics(dates(input))['Calendar days'],'7');
+  assert.equal(metrics(dates(input))['Monday–Friday days'],'5');
+  assert.equal(metrics(dates({...input,inclusive:'yes'}))['Monday–Friday days'],'6');
+  assert.equal(metrics(dates({start:'2024-02-28',end:'2024-03-01',inclusive:'no'}))['Calendar days'],'2');
+  assert.equal(metrics(dates({start:'0001-01-01',end:'0001-01-02',inclusive:'no'}))['Calendar days'],'1');
+  assert.throws(() => dates({start:'2026-02-29',end:'2026-03-01',inclusive:'no'}));
+  assert.throws(() => dates({...input,end:'2026-12-13'}));
+});
+test('Statistics checks types of spread, singleton, repeated numbers and numeric cancellation', () => {
+  const result=metrics(statistics({data:'2,4,4,4,5,5,7,9'}));
+  assert.equal(result.Mean,'5');assert.equal(result.Median,'4.5');assert.equal(result['Population SD'],'2');
+  assert.ok(Math.abs(Number(result['Sample SD'])-Math.sqrt(32/7))<1e-10);
+  assert.equal(metrics(statistics({data:'10'}))['Sample SD'],'Requires at least 2 values');
+  assert.equal(metrics(statistics({data:'2; 2; 2'}))['Population SD'],'0');
+  assert.ok(Math.abs(Number(metrics(statistics({data:'1e100,1,-1e100'})).Mean)-1/3)<1e-10);
+  assert.throws(()=>statistics({data:'1,abc'}));assert.throws(()=>statistics({data:''}));
+});

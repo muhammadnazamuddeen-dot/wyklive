@@ -1,0 +1,22 @@
+{
+  "title": "What Grade Do I Need on My Final Exam? A Weighted Grade Guide",
+  "slug": "calculate-required-final-exam-grade",
+  "category": "Study",
+  "excerpt": "Find your required final exam score using completed coursework weights, a target grade and a worked example.",
+  "thumbnail": "/journal/photo-1499951360447-b19be8fe80f5.webp",
+  "published": "2026-12-14",
+  "body": [
+    "<p>The score you need on a final exam depends on the points you have already earned toward your course grade and the percentage of the course that remains. Subtract your earned weighted points from your target and divide by the remaining assessment weight as a fraction.</p>",
+    "<h2>Calculate the grade you already earned</h2>",
+    "<p>Say a midterm counts for 25% of your course and you scored 82%. It adds 20.5 points to the final course grade. A project worth 35%, scored at 90%, adds another 31.5 points. You have earned 52 points out of the final 100, and the exam still accounts for 40%.</p>",
+    "<p>For an overall target of 85%, the exam needs to add 33 points. Divide 33 by 0.40 to find a required exam result of <strong>82.5%</strong>. In a course that uses whole-number exam scores, aim for at least 83 if fractional marks are impossible.</p>",
+    "<h2>There is a difference between current average and points earned</h2>",
+    "<p>On the completed assessments, the weighted average is 52 ÷ 0.60 = 86.67%. That tells you how you have performed so far. Your 52 earned points are what matter when calculating a final-grade target. A gradebook might show one of these numbers, depending on how it treats ungraded work.</p>",
+    "<h2>What if the target cannot be reached?</h2>",
+    "<p>Keep the same coursework but set a target of 95. The remaining exam would have to produce 43 weighted points. With only 40 available, the required mark is 107.5%. Even a perfect 100% score would give a final grade of 92%. Use that maximum to set a realistic target and check whether the course has bonus marks or reassessment opportunities.</p>",
+    "<p>Conversely, if you already have 70 weighted points and need at least 65 to pass, the threshold has been reached mathematically. Your course may still require a minimum exam score or completion of mandatory assessments, so check the syllabus.</p>",
+    "<h2>When more than one assessment remains</h2>",
+    "<p>If a quiz and final exam together make up 40%, the calculated required score is their weighted average. To plan different marks, estimate the contribution of one assessment and recalculate for the other. For example, a quiz worth 10% scored at 80% adds eight points, leaving the final exam requirement to cover the balance.</p>",
+    "<p>Try the <a href='/tools/final-grade-calculator'>final grade calculator</a> with your actual grades and weights. Include each completed assessment once, make sure the weights do not exceed 100%, and compare the required result with the grading policy.</p>"
+  ]
+}

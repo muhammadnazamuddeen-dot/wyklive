@@ -55,10 +55,10 @@ export default function BlogDetail({ article }) {
           className="prose"
           dangerouslySetInnerHTML={{ __html: article.content }}
         />
-        <div className="prose article-takeaway">
+        {(service || related.length > 0) && <div className="prose article-takeaway">
           {service && <p>Need help putting this into practice? <a href={servicePath(service)}>Explore {service.title.toLowerCase()}</a>.</p>}
           {related.length > 0 && <><h3>Related guides</h3><ul>{related.map(item => <li key={item.slug}><a href={'/blog/' + item.slug}>{item.title}</a></li>)}</ul></>}
-        </div>
+        </div>}
         <div className="reading-footer">
           <a
             className="text-link"

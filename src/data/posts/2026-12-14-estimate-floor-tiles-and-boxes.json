@@ -1,0 +1,22 @@
+{
+  "title": "How Many Floor Tiles Do I Need? Area and Box Calculation",
+  "slug": "estimate-floor-tiles-and-boxes",
+  "category": "Home improvement",
+  "excerpt": "Estimate tile quantities from room dimensions and tile size, add a waste allowance and calculate how many full boxes are needed.",
+  "thumbnail": "/journal/photo-1499951360447-b19be8fe80f5.webp",
+  "published": "2026-12-14",
+  "body": [
+    "<p>To estimate the number of tiles for a rectangular floor, calculate the area of the room and divide by the area of one tile. Add an allowance for cutting and breakage first, round the tile quantity up and then calculate the number of complete boxes.</p>",
+    "<h2>Use consistent measurement units</h2>",
+    "<p>Measure the floor in meters and the tile in centimeters, then convert tile dimensions into meters. A 60 cm × 60 cm tile measures 0.6 m × 0.6 m and covers 0.36 square meters in a simple area calculation.</p>",
+    "<p>Imagine a room measuring 4 m × 3 m. The floor covers 12 m². If you choose a 10% allowance for your planning estimate, the target material area is 13.2 m². Divide by 0.36 m² to obtain 36.6667 tiles. Round up to <strong>37 tiles</strong>.</p>",
+    "<h2>Calculate full boxes</h2>",
+    "<p>If each box contains four tiles, divide 37 by four and round up. You need ten boxes for a total of 40 tiles. The additional three tiles come from purchasing complete boxes. A supplier may list coverage per box; check that stated coverage as well as the number of pieces.</p>",
+    "<h2>Why the waste allowance depends on the layout</h2>",
+    "<p>A square room using a straight layout may require fewer cuts than a room with alcoves, angled walls or a diagonal pattern. Large tiles can be particularly sensitive to the shape of a room. Start with the allowance recommended for your installation and review actual placement and direction before buying.</p>",
+    "<p>For an irregular floor, divide it into simple rectangles, measure each and sum the area. Avoid counting an overlapping area twice. Deduct permanently excluded sections only after confirming that they will not be tiled. An area calculation cannot tell you how to reuse offcuts or whether a specific pattern fits.</p>",
+    "<h2>Before placing an order</h2>",
+    "<ul><li>Confirm room measurements at several points.</li><li>Check actual tile dimensions and manufacturer pack coverage.</li><li>Confirm the planned joint width and layout with the installer.</li><li>Plan spare tiles and ask about matching batches and returns.</li></ul>",
+    "<p>Use the <a href='/tools/tile-calculator'>tile quantity calculator</a> with your rectangle’s metric dimensions, tile length and width, allowance and tiles per box. Treat its count as a material estimate and compare it against an installation layout and supplier information.</p>"
+  ]
+}
