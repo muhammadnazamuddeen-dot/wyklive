@@ -1,0 +1,23 @@
+{
+  "title": "How to Spot Phishing Emails and Text Messages Before Clicking",
+  "slug": "recognize-phishing-emails-and-texts",
+  "category": "Technology",
+  "excerpt": "Recognize suspicious messages, verify claims independently, report phishing and respond if you have entered personal information.",
+  "thumbnail": "/journal/phishing-check.webp",
+  "imageAlt": "Person reviewing an unexpected message on a laptop",
+  "published": "2026-12-14",
+  "body": [
+    "<p>Phishing messages try to persuade recipients to disclose sensitive information, follow an unsafe link or open an unexpected attachment. Some imitate banks, delivery companies, employers or university services. You can reduce risk by pausing and checking the request independently.</p>",
+    "<h2>Look at the claim and the action requested</h2>",
+    "<p>A message might announce a missed parcel, a problem with your account or an urgent payment. Consider whether the request was expected and whether it asks you to use an unfamiliar link, share a password or provide financial details. CISA's <a href='https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-Phishing-Tip-Sheet.pdf'>phishing guidance</a> lists urgent language, unexpected attachments and mismatched sender addresses among the warning signs.</p>",
+    "<h2>Verify through a trusted route</h2>",
+    "<p>If the message claims to be from a service you use, open its official app or type the known website address yourself. Check whether the message appears in the service's own notification area. Use a telephone number from an official source if you need to speak to someone. Avoid using contact information supplied inside the suspicious message.</p>",
+    "<h2>Be careful with apparent sender details</h2>",
+    "<p>Names and logos can be imitated. Check the full sender address when available, and remember that a convincing spelling or familiar visual identity is insufficient to establish authenticity. A legitimate-looking message can still be associated with a compromised account.</p>",
+    "<h2>Report and remove the message</h2>",
+    "<p>Use your email, messaging or organization’s security-reporting feature. Follow workplace or university procedures when the message concerns an account managed by them. The <a href='https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams'>FTC phishing resource</a> provides additional guidance on reporting suspicious emails and texts.</p>",
+    "<h2>If you already entered your login details</h2>",
+    "<p>Open the legitimate service directly and change the affected password. If you reused it elsewhere, update those accounts too. Review account sessions and security settings, enable multifactor authentication if supported, and contact the relevant organization promptly. If you shared payment details, contact your financial institution using its official channel.</p>",
+    "<p>Building a habit of verifying unusual requests independently is more reliable than relying on spelling mistakes or visual appearance alone.</p>"
+  ]
+}

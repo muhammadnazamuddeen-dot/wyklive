@@ -36,8 +36,7 @@ export default function Blog({ limit }) {
             </a>
           ) : (
             <p>
-              Practical guides to commissioning a website, shaping a brand and
-              finding customers.
+              Practical reading on everyday life, studies, careers, technology and small business.
             </p>
           )}
         </div>

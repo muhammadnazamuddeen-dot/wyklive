@@ -91,7 +91,6 @@ export default function UtilityForm({ tool }) {
         <h2>How it works</h2>
         <p>{tool.method}</p>
         {tool.source && <p><a href={tool.source[1]} target="_blank" rel="noreferrer">{tool.source[0]}</a></p>}
-        <a className="text-link" href={'/blog/' + tool.guide}>Read the step-by-step guide</a>
       </section>
     </div>
   );

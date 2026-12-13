@@ -23,6 +23,7 @@ export const journal = [[null, cipherGuide], ...Object.entries(posts)]
       category: post.category,
       excerpt: post.excerpt,
       thumbnail: post.thumbnail,
+      imageAlt: post.imageAlt,
       content,
       published,
       date: dateFormat.format(new Date(published)),

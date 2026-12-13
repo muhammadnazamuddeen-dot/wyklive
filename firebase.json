@@ -12,6 +12,58 @@
         "source": "**",
         "destination": "/index.html"
       }
+    ],
+    "redirects": [
+      {
+        "source": "/blog/calculate-credit-weighted-gpa",
+        "destination": "/tools/gpa-calculator",
+        "type": 301
+      },
+      {
+        "source": "/blog/calculate-required-final-exam-grade",
+        "destination": "/tools/final-grade-calculator",
+        "type": 301
+      },
+      {
+        "source": "/blog/calculate-break-even-sales-units",
+        "destination": "/tools/break-even-calculator",
+        "type": 301
+      },
+      {
+        "source": "/blog/utm-parameters-campaign-tracking",
+        "destination": "/tools/utm-builder",
+        "type": 301
+      },
+      {
+        "source": "/blog/word-count-character-count-reading-time",
+        "destination": "/tools/word-counter",
+        "type": 301
+      },
+      {
+        "source": "/blog/format-validate-json-without-changing-data",
+        "destination": "/tools/json-formatter",
+        "type": 301
+      },
+      {
+        "source": "/blog/check-website-color-contrast-wcag",
+        "destination": "/tools/color-contrast-checker",
+        "type": 301
+      },
+      {
+        "source": "/blog/estimate-floor-tiles-and-boxes",
+        "destination": "/tools/tile-calculator",
+        "type": 301
+      },
+      {
+        "source": "/blog/calculate-days-between-dates",
+        "destination": "/tools/date-duration-calculator",
+        "type": 301
+      },
+      {
+        "source": "/blog/mean-median-standard-deviation-explained",
+        "destination": "/tools/statistics-calculator",
+        "type": 301
+      }
     ]
   }
 }

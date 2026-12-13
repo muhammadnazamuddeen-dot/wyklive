@@ -47,7 +47,7 @@ export default function BlogDetail({ article }) {
         <img
           className="reading-image"
           src={article.thumbnail}
-          alt=""
+          alt={article.imageAlt || ''}
           width="1200"
           height="600"
         />

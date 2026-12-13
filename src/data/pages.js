@@ -19,8 +19,8 @@ export const pages = {
   '/tools': ['Free Online Tools | Wyklive', 'Use free online calculators and utilities for study, business, marketing, writing, development, design, home improvement, planning and data analysis.'],
   ...Object.fromEntries(tools.map(t => ['/tools/' + t.slug, [t.name + ' | Wyklive', t.description]])),
   '/blog': [
-    'Small Business Web Design & Marketing Guides | Wyklive',
-    'Practical guides for small businesses on website design, customer enquiries, branding, social media and local SEO.',
+    'Practical Life, Career & Business Guides | Wyklive',
+    'Explore practical articles on studying, careers, everyday productivity, technology, home life and small business.',
   ],
   '/contact': [
     'Contact Wyklive | Request a Website or Marketing Quote',
