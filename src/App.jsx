@@ -101,7 +101,7 @@ export default function App({ pathname = window.location.pathname }) {
         {path === '/commercial-cleaning-websites' && <CleaningWebsites />}
         {path === '/blog' && <Blog />}
         {article && <BlogDetail article={article} />}
-        {(requested === '/blog' || requested === '/tool') && (
+        {(path === '/blog' || article || toolsPage) && (
           <Suspense fallback={null}>
             <Advertisement />
           </Suspense>
