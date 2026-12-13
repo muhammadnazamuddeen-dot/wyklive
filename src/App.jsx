@@ -1,6 +1,5 @@
-import Advertisement from './components/Advertisement';
 import Tools from './components/Tools';
-import { useEffect } from 'react';
+import { lazy, Suspense, useEffect } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Services from './components/Services';
@@ -19,6 +18,8 @@ import { pages } from './data/pages';
 import CleaningWebsites from './components/CleaningWebsites';
 import ServicePage from './components/ServicePage';
 import { servicePages, servicePath } from './data/servicePages';
+
+const Advertisement = lazy(() => import('./components/Advertisement'));
 
 export default function App({ pathname = window.location.pathname }) {
   const requested = pathname.replace(/\/+$/, '') || '/';
@@ -100,7 +101,11 @@ export default function App({ pathname = window.location.pathname }) {
         {path === '/commercial-cleaning-websites' && <CleaningWebsites />}
         {path === '/blog' && <Blog />}
         {article && <BlogDetail article={article} />}
-        {(path === '/blog' || article || toolsPage) && <Advertisement />}
+        {(requested === '/blog' || requested === '/tool') && (
+          <Suspense fallback={null}>
+            <Advertisement />
+          </Suspense>
+        )}
         {toolsPage && <Tools workbook={path !== '/tools'} />}
         <ProjectInquiry standalone={path === '/contact'} />
       </main>
