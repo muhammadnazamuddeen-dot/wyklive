@@ -5,7 +5,7 @@ export const pages = {
   ...Object.fromEntries(servicePages.map(service => [servicePath(service), [service.title + ' | Wyklive', service.description]])),
   '/': [
     'Small Business Web Design & SEO | Wyklive',
-    'Wyklive is a web design and digital marketing studio in Gujrat, Pakistan. We build custom business websites and offer local SEO, branding and social media design.',
+    'Wyklive is a web design and digital marketing studio offering custom business websites, SEO, brand identity and social media design for clients worldwide.',
   ],
   '/services': [
     'Web Design & Digital Marketing Services | Wyklive',
@@ -24,6 +24,6 @@ export const pages = {
   ],
   '/contact': [
     'Contact Wyklive | Get a Web Design or Marketing Quote',
-    'Request a project quote for web design, SEO, branding or marketing. Contact Wyklive in Gujrat, Pakistan, by form, email or WhatsApp.',
+    'Request a project quote for web design, SEO, branding or marketing. Contact Wyklive by form, email or WhatsApp.',
   ],
 };

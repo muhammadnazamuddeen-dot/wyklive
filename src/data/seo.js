@@ -21,8 +21,6 @@ const organization = {
   telephone: siteData.phone.replaceAll(' ', ''),
   address: {
     '@type': 'PostalAddress',
-    addressLocality: 'Gujrat',
-    addressRegion: 'Punjab',
     addressCountry: 'PK',
   },
   founder: { '@id': founderId },

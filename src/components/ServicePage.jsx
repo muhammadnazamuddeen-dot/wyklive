@@ -12,7 +12,7 @@ export default function ServicePage({ service }) {
           <a href="/services" className="text-link">All services</a>
           <div className="section-head service-page-heading">
             <div>
-              <p className="eyebrow"><span className="dash" />Wyklive · Gujrat, Pakistan</p>
+              <p className="eyebrow"><span className="dash" />Wyklive · Digital Studio</p>
               <h1>{service.title}<span className="dot">.</span></h1>
               <p className="lead">{service.intro}</p>
               <a href={contactUrl} className="button accent">Discuss your project <ArrowUpRight size={18} /></a>

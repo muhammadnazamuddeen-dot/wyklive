@@ -15,7 +15,7 @@ export default function Hero() {
           <em>businesses grow.</em>
         </h1>
         <p className="lead">
-          Wyklive is a digital design agency in Gujrat, Pakistan. We create websites, brand identities and search-friendly content for small businesses, with a clear path from discovery to enquiry.
+          Wyklive is a digital design agency serving clients worldwide. We create websites, brand identities and search-friendly content for small businesses, with a clear path from discovery to enquiry.
         </p>
         <div className="actions">
           <a className="button accent" href="/contact">

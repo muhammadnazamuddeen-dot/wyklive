@@ -171,7 +171,7 @@ export default function Contact() {
                 {siteData.location}
               </h3>
               <p style={{ color: 'var(--text-muted)', fontSize: '1rem', lineHeight: 1.7, marginBottom: '2.5rem' }}>
-                We are based in Gujrat, Pakistan and work with clients in the US, UK, Europe and UAE.
+                We are based in Pakistan and work with clients in the US, UK, Europe and UAE.
               </p>
 
               {/* Direct CEO & Agency Details */}

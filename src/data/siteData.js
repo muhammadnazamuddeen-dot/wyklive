@@ -4,7 +4,7 @@ import ceoImage from '../assets/ceo-profile.jpeg';
 export const siteData = {
   agencyName: "Wyklive",
   tagline: "Web design, logo and marketing for small businesses",
-  location: "Gujrat, Pakistan",
+  location: "Pakistan",
   email: "nizam@wyklive.dev",
   phone: "+92 315 7188060",
   whatsappUrl: "https://wa.me/923157188060",
@@ -13,7 +13,7 @@ export const siteData = {
     name: "Muhammad Nazam Ud deen",
     role: "Founder & CEO of Wyklive",
     image: ceoImage,
-    bio: "Muhammad Nazam Ud deen started Wyklive in Gujrat, Pakistan. He designs websites, logos and marketing for small businesses, and works directly with every client from the first call to the final launch.",
+    bio: "Muhammad Nazam Ud deen founded Wyklive. He designs websites, logos and marketing for small businesses, and works directly with every client from the first call to the final launch.",
     email: "nizam@wyklive.dev",
     phone: "+92 315 7188060",
     quote: "We build websites that help small businesses grow."
@@ -58,7 +58,7 @@ export const siteData = {
   faqs: [
     {
       question: "Where is Wyklive based?",
-      answer: "We are based in Gujrat, Pakistan, and we work with clients in the US, UK, Europe and UAE."
+      answer: "We are based in Pakistan and we work with clients in the US, UK, Europe and UAE."
     },
     {
       question: "Who will work on my project?",
