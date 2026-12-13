@@ -7,6 +7,10 @@ export const pages = {
     'Services | Wyklive',
     'Explore web design, brand identity, social media and local search services.',
   ],
+  '/commercial-cleaning-websites': [
+    'Commercial Cleaning Website Design | Wyklive',
+    'Website design for commercial cleaning and janitorial companies. Explore service pages, local search foundations and a free mobile website checklist.',
+  ],
   '/blog': [
     'Studio Journal | Wyklive',
     'Practical guides to websites, branding and marketing for small business owners.',

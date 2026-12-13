@@ -63,6 +63,11 @@ export default function Services({ standalone = false }) {
             );
           })}
         </div>
+        <div className="industry-link">
+          <h3>Websites for commercial cleaning companies</h3>
+          <p>See how we design around service areas, walkthrough requests and mobile enquiries.</p>
+          <a className="text-link" href="/commercial-cleaning-websites">Explore cleaning website design <ArrowUpRight size={16} /></a>
+        </div>
       </div>
     </section>
   );

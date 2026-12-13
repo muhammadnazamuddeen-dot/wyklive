@@ -14,6 +14,7 @@ import WhatsAppButton from './components/WhatsAppButton';
 import { siteData } from './data/siteData';
 
 import { pages } from './data/pages';
+import CleaningWebsites from './components/CleaningWebsites';
 
 export default function App({ pathname = window.location.pathname }) {
   const requested = pathname.replace(/\/+$/, '') || '/';
@@ -89,6 +90,7 @@ export default function App({ pathname = window.location.pathname }) {
             <Faq />
           </>
         )}
+        {path === '/commercial-cleaning-websites' && <CleaningWebsites />}
         {path === '/blog' && <Blog />}
         {article && <BlogDetail article={article} />}
         <ProjectInquiry standalone={path === '/contact'} />
