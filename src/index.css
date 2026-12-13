@@ -1027,3 +1027,14 @@ footer p,
 @media (max-width: 800px) {
   .cleaning-split { grid-template-columns: 1fr; }
 }
+
+.service-page-heading {
+  margin: 28px 0 0;
+}
+.service-page-heading h1 {
+  font-size: clamp(2.8rem, 5.5vw, 5.8rem);
+}
+.service-page-heading .lead {
+  margin: 22px 0;
+  max-width: 65ch;
+}

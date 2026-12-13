@@ -28,28 +28,28 @@ export const siteData = {
     {
       id: "web-design",
       title: "Web Design & Development",
-      desc: "A fast, mobile-friendly website that is easy to use and helps visitors contact you.",
+      desc: "Custom business websites with mobile-friendly layouts, clear service pages and a practical path to request a quote.",
       iconName: "Palette",
       features: ["Custom design", "Mobile-friendly", "Fast to load", "Easy to contact you"]
     },
     {
       id: "digital-marketing",
       title: "Social Media Marketing",
-      desc: "Simple, clear posts and ads that show what your business offers and bring people to you.",
+      desc: "Social media content planning and graphics that explain your services, build recognition and guide visitors to your website.",
       iconName: "TrendingUp",
       features: ["Post designs", "Page setup", "Ad designs", "Regular posts"]
     },
     {
       id: "seo-optimization",
       title: "SEO",
-      desc: "Help customers find your business on Google when they search for what you offer.",
+      desc: "Local SEO, technical checks and on-page content improvements that help search engines discover and understand your services.",
       iconName: "Search",
       features: ["Google setup", "Page titles and keywords", "Fast pages", "Local search"]
     },
     {
       id: "branding",
       title: "Graphic Design & Brand Identity",
-      desc: "A logo and a clear look for your business, so people remember you.",
+      desc: "A cohesive logo, colour palette, typography and visual system for your website, social profiles and business materials.",
       iconName: "Sparkles",
       features: ["Logo design", "Colours and fonts", "Social media designs", "Simple brand guide"]
     }

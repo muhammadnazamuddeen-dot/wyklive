@@ -1,7 +1,7 @@
 import { build } from 'vite';
 import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
-import { join } from 'node:path';
+import { join, dirname } from 'node:path';
 
 function escapeHtml(value) {
   return value.replaceAll('&', '&amp;').replaceAll('"', '&quot;')
@@ -31,6 +31,7 @@ function pageHtml(template, { title, description, schema, markup, path }) {
       Object.hasOwn(fields, name)
         ? '<meta ' + attr + '="' + name + '" content="' + escapeHtml(fields[name]) + '" />'
         : tag)
+    .replace('"@type": "CreativeAgency"', '"@type": "Organization"')
     .replace('</head>', () => metadata + '</head>')
     .replace('<div id="root"></div>', () => '<div id="root">' + markup + '</div>');
 }
@@ -48,8 +49,10 @@ try {
   await mkdir('dist/blog', { recursive: true });
   for (const page of renderPages()) {
     const file = page.path === '/' ? 'dist/index.html' : 'dist' + page.path + '.html';
+    await mkdir(dirname(file), { recursive: true });
     await writeFile(file, pageHtml(template, page));
-    urls.push('  <url><loc>https://wyklive.dev' + page.path + '</loc></url>');
+    const lastmod = page.lastmod ? '<lastmod>' + page.lastmod + '</lastmod>' : '';
+    urls.push('  <url><loc>https://wyklive.dev' + page.path + '</loc>' + lastmod + '</url>');
   }
   await writeFile('dist/sitemap.xml', [
     '<?xml version="1.0" encoding="UTF-8"?>',

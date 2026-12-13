@@ -26,7 +26,7 @@ export function* renderPages() {
       image: 'https://wyklive.dev' + thumbnail,
     };
     yield {
-      path, title: title + ' | Wyklive', description: excerpt, schema,
+      path, title: title + ' | Wyklive', description: excerpt, schema, lastmod: schema.datePublished,
       markup: renderToString(<App pathname={path} />),
     };
   }

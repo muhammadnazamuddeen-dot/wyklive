@@ -1,4 +1,5 @@
 import { siteData } from '../data/siteData';
+import { servicePages, servicePath } from '../data/servicePages';
 export default function Footer() {
   return (
     <footer>
@@ -7,11 +8,11 @@ export default function Footer() {
           <a href="/" className="footer-brand">
             Wyklive<span>.</span>
           </a>
-          <p>Independent design studio in {siteData.location}.</p>
+          <p>Web design, local SEO, branding and social media services in {siteData.location}.</p>
         </div>
         <nav aria-label="Footer navigation">
-          <a href="/services">Services</a>
-          <a href="/#what-we-make">What we make</a>
+          {servicePages.map(service => <a key={service.id} href={servicePath(service)}>{siteData.services.find(item => item.id === service.id).title}</a>)}
+          <a href="/commercial-cleaning-websites">Cleaning websites</a>
           <a href="/#how-we-work">Process</a>
           <a href="/#studio">Studio</a>
           <a href="/blog">Journal</a>

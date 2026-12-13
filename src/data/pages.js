@@ -1,22 +1,25 @@
+import { servicePages, servicePath } from './servicePages';
+
 export const pages = {
+  ...Object.fromEntries(servicePages.map(service => [servicePath(service), [service.title + ' | Wyklive', service.description]])),
   '/': [
-    'Wyklive | Web Design, Branding & Marketing for Small Businesses',
-    'Independent design studio in Gujrat, Pakistan. Websites, identities and digital marketing for small businesses.',
+    'Small Business Web Design, SEO & Branding | Wyklive',
+    'Wyklive is an independent digital agency in Gujrat, Pakistan. Get custom websites, local SEO, logo design and social media marketing for your small business.',
   ],
   '/services': [
-    'Services | Wyklive',
-    'Explore web design, brand identity, social media and local search services.',
+    'Web Design, SEO, Branding & Social Media Services | Wyklive',
+    'Explore Wyklive’s website development, local SEO, brand identity and social media design services. Discuss your goals and receive a project quote.',
   ],
   '/commercial-cleaning-websites': [
     'Commercial Cleaning Website Design | Wyklive',
     'Website design for commercial cleaning and janitorial companies. Explore service pages, local search foundations and a free mobile website checklist.',
   ],
   '/blog': [
-    'Studio Journal | Wyklive',
-    'Practical guides to websites, branding and marketing for small business owners.',
+    'Small Business Web Design & Marketing Guides | Wyklive',
+    'Practical guides for small businesses on website design, customer enquiries, branding, social media and local SEO.',
   ],
   '/contact': [
-    'Start a Project | Wyklive',
-    'Tell Wyklive about your project or reach the studio directly by email or WhatsApp.',
+    'Contact Wyklive | Request a Website or Marketing Quote',
+    'Request a project quote for web design, SEO, branding or marketing. Contact Wyklive in Gujrat, Pakistan, by form, email or WhatsApp.',
   ],
 };

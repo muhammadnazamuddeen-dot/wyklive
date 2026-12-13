@@ -7,16 +7,15 @@ export default function Hero() {
       <div className="hero-copy">
         <p className="eyebrow">
           <span className="dash" />
-          Independent design studio
+          Web design · SEO · Branding
         </p>
         <h1>
-          Small business.
+          Websites that help
           <br />
-          <em>Big presence.</em>
+          <em>businesses grow.</em>
         </h1>
         <p className="lead">
-          Websites, brand identities and marketing for small businesses ready to
-          reach their next customer.
+          Wyklive is a digital design agency in Gujrat, Pakistan. We create websites, brand identities and search-friendly content for small businesses, with a clear path from discovery to enquiry.
         </p>
         <div className="actions">
           <a className="button accent" href="/contact">

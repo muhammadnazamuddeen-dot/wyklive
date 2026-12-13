@@ -36,7 +36,7 @@ export default function Navbar({ path }) {
               key={href}
               href={href}
               aria-current={
-                path === href || (href === '/blog' && path.startsWith('/blog/'))
+                path === href || (href === '/blog' && path.startsWith('/blog/')) || (href === '/services' && (path.startsWith('/services/') || path === '/commercial-cleaning-websites'))
                   ? 'page'
                   : undefined
               }

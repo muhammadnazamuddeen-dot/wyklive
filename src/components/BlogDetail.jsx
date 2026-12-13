@@ -1,8 +1,12 @@
 import { useState } from 'react';
 import { ArrowLeft, ArrowUpRight, Share2 } from 'lucide-react';
 import { siteData } from '../data/siteData';
+import { servicePages, servicePath } from '../data/servicePages';
 
 export default function BlogDetail({ article }) {
+  const serviceId = { Website: 'web-design', SEO: 'seo-optimization', Branding: 'branding', Marketing: 'digital-marketing' }[article.category];
+  const service = servicePages.find(item => item.id === serviceId);
+  const related = siteData.articles.filter(item => item.slug !== article.slug && item.category === article.category).slice(0, 2);
   const [shareStatus, setShareStatus] = useState('');
   async function share() {
     try {
@@ -51,6 +55,10 @@ export default function BlogDetail({ article }) {
           className="prose"
           dangerouslySetInnerHTML={{ __html: article.content }}
         />
+        <div className="prose article-takeaway">
+          {service && <p>Need help putting this into practice? <a href={servicePath(service)}>Explore {service.title.toLowerCase()}</a>.</p>}
+          {related.length > 0 && <><h3>Related guides</h3><ul>{related.map(item => <li key={item.slug}><a href={'/blog/' + item.slug}>{item.title}</a></li>)}</ul></>}
+        </div>
         <div className="reading-footer">
           <a
             className="text-link"

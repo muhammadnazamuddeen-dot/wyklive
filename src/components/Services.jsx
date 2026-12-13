@@ -6,6 +6,7 @@ import {
   Megaphone,
 } from 'lucide-react';
 import { siteData } from '../data/siteData';
+import { servicePages, servicePath } from '../data/servicePages';
 
 const icons = {
   'web-design': Monitor,
@@ -28,7 +29,7 @@ export default function Services({ standalone = false }) {
               Services
             </p>
             <Heading>
-              What we do<span className="dot">.</span>
+              Web design &amp; digital marketing<span className="dot">.</span>
             </Heading>
           </div>
           {!standalone && (
@@ -40,12 +41,13 @@ export default function Services({ standalone = false }) {
         <div className="service-grid">
           {siteData.services.map((service) => {
             const Icon = icons[service.id];
+            const page = servicePages.find(item => item.id === service.id);
             return (
               <article key={service.id} className="service">
                 <Icon size={28} strokeWidth={1.5} />
                 <div>
                   <h3>
-                    <a href={'/contact?service=' + service.id}>
+                    <a href={servicePath(page)}>
                       {service.title}
                       <ArrowUpRight size={19} />
                     </a>

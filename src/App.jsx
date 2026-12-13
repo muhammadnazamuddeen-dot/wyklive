@@ -15,6 +15,8 @@ import { siteData } from './data/siteData';
 
 import { pages } from './data/pages';
 import CleaningWebsites from './components/CleaningWebsites';
+import ServicePage from './components/ServicePage';
+import { servicePages, servicePath } from './data/servicePages';
 
 export default function App({ pathname = window.location.pathname }) {
   const requested = pathname.replace(/\/+$/, '') || '/';
@@ -27,6 +29,7 @@ export default function App({ pathname = window.location.pathname }) {
       : requested.startsWith('/blog/')
         ? '/blog'
         : '/';
+  const service = servicePages.find(item => servicePath(item) === path);
   const [title, description] = article
     ? [article.title + ' | Wyklive', article.excerpt]
     : pages[path];
@@ -90,6 +93,7 @@ export default function App({ pathname = window.location.pathname }) {
             <Faq />
           </>
         )}
+        {service && <ServicePage service={service} />}
         {path === '/commercial-cleaning-websites' && <CleaningWebsites />}
         {path === '/blog' && <Blog />}
         {article && <BlogDetail article={article} />}
