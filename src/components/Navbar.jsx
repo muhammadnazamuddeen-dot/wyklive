@@ -7,7 +7,7 @@ const links = [
   ['/#what-we-make', 'What we make'],
   ['/#studio', 'Studio'],
   ['/blog', 'Journal'],
-  ['/tools', 'Tools'],
+  ['/tool', 'Tool'],
 ];
 export default function Navbar({ path }) {
   const [open, setOpen] = useState(false);
@@ -37,7 +37,7 @@ export default function Navbar({ path }) {
               key={href}
               href={href}
               aria-current={
-                path === href || (href === '/tools' && path.startsWith('/tools/')) || (href === '/blog' && path.startsWith('/blog/')) || (href === '/services' && (path.startsWith('/services/') || path === '/commercial-cleaning-websites'))
+                path === href || (href === '/tool' && (path === '/tools' || path.startsWith('/tools/'))) || (href === '/blog' && path.startsWith('/blog/')) || (href === '/services' && (path.startsWith('/services/') || path === '/commercial-cleaning-websites'))
                   ? 'page'
                   : undefined
               }

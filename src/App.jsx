@@ -31,7 +31,7 @@ export default function App({ pathname = window.location.pathname }) {
       : requested.startsWith('/blog/')
         ? '/blog'
         : '/';
-  const toolsPage = path === "/tools" || path === "/tools/cipherlab";
+  const toolsPage = ['/tool', '/tools', '/tools/cipherlab'].includes(path);
   const service = servicePages.find(item => servicePath(item) === path);
   const [title, description] = article
     ? [article.title + ' | Wyklive', article.excerpt]
@@ -100,8 +100,8 @@ export default function App({ pathname = window.location.pathname }) {
         {path === '/commercial-cleaning-websites' && <CleaningWebsites />}
         {path === '/blog' && <Blog />}
         {article && <BlogDetail article={article} />}
-        {toolsPage && <Tools workbook={path === "/tools/cipherlab"} />}
-        {(path === "/blog" || article || toolsPage) && <Advertisement />}
+        {(path === '/blog' || article || toolsPage) && <Advertisement />}
+        {toolsPage && <Tools workbook={path !== '/tools'} />}
         <ProjectInquiry standalone={path === '/contact'} />
       </main>
       <Footer />
