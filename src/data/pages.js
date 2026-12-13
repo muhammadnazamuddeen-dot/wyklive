@@ -4,11 +4,11 @@ import { servicePages, servicePath } from './servicePages';
 export const pages = {
   ...Object.fromEntries(servicePages.map(service => [servicePath(service), [service.title + ' | Wyklive', service.description]])),
   '/': [
-    'Small Business Web Design, SEO & Branding | Wyklive',
-    'Wyklive is an independent digital agency in Gujrat, Pakistan. Get custom websites, local SEO, logo design and social media marketing for your small business.',
+    'Small Business Web Design & SEO | Wyklive',
+    'Wyklive is a web design and digital marketing studio in Gujrat, Pakistan. We build custom business websites and offer local SEO, branding and social media design.',
   ],
   '/services': [
-    'Web Design, SEO, Branding & Social Media Services | Wyklive',
+    'Web Design & Digital Marketing Services | Wyklive',
     'Explore Wyklive’s website development, local SEO, brand identity and social media design services. Discuss your goals and receive a project quote.',
   ],
   '/commercial-cleaning-websites': [
@@ -16,14 +16,14 @@ export const pages = {
     'Website design for commercial cleaning and janitorial companies. Explore service pages, local search foundations and a free mobile website checklist.',
   ],
   '/tool': ['Tool | CipherLab by Wyklive', 'Explore ten ciphers with interactive encryption, decryption and printable step-by-step calculations.'],
-  '/tools': ['Free Online Tools | Wyklive', 'Use free online calculators and utilities for study, business, marketing, writing, development, design, home improvement, planning and data analysis.'],
-  ...Object.fromEntries(tools.map(t => ['/tools/' + t.slug, [t.name + ' | Wyklive', t.description]])),
+  '/tools': ['Free Online Calculators & Tools | Wyklive', 'Use free online calculators and utilities for study, business, marketing, writing, development, design, home improvement, planning and data analysis.'],
+  ...Object.fromEntries(tools.map(t => ['/tools/' + t.slug, [(t.slug === 'cipherlab' ? 'CipherLab: Classical Cipher Solver' : t.name) + ' | Wyklive', t.description]])),
   '/blog': [
-    'Practical Life, Career & Business Guides | Wyklive',
+    'Everyday Life, Career & Business Guides | Wyklive',
     'Explore practical articles on studying, careers, everyday productivity, technology, home life and small business.',
   ],
   '/contact': [
-    'Contact Wyklive | Request a Website or Marketing Quote',
+    'Contact Wyklive | Get a Web Design or Marketing Quote',
     'Request a project quote for web design, SEO, branding or marketing. Contact Wyklive in Gujrat, Pakistan, by form, email or WhatsApp.',
   ],
 };

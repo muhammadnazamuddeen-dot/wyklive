@@ -15,6 +15,7 @@ import WhatsAppButton from './components/WhatsAppButton';
 import { siteData } from './data/siteData';
 
 import { pages } from './data/pages';
+import { getSeo, metaAttribute } from './data/seo';
 import CleaningWebsites from './components/CleaningWebsites';
 import ServicePage from './components/ServicePage';
 import { servicePages, servicePath } from './data/servicePages';
@@ -34,10 +35,6 @@ export default function App({ pathname = window.location.pathname }) {
         : '/';
   const toolsPage = path === '/tool' || path === '/tools' || path.startsWith('/tools/');
   const service = servicePages.find(item => servicePath(item) === path);
-  const [title, description] = article
-    ? [article.title + ' | Wyklive', article.excerpt]
-    : pages[path];
-
   useEffect(() => {
     if (window.location.pathname !== path) {
       window.history.replaceState(
@@ -46,30 +43,24 @@ export default function App({ pathname = window.location.pathname }) {
         path + window.location.search + window.location.hash,
       );
     }
-    const canonical = 'https://wyklive.dev' + path;
-    document.title = title;
-    document.querySelector('link[rel="canonical"]').href = canonical;
-    for (const key of [
-      'description',
-      'twitter:description',
-      'og:description',
-    ]) {
-      document.querySelector(
-        `meta[name="${key}"],meta[property="${key}"]`,
-      ).content = description;
+    const seo = getSeo(path, article);
+    document.title = seo.title;
+    document.querySelector('link[rel="canonical"]').href = seo.url;
+    for (const [key, value] of Object.entries(seo.meta)) {
+      const attribute = metaAttribute(key);
+      let element = document.querySelector(`meta[${attribute}="${key}"]`);
+      if (!element) {
+        element = document.createElement('meta');
+        element.setAttribute(attribute, key);
+        document.head.append(element);
+      }
+      element.content = value;
     }
-    for (const key of ['og:title', 'twitter:title']) {
-      document.querySelector(
-        `meta[name="${key}"],meta[property="${key}"]`,
-      ).content = title;
-    }
-    document.querySelector('meta[property="og:url"]').content = canonical;
-    document.querySelector('meta[property="og:type"]').content = article
-      ? 'article'
-      : 'website';
+    const structuredData = document.getElementById('wyklive-structured-data');
+    if (structuredData) structuredData.textContent = JSON.stringify(seo.schema);
     if (window.location.hash)
       document.getElementById(window.location.hash.slice(1))?.scrollIntoView();
-  }, [path, title, description, article]);
+  }, [path, article]);
 
   return (
     <>

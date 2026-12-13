@@ -1,5 +1,5 @@
 import { build } from 'vite';
-import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { access, mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 import { join, dirname } from 'node:path';
 
@@ -8,31 +8,23 @@ function escapeHtml(value) {
     .replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 }
 
-function pageHtml(template, { title, description, schema, markup, path }) {
-  const url = 'https://wyklive.dev' + path;
-  const fields = {
-    description,
-    'og:title': title,
-    'twitter:title': title,
-    'og:description': description,
-    'twitter:description': description,
-    'og:url': url,
-    'og:type': schema ? 'article' : 'website',
-    'og:image': schema?.image || 'https://wyklive.dev/logo.png',
-    'twitter:image': schema?.image || 'https://wyklive.dev/logo.png',
-  };
-  const metadata = schema
-    ? '<script type="application/ld+json">' + JSON.stringify(schema).replaceAll('<', '\\u003c') + '</script>'
-    : '';
+function pageHtml(template, { title, url, meta, schema, markup }) {
+  const tags = Object.entries(meta).map(([key, value]) => {
+    const attribute = key.startsWith('og:') || key.startsWith('article:') ? 'property' : 'name';
+    return '<meta ' + attribute + '="' + key + '" content="' + escapeHtml(value) + '" />';
+  }).join('\n    ');
+  const structured = '<script type="application/ld+json" id="wyklive-structured-data">' +
+    JSON.stringify(schema).replaceAll('<', '\\u003c') + '</script>';
+
+  // Retain favicon, verification tokens, viewport and all other unrelated
+  // head entries. Replace the SEO metadata once per pre-rendered document.
+  const oldMeta = /<meta (?:name|property)="(?:description|keywords|author|robots|theme-color|og:[^"]+|twitter:[^"]+|article:[^"]+)"[^>]*>\s*/g;
   return template
     .replace(/<title>.*?<\/title>/, () => '<title>' + escapeHtml(title) + '</title>')
     .replace(/<link rel="canonical"[^>]*>/, () => '<link rel="canonical" href="' + url + '" />')
-    .replace(/<meta (name|property)="([^"]+)" content="[^"]*"\s*\/>/g, (tag, attr, name) =>
-      Object.hasOwn(fields, name)
-        ? '<meta ' + attr + '="' + name + '" content="' + escapeHtml(fields[name]) + '" />'
-        : tag)
-    .replace('"@type": "CreativeAgency"', '"@type": "Organization"')
-    .replace('</head>', () => metadata + '</head>')
+    .replace(oldMeta, '')
+    .replace(/<script type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>/g, '')
+    .replace('</head>', () => tags + '\n    ' + structured + '\n  </head>')
     .replace('<div id="root"></div>', () => '<div id="root">' + markup + '</div>');
 }
 
@@ -46,13 +38,27 @@ try {
   const { renderPages } = await import(pathToFileURL(join(temp, entry.fileName)));
   const template = await readFile('dist/index.html', 'utf8');
   const urls = [];
+  const titles = new Set();
+  const descriptions = new Set();
   await mkdir('dist/blog', { recursive: true });
   for (const page of renderPages()) {
+    if (!page.title || !page.description || !page.meta['og:image:alt']) {
+      throw new Error('Missing SEO metadata: ' + page.path);
+    }
+    const imageUrl = new URL(page.meta['og:image']);
+    if (imageUrl.origin === 'https://wyklive.dev') await access('dist' + imageUrl.pathname);
+    if (page.path === page.canonicalPath) {
+      if (titles.has(page.title) || descriptions.has(page.description)) {
+        throw new Error('Duplicate canonical SEO metadata: ' + page.path);
+      }
+      titles.add(page.title);
+      descriptions.add(page.description);
+    }
     const file = page.path === '/' ? 'dist/index.html' : 'dist' + page.path + '.html';
     await mkdir(dirname(file), { recursive: true });
     await writeFile(file, pageHtml(template, page));
     const lastmod = page.lastmod ? '<lastmod>' + page.lastmod + '</lastmod>' : '';
-    urls.push('  <url><loc>https://wyklive.dev' + page.path + '</loc>' + lastmod + '</url>');
+    if (page.path === page.canonicalPath) urls.push('  <url><loc>https://wyklive.dev' + page.path + '</loc>' + lastmod + '</url>');
   }
   await writeFile('dist/sitemap.xml', [
     '<?xml version="1.0" encoding="UTF-8"?>',
