@@ -16,6 +16,7 @@ export default function Footer() {
           <a href="/#how-we-work">Process</a>
           <a href="/#studio">Studio</a>
           <a href="/blog">Journal</a>
+          <a href="/tools">Tools</a>
           <a href="/contact">Contact</a>
         </nav>
         <div className="footer-contact">

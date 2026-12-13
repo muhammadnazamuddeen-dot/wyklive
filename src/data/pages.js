@@ -14,6 +14,8 @@ export const pages = {
     'Commercial Cleaning Website Design | Wyklive',
     'Website design for commercial cleaning and janitorial companies. Explore service pages, local search foundations and a free mobile website checklist.',
   ],
+  '/tools': ['Free Online Tools | Wyklive', 'Explore free interactive tools from Wyklive.'],
+  '/tools/cipherlab': ['CipherLab | Wyklive', 'Encrypt and decrypt with ten classical ciphers, with step-by-step calculations and printable solutions.'],
   '/blog': [
     'Small Business Web Design & Marketing Guides | Wyklive',
     'Practical guides for small businesses on website design, customer enquiries, branding, social media and local SEO.',

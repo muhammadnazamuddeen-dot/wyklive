@@ -1038,3 +1038,29 @@ footer p,
   margin: 22px 0;
   max-width: 65ch;
 }
+
+.cipher-workbook {
+  width: 100%;
+  height: 85vh;
+  min-height: 680px;
+  margin-top: 24px;
+  border: 0;
+  border-radius: 16px;
+}
+.ad-slot {
+  width: min(728px, 100%);
+  aspect-ratio: 728 / 90;
+  container-type: inline-size;
+  overflow: hidden;
+  margin: 20px auto;
+}
+.ad-slot iframe {
+  display: block;
+  border: 0;
+  max-width: none;
+  transform-origin: top left;
+  transform: scale(calc(100cqw / 728px));
+}
+@media print {
+  .ad-slot { display: none; }
+}

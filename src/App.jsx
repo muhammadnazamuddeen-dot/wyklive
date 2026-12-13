@@ -1,3 +1,5 @@
+import Advertisement from './components/Advertisement';
+import Tools from './components/Tools';
 import { useEffect } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
@@ -29,6 +31,7 @@ export default function App({ pathname = window.location.pathname }) {
       : requested.startsWith('/blog/')
         ? '/blog'
         : '/';
+  const toolsPage = path === "/tools" || path === "/tools/cipherlab";
   const service = servicePages.find(item => servicePath(item) === path);
   const [title, description] = article
     ? [article.title + ' | Wyklive', article.excerpt]
@@ -97,6 +100,8 @@ export default function App({ pathname = window.location.pathname }) {
         {path === '/commercial-cleaning-websites' && <CleaningWebsites />}
         {path === '/blog' && <Blog />}
         {article && <BlogDetail article={article} />}
+        {toolsPage && <Tools workbook={path === "/tools/cipherlab"} />}
+        {(path === "/blog" || article || toolsPage) && <Advertisement />}
         <ProjectInquiry standalone={path === '/contact'} />
       </main>
       <Footer />
