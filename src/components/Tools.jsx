@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { ArrowUpRight, Search } from 'lucide-react';
 import { tools } from '../data/tools';
 import CipherLab from '../tools/cipherlab/index.jsx';
+import CodeMotionLab from '../tools/codemotion/index.jsx';
 import UtilityForm from '../tools/utility/UtilityForm.jsx';
 import '../tools/tools.css';
 
@@ -12,7 +13,7 @@ export default function Tools({ path }) {
   const categories = ['All', ...new Set(tools.map(item => item.category))];
   const filtered = tools.filter(item => (category === 'All' || category === item.category) && (item.name + ' ' + item.description + ' ' + item.category).toLowerCase().includes(query.trim().toLowerCase()));
   return (
-    <section className="wrap wy-tools">
+    <section className={tool?.slug === 'codemotion' ? 'wrap wy-tools wy-codemotion' : 'wrap wy-tools'}>
       <div className="wt-title">
         <div>
           <a href="/tools" className="eyebrow"><span className="dash" />{tool ? '← All tools' : 'Wyklive tools'}</a>
@@ -21,7 +22,7 @@ export default function Tools({ path }) {
         <p className="lead">{tool?.description || 'Practical calculators and utilities for study, business, marketing, writing, development, design, home improvement, planning and data analysis.'}</p>
       </div>
       {tool ? (
-        tool.slug === 'cipherlab' ? <CipherLab /> : <UtilityForm tool={tool} />
+        tool.slug === 'cipherlab' ? <CipherLab /> : tool.slug === 'codemotion' ? <CodeMotionLab /> : <UtilityForm tool={tool} />
       ) : (
         <>
           <div className="tools-search">
