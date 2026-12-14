@@ -1,7 +1,7 @@
 import * as THREE from './three.module.js';
 const colors={data:'#5a8eff',active:'#ffd166',done:'#3fe3b8',muted:'#60718d',error:'#ff7488'};
 const sortIds=new Set(['bubble','selection','insertion','merge','quick','heap-sort']);
-const roundIds=new Set(['bst','heap','bfs','dfs','dijkstra','trie','avl','word-ladder','graph']);
+const roundIds=new Set(['bst','heap','bfs','dfs','dijkstra','trie','avl','word-ladder','graph','dsu','topological','kruskal','bellman-ford']);
 const ease=t=>t*t*(3-2*t), clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 const V=(x,y,z=0)=>new THREE.Vector3(x,y,z);
 function color(c,shade=1){let v=new THREE.Color(c);v.multiplyScalar(shade);return '#'+v.getHexString();}
@@ -30,7 +30,7 @@ export class Visualizer {
  transform(nodes){const counts=new Map();return nodes.map(n=>{
   let key=n.id,shape=roundIds.has(this.lesson.id)?'round':'box',w=1.16,h=.85,x=n.x,y=n.y,z=0;
   if(this.bars&&Number.isFinite(+n.label)){const value=+n.label;h=Math.max(.12,Math.abs(value)/this.maxVal*2.55);y=n.y+(value<0?-h/2:h/2)-.65;w=1.13;shape='bar'}
-  if(sortIds.has(this.lesson.id)||['queue','stack','linked','priority'].includes(this.lesson.id)){let k=String(n.label),occ=counts.get(k)||0;counts.set(k,occ+1);key=k+'#'+occ}
+  if(sortIds.has(this.lesson.id)||['queue','stack','linked','doubly','circular-list','deque'].includes(this.lesson.id)){let k=String(n.label),occ=counts.get(k)||0;counts.set(k,occ+1);key=k+'#'+occ}
   if(this.lesson.id==='hanoi'){w=n.width||1.15;h=.34;shape='disk';key=n.id}
   if(this.lesson.id==='complexity')shape='bar';
   if(this.lesson.group==='Object-oriented programming'&&n.label.length>6){w=1.5;h=1.05}

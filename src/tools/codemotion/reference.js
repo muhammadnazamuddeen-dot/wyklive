@@ -571,3 +571,6 @@ async:['Suspension and continuation','Asynchronous code can yield while waiting,
 complexity:['Asymptotic growth','Compare growth for large n, ignoring constant factors. Big O is an upper bound; use tight Θ bounds when justified.','Choosing algorithms for growing datasets.','O(1) is not always faster for small inputs; hardware and constants affect practical runtime.'],
 memory:['Storage and lifetime','Activation records track calls; dynamic allocations may have lifetimes governed by ownership, reachability or explicit release.','Understanding references, allocation and function lifetime.','Not all local variables physically live on the stack, and not all languages expose manual allocation.']
 };
+
+import { extraNotes } from './extended.js';
+Object.assign(notes, extraNotes);

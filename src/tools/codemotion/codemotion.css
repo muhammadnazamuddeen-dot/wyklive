@@ -269,3 +269,26 @@
   .codemotion-native .inputgroup input { min-width: min(100%, 160px); }
   .codemotion-native .legend { gap: 4px 8px; }
 }
+
+/* Operation playground shares Wyklive form styling. */
+.codemotion-native .operation-panel { padding: 14px 15px; margin-bottom: 16px; }
+.codemotion-native .op-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.codemotion-native .op-heading h2 { font: 700 19px/1.3 Arial, sans-serif; margin: 3px 0; letter-spacing: -.02em; }
+.codemotion-native .op-heading p { font-size: 14px; color: var(--cm-muted); }
+.codemotion-native .operation-form { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px; padding-top: 13px; }
+.codemotion-native .operation-form label { display: flex; flex-direction: column; gap: 5px; color: var(--cm-muted); font-size: 12px; font-weight: 700; min-width: 0; }
+.codemotion-native .operation-form select, .codemotion-native .operation-form input { min-height: 39px; padding: 8px 10px; color: var(--cm-ink); background: #fffaf5; border: 1px solid var(--cm-line); border-radius: 4px; max-width: 100%; font: 14px Arial, sans-serif; }
+.codemotion-native .operation-form > label { flex: 1 1 200px; }
+.codemotion-native #cm-opFields { flex: 1 1 180px; display: flex; gap: 8px; flex-wrap: wrap; }
+.codemotion-native #cm-opFields:empty { display: none; }
+.codemotion-native #cm-opFields label { flex: 1 1 115px; }
+.codemotion-native #cm-opFields input { min-width: 0; width: 100%; }
+.codemotion-native .operation-form button { white-space: nowrap; min-height: 39px; }
+.codemotion-native .op-state { color: var(--cm-muted); font: 12px/1.45 monospace; margin-top: 10px; overflow-wrap: anywhere; }
+.codemotion-native #cm-opResult { color: #176b48; font-size: 14px; margin-top: 5px; overflow-wrap: anywhere; }
+.codemotion-native .trace-actions { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; border-top: 1px solid var(--cm-line); padding-top: 10px; margin-top: 12px; }
+.codemotion-native .trace-actions button { font-size: 12px; padding: 6px 9px; }
+.codemotion-native #cm-traceStatus { color: var(--cm-muted); font-size: 12px; }
+.codemotion-native #cm-opWorkspace[hidden] { display: none !important; }
+@media(max-width: 760px){.codemotion-native .operation-form { align-items: stretch; }.codemotion-native .op-heading { flex-direction: column; }.codemotion-native #cm-opFields { flex-basis: 100%; }}
+.codemotion-native #cm-opResult[data-status="error"] { color: #a52615; }

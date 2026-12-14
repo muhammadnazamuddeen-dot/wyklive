@@ -14,7 +14,7 @@ export const tools = [
     category: 'Study',
     name: 'CodeMotion Lab',
     description:
-      'Learn DSA, object-oriented programming and core coding concepts with 49 interactive 2D and 3D simulations, custom inputs, execution traces and C++, Python and JavaScript reference code.',
+      'Learn DSA, object-oriented programming and core coding concepts with 63 interactive 2D and 3D simulations, 243 hands-on operations, custom inputs, execution traces and C++, Python and JavaScript reference code.',
   },
   ...utilityTools,
 ];
