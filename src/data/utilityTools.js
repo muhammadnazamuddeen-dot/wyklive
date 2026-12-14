@@ -1,4 +1,4 @@
-import { gpa, finalGrade, breakEven, utm, wordCount, jsonFormat, contrast, tiles, dates, statistics } from '../tools/utility/calculations';
+import { gpa, finalGrade, breakEven, utm, wordCount, jsonFormat, contrast, tiles, dates, statistics, aspectRatio, percentageChange } from '../tools/utility/calculations';
 
 const field = (id, label, initial, options = {}) => ({ id, label, initial, ...options });
 const text = (id, label, initial, help) => field(id, label, initial, { type: 'textarea', help, maxLength: 200000 });
@@ -88,5 +88,22 @@ export const utilityTools = [
     fields: [text('data','Dataset','2, 4, 4, 4, 5, 5, 7, 9','Separate numeric values using commas, semicolons, spaces or line breaks.')],
     method: 'The mean is the sum divided by the count. The median is the middle value of sorted data (or the average of two middle values). Population standard deviation divides squared deviations by n; the sample version uses n−1.',
     source: ['NIST measures of location', 'https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm'],
+  },
+
+  {
+    slug: 'aspect-ratio-calculator', category: 'Design', name: 'Aspect Ratio Calculator',
+    description: 'Reduce image dimensions to their aspect ratio and calculate a new width or height in pixels without stretching the image.',
+    calculate: aspectRatio,
+    fields: [field('width','Original width (px)','1920'),field('height','Original height (px)','1080'),choice('dimension','Set the new dimension','width',[['width','Width'],['height','Height']]),field('target','New dimension (px)','1280')],
+    method: 'Divide both original dimensions by their greatest common divisor to find the reduced aspect ratio. Multiply the chosen dimension by the corresponding ratio to calculate the other; round to the nearest whole pixel. Inputs and output dimensions must be between 1 and 1,000,000 pixels. This tool calculates dimensions; it does not edit the actual image.',
+    source: ['Adobe guide to resizing images', 'https://helpx.adobe.com/photoshop/using/resizing-image.pdf'],
+  },
+  {
+    slug: 'percentage-change-calculator', category: 'Data analysis', name: 'Percentage Change Calculator',
+    description: 'Calculate the signed percentage increase or decrease between an original positive value and a new non-negative value, with the absolute difference.',
+    calculate: percentageChange,
+    fields: [field('original','Original value','80',{help:'Positive number from 0.000001 to 1 trillion.'}),field('updated','New value','100',{help:'Non-negative number, using the same unit.'})],
+    method: 'Subtract the original value from the new value, divide by the original value, then multiply by 100. For example, 80 to 100 is a 25% increase; 100 to 80 is a 20% decrease. A zero starting value has no defined percentage change. Negative starting or ending values are outside this tool’s scope.',
+    source: ['Pearson percentage change learning materials', 'https://qualifications.pearson.com/content/dam/pdf/Functional-skills/teaching-support/Maths%20Level%202_Chapter%202%20Learner%20Materials.pdf#page=24'],
   },
 ];

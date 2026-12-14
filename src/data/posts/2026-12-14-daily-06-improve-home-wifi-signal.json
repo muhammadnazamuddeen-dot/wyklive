@@ -1,0 +1,22 @@
+{
+  "slug": "improve-home-wifi-signal",
+  "title": "How to Improve Weak Wi-Fi Signal at Home Without Buying a New Router",
+  "category": "Technology",
+  "excerpt": "Identify whether slow internet is a coverage problem, then test router placement and other low-cost fixes before buying equipment.",
+  "published": "2026-12-14",
+  "thumbnail": "/journal/improve-home-wifi-signal.webp",
+  "imageAlt": "Wi-Fi router on an uncluttered open shelf",
+  "body": [
+    "<p>First compare the same device near the router and in the room where Wi-Fi is weak. If the connection is good nearby but poor farther away, coverage is a likely cause. If every device is slow even next to the router, check the internet service and router status before moving equipment.</p>",
+    "<h2>Find a better router position</h2>",
+    "<p>Move the router into an open, reasonably central location, away from metal cabinets, large appliances and thick walls when possible. Keep ventilation clear. Try one position at a time and repeat the same test in the problem room. TP-Link's <a href=\"https://www.tp-link.com/pk/support/faq/455/\">placement guide</a> explains the effects of obstructions and router orientation.</p>",
+    "<h2>Separate signal problems from busy networks</h2>",
+    "<p>Pause large downloads briefly and compare performance at different times. Test two devices in the same place. A single slow laptop may have a device-specific problem; similar results on multiple devices point toward the network or service.</p>",
+    "<p>Where your router offers different Wi-Fi bands, try each supported band in the same location. Do not assume the higher-frequency network always performs best through walls.</p>",
+    "<h2>When equipment may actually help</h2>",
+    "<ul><li>A long Ethernet cable can provide a stable connection for a fixed desktop.</li><li>A suitably positioned access point or mesh node may help a distant room.</li><li>If the service is slow even on a wired connection, contact your internet provider with measured examples.</li></ul>",
+    "<p>Keep a note of the date, location, device and test results. This gives you a before-and-after comparison and avoids spending money based on a single disappointing speed test.</p>"
+  ],
+  "imageWidth": 477,
+  "imageHeight": 265
+}

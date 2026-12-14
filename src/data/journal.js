@@ -24,6 +24,8 @@ export const journal = [[null, cipherGuide], ...Object.entries(posts)]
       excerpt: post.excerpt,
       thumbnail: post.thumbnail,
       imageAlt: post.imageAlt,
+      imageWidth: post.imageWidth,
+      imageHeight: post.imageHeight,
       seoTitle: post.seoTitle,
       seoDescription: post.seoDescription,
       modified: post.modified,

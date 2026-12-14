@@ -48,8 +48,8 @@ export default function BlogDetail({ article }) {
           className="reading-image"
           src={article.thumbnail}
           alt={article.imageAlt || ''}
-          width="1200"
-          height="600"
+          width={article.imageWidth || 1200}
+          height={article.imageHeight || 600}
         />
         <div
           className="prose"

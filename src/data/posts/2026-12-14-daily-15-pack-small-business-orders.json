@@ -1,0 +1,22 @@
+{
+  "slug": "pack-small-business-orders",
+  "title": "How to Pack Small Business Orders for Shipping",
+  "category": "Business",
+  "excerpt": "Prepare customer orders with a repeatable packing station, suitable boxes, order checks and accurate shipping labels.",
+  "published": "2026-12-14",
+  "thumbnail": "/journal/pack-small-business-orders.webp",
+  "imageAlt": "Small business owner packing an online order into a cardboard box",
+  "body": [
+    "<p>Check the order against its packing list, choose packaging that fits and protects the item, then verify the delivery label before sealing the parcel. A consistent sequence reduces mistakes when several orders are waiting.</p>",
+    "<h2>Set up a simple packing station</h2>",
+    "<p>Keep clean packaging, cushioning, tape, a scale and order paperwork together. Separate orders by customer reference and only work on one shipment at a time if items look similar. Set aside a clear area for completed parcels.</p>",
+    "<h2>Choose packaging for the product</h2>",
+    "<p>For a folded textile, a suitable mailer may be sufficient. A fragile ceramic item needs appropriate protective cushioning and a strong box that prevents movement. Avoid using damaged packaging. If reusing a suitable box, remove or obscure previous addresses and barcodes.</p>",
+    "<p>The <a href=\"https://www.usps.com/ship/packages.htm\">USPS packing guidance</a> describes protecting shipments and measuring their packed size and weight. Check the actual carrier's requirements, prohibited goods and insurance conditions before sending.</p>",
+    "<h2>Final order checklist</h2>",
+    "<ul><li>Confirm product variant, quantity and recipient details against the order.</li><li>Include appropriate order documentation without exposing unnecessary personal data.</li><li>Check that the label belongs to this parcel and is readable.</li><li>Record the tracking reference and mark the order as shipped only once dispatched.</li></ul>",
+    "<p>If damage or wrong-item complaints repeat, investigate the stage where the mistake occurs. Change one packaging or verification step, then review later orders. This is more informative than buying premium boxes for every product immediately.</p>"
+  ],
+  "imageWidth": 476,
+  "imageHeight": 265
+}

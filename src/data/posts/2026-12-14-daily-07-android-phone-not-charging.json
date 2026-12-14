@@ -1,0 +1,22 @@
+{
+  "slug": "android-phone-not-charging",
+  "title": "Android Phone Not Charging? What to Check Before a Repair",
+  "category": "Technology",
+  "excerpt": "Troubleshoot a phone that will not charge by checking compatible accessories, the outlet, connection and device condition safely.",
+  "published": "2026-12-14",
+  "thumbnail": "/journal/android-phone-not-charging.webp",
+  "imageAlt": "Smartphone beside a USB charging cable",
+  "body": [
+    "<p>If your Android phone will not charge, first check whether the outlet, compatible power adapter or cable is responsible. The symptom alone does not establish that the battery is faulty. Do not try another charging attempt if the phone, cable or adapter is damaged, unusually hot, wet, swollen or smells burnt.</p>",
+    "<h2>Test one component at a time</h2>",
+    "<p>Use a known-working compatible charger and cable with an undamaged outlet. Confirm that the connections are secure without forcing them. If another compatible device charges from the same accessory, the accessory may be working, but this does not conclusively rule out compatibility issues with your phone.</p>",
+    "<h2>Look for a warning message</h2>",
+    "<p>Some devices show a notification about an unsupported accessory or detected moisture. Follow the manufacturer's instructions for that specific warning. Visually inspect the port without inserting metal objects, liquids or sharp tools. Seek professional help if it appears damaged or obstructed.</p>",
+    "<p>Google maintains an <a href=\"https://support.google.com/android/answer/7662405\">Android charging troubleshooting guide</a> covering cables, adapters, outlets and power-on symptoms.</p>",
+    "<h2>When to stop troubleshooting</h2>",
+    "<p>If a compatible known-good accessory still does not charge the device, or the charging port feels loose, arrange service with the manufacturer or a qualified repair technician. Do not open a sealed battery yourself. If you can safely turn the device on, back up important data before repair.</p>",
+    "<p>If the phone does charge but loses power unusually quickly afterward, that is a different symptom; see our <a href=\"/blog/why-android-phone-battery-drains-fast\">battery drain checklist</a>.</p>"
+  ],
+  "imageWidth": 477,
+  "imageHeight": 265
+}

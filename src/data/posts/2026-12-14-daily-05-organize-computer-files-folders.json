@@ -1,0 +1,23 @@
+{
+  "slug": "organize-computer-files-folders",
+  "title": "How to Organize Computer Files So You Can Find Them Again",
+  "category": "Technology",
+  "excerpt": "Build a predictable folder structure, name files consistently and create a verified backup before cleaning up old documents.",
+  "published": "2026-12-14",
+  "thumbnail": "/journal/organize-computer-files-folders.webp",
+  "imageAlt": "Laptop beside organized folders and an external drive",
+  "body": [
+    "<p>Organize files by purpose rather than file type alone. Create a few top-level folders for study, work, personal records and photos, then put individual projects inside them. A report, spreadsheet and presentation for the same assignment should normally live together.</p>",
+    "<h2>Start with one small area</h2>",
+    "<p>Instead of reorganizing your entire computer, begin with Downloads. Make a temporary folder called To Sort. Move items into it only after checking whether an application needs them in their current location. Do not move system files or software installation folders.</p>",
+    "<h2>Choose predictable file names</h2>",
+    "<p>Try YYYY-MM-DD_project_description_v01.ext for dated work. For example, 2026-12-14_networks_report_v02.docx sorts chronologically and describes the contents. Keep final submissions in a separate folder instead of accumulating names like final-final-new.</p>",
+    "<h2>Keep a working folder and an archive</h2>",
+    "<p>A project can have source, drafts, finished and references subfolders. Move completed projects into an archive after verifying the final files. Reserve a single Inbox folder for material that has not been sorted yet and review it weekly.</p>",
+    "<h2>Back up before deleting</h2>",
+    "<p>Copy irreplaceable documents to an independent backup location and open several copied files to verify the backup. Synchronization alone may also synchronize accidental deletions; check whether the service keeps previous versions. The FTC's <a href=\"https://consumer.ftc.gov/media/79923\">backup guidance</a> explains why independent copies matter.</p>",
+    "<p>Once the system is in place, spend a few minutes weekly naming new documents and emptying the inbox. Search becomes easier when names describe the project, even when you cannot remember the exact folder.</p>"
+  ],
+  "imageWidth": 476,
+  "imageHeight": 265
+}

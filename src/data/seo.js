@@ -101,6 +101,11 @@ export function getSeo(path, article) {
     og['og:image:width'] = '1200';
     og['og:image:height'] = '630';
   }
+  if (article?.imageWidth && article?.imageHeight && imagePath === article.thumbnail) {
+    og['og:image:width'] = String(article.imageWidth);
+    og['og:image:height'] = String(article.imageHeight);
+    if (imagePath.endsWith('.webp')) og['og:image:type'] = 'image/webp';
+  }
   if (article) {
     // A date without a time represents the editorial publication date.
     og['article:published_time'] = published;

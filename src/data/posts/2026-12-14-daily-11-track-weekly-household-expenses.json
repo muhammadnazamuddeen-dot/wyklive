@@ -1,0 +1,23 @@
+{
+  "slug": "track-weekly-household-expenses",
+  "title": "How to Track Household Expenses Without a Complicated Spreadsheet",
+  "category": "Lifestyle",
+  "excerpt": "Use a simple weekly spending record to understand where money goes and plan future household purchases.",
+  "published": "2026-12-14",
+  "thumbnail": "/journal/track-weekly-household-expenses.webp",
+  "imageAlt": "Receipts and household spending notebook on a kitchen table",
+  "body": [
+    "<p>Write down each purchase with its date, amount and category, then review the totals once a week. You do not need specialized software to find out how much your household spends on groceries, transport or recurring bills.</p>",
+    "<h2>Use four columns</h2>",
+    "<p>In a notebook or basic spreadsheet, record date, description, category and amount. Start with categories that match your actual expenses, such as food, travel, household bills and personal items. Keep transfers separate from purchases so moving money between accounts is not counted twice.</p>",
+    "<h2>Example weekly review</h2>",
+    "<p>Imagine a household records 35 for transport, 72 for food, 18 for household supplies and 15 for entertainment, all in the same currency. The total is 140. If a grocery receipt includes cleaning supplies, split it between categories when that distinction would help next week's planning.</p>",
+    "<h2>Look for patterns, not blame</h2>",
+    "<p>Separate routine costs from unusual one-time purchases. A high week may include an annual payment or a necessary replacement, so comparing it directly with every other week may be misleading. Record recurring bills even when they are paid automatically.</p>",
+    "<p>At the end of the month, review the categories and adjust your next list according to needs and available resources. Avoid setting a budget that ignores essentials. For grocery-specific planning, see the <a href=\"/blog/weekly-grocery-shopping-budget\">weekly grocery budget guide</a>.</p>",
+    "<p>The Consumer Financial Protection Bureau’s <a href=\"https://files.consumerfinance.gov/f/201407_cfpb_your-money-your-goals_toolkit_english.pdf#page=121\">spending tracker</a> gives another example of recording purchases over a chosen period.</p>",
+    "<p>This simple record describes past spending; it is not a prediction or personalized financial recommendation.</p>"
+  ],
+  "imageWidth": 477,
+  "imageHeight": 266
+}

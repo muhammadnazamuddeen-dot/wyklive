@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { gpa, finalGrade, breakEven, utm, wordCount, jsonFormat, contrast, tiles, dates, statistics } from '../src/tools/utility/calculations.js';
+import { gpa, finalGrade, breakEven, utm, wordCount, jsonFormat, contrast, tiles, dates, statistics, aspectRatio, percentageChange } from '../src/tools/utility/calculations.js';
 
 const metrics = result => Object.fromEntries(result.metrics.map(item => [item.label, item.value]));
 test('GPA weights credit hours, allows zero points, rejects bad rows, zero credits and above-scale values', () => {
@@ -92,4 +92,24 @@ test('Statistics checks types of spread, singleton, repeated numbers and numeric
   assert.equal(metrics(statistics({data:'2; 2; 2'}))['Population SD'],'0');
   assert.ok(Math.abs(Number(metrics(statistics({data:'1e100,1,-1e100'})).Mean)-1/3)<1e-10);
   assert.throws(()=>statistics({data:'1,abc'}));assert.throws(()=>statistics({data:''}));
+});
+
+test('Aspect ratio reduces dimensions, handles both directions and rounds pixels', () => {
+  const input = { width:'1920', height:'1080', target:'1280', dimension:'width' };
+  assert.equal(metrics(aspectRatio(input))['Original aspect ratio'], '16:9');
+  assert.equal(metrics(aspectRatio(input))['New height'], '720 px');
+  assert.equal(metrics(aspectRatio({...input, dimension:'height', target:'720'}))['New width'], '1,280 px');
+  assert.equal(metrics(aspectRatio({...input, target:'101'}))['New height'], '57 px');
+  assert.match(aspectRatio({...input, target:'101'}).note, /rounded/);
+  assert.equal(metrics(aspectRatio({width:'1',height:'1',target:'1',dimension:'width'}))['New height'],'1 px');
+  for (const extra of [{width:'0'},{height:'1.5'},{target:'1000001'},{dimension:'both'},{width:'bad'},{width:'1000000',height:'1',target:'1'}]) assert.throws(()=>aspectRatio({...input,...extra}));
+});
+test('Percentage change differentiates increase, decrease, zero and undefined baseline', () => {
+  assert.equal(metrics(percentageChange({original:'80',updated:'100'}))['Percentage change'], '+25%');
+  assert.equal(metrics(percentageChange({original:'100',updated:'80'}))['Percentage change'], '-20%');
+  assert.equal(metrics(percentageChange({original:'100',updated:'0'}))['Percentage change'], '-100%');
+  assert.equal(metrics(percentageChange({original:'6',updated:'6'}))['Direction'], 'No change');
+  assert.equal(metrics(percentageChange({original:'0.000001',updated:'0.000002'}))['Percentage change'], '+100%');
+  for (const original of ['0','-1','NaN','Infinity','', '0.0000001']) assert.throws(()=>percentageChange({original,updated:'1'}));
+  for (const updated of ['-1','abc','1000000000001']) assert.throws(()=>percentageChange({original:'1',updated}));
 });

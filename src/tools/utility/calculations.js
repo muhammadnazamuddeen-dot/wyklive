@@ -220,3 +220,40 @@ export function statistics({ data }) {
   const show = value => Number.isFinite(value) ? String(Number(value.toPrecision(12))) : 'Not available';
   return { metrics: [metric('Count', n), metric('Mean', show(mean)), metric('Median', show(median)), metric('Minimum', show(sorted[0])), metric('Maximum', show(sorted[n - 1])), metric('Population SD', show(Math.sqrt(Math.max(0, m2) / n))), metric('Sample SD', n > 1 ? show(Math.sqrt(Math.max(0, m2) / (n - 1))) : 'Requires at least 2 values')], note: 'Population SD divides by n; sample SD divides by n−1. Results use IEEE-754 floating-point arithmetic and are displayed to up to 12 significant digits.' };
 }
+
+export function aspectRatio({ width, height, target, dimension }) {
+  const integer = (value, label) => {
+    const raw = String(value).trim();
+    if (!/^\d{1,7}$/.test(raw)) throw new Error(label + ' must be a whole number of pixels.');
+    return decimal(raw, label, 1, 1000000);
+  };
+  const w = integer(width, 'Original width');
+  const h = integer(height, 'Original height');
+  const t = integer(target, 'Target dimension');
+  if (!['width', 'height'].includes(dimension)) throw new Error('Select the target dimension.');
+  const gcd = (a, b) => b ? gcd(b, a % b) : a;
+  const divisor = gcd(w, h);
+  const other = dimension === 'width' ? t * h / w : t * w / h;
+  const rounded = Math.round(other);
+  if (rounded < 1 || rounded > 1000000) throw new Error('The calculated dimension is outside 1–1,000,000 pixels. Choose a different target.');
+  const newWidth = dimension === 'width' ? t : rounded;
+  const newHeight = dimension === 'height' ? t : rounded;
+  return {
+    metrics: [metric('Original aspect ratio', (w / divisor) + ':' + (h / divisor)), metric('New width', format(newWidth) + ' px'), metric('New height', format(newHeight) + ' px'), metric('Scale', percent(t / (dimension === 'width' ? w : h) * 100))],
+    note: other === rounded ? 'The dimensions preserve the ratio exactly.' : 'The calculated dimension is rounded to the nearest whole pixel, so the final ratio is approximate.',
+  };
+}
+
+export function percentageChange({ original, updated }) {
+  const before = decimal(original, 'Original value', 0.000001, 1e12);
+  const after = decimal(updated, 'New value', 0, 1e12);
+  const difference = after - before;
+  const change = difference / before * 100;
+  const formatChange = value => Math.abs(value) >= 1e12 || (value !== 0 && Math.abs(value) < 1e-8) ? value.toExponential(8) : format(value);
+  return { metrics: [
+    metric('Percentage change', (change > 0 ? '+' : '') + formatChange(change) + '%'),
+    metric('Absolute change (signed)', formatChange(difference)),
+    metric('Direction', difference > 0 ? 'Increase' : difference < 0 ? 'Decrease' : 'No change'),
+    metric('New value as % of original', formatChange(after / before * 100) + '%'),
+  ], note: 'Percentage change uses the original positive value as the reference. Reverse comparisons may have a different percentage.' };
+}

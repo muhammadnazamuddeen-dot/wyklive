@@ -1,0 +1,23 @@
+{
+  "slug": "feynman-technique-study",
+  "title": "How to Use the Feynman Technique to Understand Difficult Topics",
+  "category": "Education",
+  "excerpt": "Learn a practical way to explain a difficult concept from memory, spot gaps in your understanding and improve your explanation.",
+  "published": "2026-12-14",
+  "thumbnail": "/journal/feynman-technique-study.webp",
+  "imageAlt": "Student reviewing notes and explaining a concept at a whiteboard",
+  "body": [
+    "<p>Choose one concept, close your notes and explain it in ordinary language to an imaginary beginner. Wherever you hesitate, mark the gap, consult a reliable source and try again. This is the basic idea of the Feynman technique: your explanation becomes a test of understanding, not another summary to memorize.</p>",
+    "<h2>Start with a question you can answer in five minutes</h2>",
+    "<p>“How does electricity work?” is too broad. “Why do bulbs in a parallel circuit stay lit when one is removed?” is manageable. Write that question at the top of a blank sheet. Draw a simple sketch and explain the relationship between its parts without looking at your original diagram.</p>",
+    "<h2>Find the missing link</h2>",
+    "<p>A useful check is whether someone could follow your explanation without already knowing your subject. If you say “because the voltage is the same,” ask yourself what voltage means and why it matters in that example. Distinguish unfamiliar vocabulary from a genuine gap in your reasoning.</p>",
+    "<p>Western University’s <a href=\"https://learning.uwo.ca/pdfs/FeynmanTechnique.pdf\">study worksheet</a> suggests identifying difficult areas and then returning to simplify your explanation. Use that cycle rather than copying the textbook.</p>",
+    "<h2>Try a thirty-minute session</h2>",
+    "<ul><li>Spend five minutes choosing a specific question and writing your first explanation.</li><li>Use ten minutes to check the uncertain parts against class material.</li><li>Explain it again for five minutes, adding a new example.</li><li>Use the last ten minutes for a practice problem and correction.</li></ul>",
+    "<p>For mathematical subjects, do not stop at a clear verbal explanation: solve a problem that has different numbers or conditions. For factual subjects, test names and dates separately. Return to the question another day to check what you still remember.</p>",
+    "<p>Combine this exercise with a <a href=\"/blog/how-to-study-for-exams-in-7-days\">seven-day revision plan</a> when several chapters need attention.</p>"
+  ],
+  "imageWidth": 477,
+  "imageHeight": 266
+}
