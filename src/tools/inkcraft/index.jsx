@@ -1,6 +1,55 @@
 import { useEffect, useRef, useState } from 'react';
 import './inkcraft.css';
 
+const example = `# Study plan
+Read chapter 3 before class.
+
+- Review my notes
+- Practice five questions`;
+
+function HandwritingGuide() {
+  const [message, setMessage] = useState('');
+  const sample = useRef(null);
+
+  async function copyExample() {
+    try {
+      await navigator.clipboard.writeText(example);
+      setMessage('Copied. Paste it into Body text.');
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(sample.current);
+      const selection = window.getSelection();
+      selection?.removeAllRanges();
+      selection?.addRange(range);
+      setMessage('Copy the selected example and paste it into Body text.');
+    }
+  }
+
+  return (
+    <details className="ink-guide" onToggle={() => setMessage('')}>
+      <summary>
+        <strong>How to use Inkcraft</strong>
+        <span>Paste your notes, choose a pen and download one PDF.</span>
+      </summary>
+      <div className="ink-guide-content">
+        <ol>
+          <li><strong>Add your notes.</strong> Replace the sample in <b>Body text</b>. Change <b>Page heading</b> to your title, or leave it blank.</li>
+          <li><strong>Format your text.</strong> Start a line with <code>#</code> and a space for a heading, or <code>-</code> and a space for a bullet. Leave a blank line between paragraphs.</li>
+          <li><strong>Choose a look.</strong> Under <b>Customize ink</b>, try a ballpoint for the body and a chisel marker for headings. Pick your paper and letter size. The preview updates as you type.</li>
+          <li><strong>Check and save.</strong> Use the arrows beside the page count to review long notes. Choose <b>Download all pages as PDF</b> for one file or <b>Download page PNG</b> for the current page.</li>
+        </ol>
+        <div className="ink-example">
+          <h3>Try this in Body text</h3>
+          <pre ref={sample}>{example}</pre>
+          <button type="button" onClick={copyExample}>Copy example</button>
+          <p role="status">{message}</p>
+        </div>
+      </div>
+      <p className="ink-guide-tip"><strong>PDF finish</strong> defaults to <b>Color scan</b> for brighter paper. Choose <b>Grayscale scan</b> for gray tones or <b>Original paper</b> to keep the texture and shadows. Turn on <b>Preview PDF finish</b> to check the result before downloading.</p>
+    </details>
+  );
+}
+
 export default function Inkcraft() {
   const container = useRef(null);
   const [status, setStatus] = useState('loading');
@@ -20,6 +69,7 @@ export default function Inkcraft() {
   }, []);
   return (
     <div ref={container} className="inkcraft">
+      <HandwritingGuide />
       <div className="ink-toolbar">
         <p role="status">{status === 'failed' ? 'Could not load the handwriting engine. Reload this page to try again.' : status === 'loading' ? 'Loading pen strokes…' : 'Your text stays in this browser.'}</p>
         <div className="ink-actions">
@@ -54,7 +104,7 @@ export default function Inkcraft() {
 </span>
 </label>
 <textarea id="body" maxLength="25000" spellCheck={true} defaultValue={"Learning is not simply about remembering facts. It is about discovering connections, asking better questions, and making sense of the world around us.\n\n# Small steps, big results\nEvery day is an opportunity to improve. Set a clear goal, practice consistently, and reflect on what you have learned.\n\n- Stay curious.\n- Make mistakes and learn from them.\n- Celebrate small victories.\n\nProgress is built one page at a time."} />
-<p className="hint">Start a line with <b>#</b> for a section heading. Use blank lines for paragraphs.</p>
+<p className="hint">Use <b># Heading</b> for a section and <b>- Item</b> for a bullet. Include the space.</p>
 <div className="minor">
 <button className="secondary" id="sample">Load sample</button>
 <button className="quiet" id="clear">Clear text</button>
