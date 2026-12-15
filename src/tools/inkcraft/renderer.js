@@ -1,3 +1,4 @@
+import { enhanceScan } from './scan.js';
 import { combinedPdf } from './pdf.js';
 // Alternate letterforms mapped to private-use characters in the local OFL font subsets.
 const alternates=[{"A": ["A", "\ue000", "\ue001"], "B": ["B", "\ue002", "\ue003"], "C": ["C", "\ue004", "\ue005"], "D": ["D", "\ue006", "\ue007"], "E": ["E", "\ue008", "\ue009"], "F": ["F", "\ue00a", "\ue00b"], "G": ["G", "\ue00c", "\ue00d"], "H": ["H", "\ue00e", "\ue00f"], "I": ["I", "\ue010", "\ue011"], "J": ["J", "\ue012", "\ue013"], "K": ["K", "\ue014", "\ue015"], "L": ["L", "\ue016", "\ue017"], "M": ["M", "\ue018", "\ue019"], "N": ["N", "\ue01a", "\ue01b"], "O": ["O", "\ue01c", "\ue01d"], "P": ["P", "\ue01e", "\ue01f"], "Q": ["Q", "\ue020", "\ue021"], "R": ["R", "\ue022", "\ue023"], "S": ["S", "\ue024", "\ue025"], "T": ["T", "\ue026", "\ue027"], "U": ["U", "\ue028", "\ue029"], "V": ["V", "\ue02a", "\ue02b"], "W": ["W", "\ue02c", "\ue02d"], "X": ["X", "\ue02e", "\ue02f"], "Y": ["Y", "\ue030", "\ue031"], "Z": ["Z", "\ue032", "\ue033"], "a": ["a", "\ue034", "\ue035"], "b": ["b", "\ue036", "\ue037"], "c": ["c", "\ue038", "\ue039"], "d": ["d", "\ue03a", "\ue03b"], "e": ["e", "\ue03c", "\ue03d"], "f": ["f", "\ue03e", "\ue03f"], "g": ["g", "\ue040", "\ue041"], "h": ["h", "\ue042", "\ue043"], "i": ["i", "\ue044", "\ue045"], "j": ["j", "\ue046", "\ue047"], "k": ["k", "\ue048", "\ue049"], "l": ["l", "\ue04a", "\ue04b"], "m": ["m", "\ue04c", "\ue04d"], "n": ["n", "\ue04e", "\ue04f"], "o": ["o", "\ue050", "\ue051"], "p": ["p", "\ue052", "\ue053"], "q": ["q", "\ue054", "\ue055"], "r": ["r", "\ue056", "\ue057"], "s": ["s", "\ue058", "\ue059"], "t": ["t", "\ue05a", "\ue05b"], "u": ["u", "\ue05c", "\ue05d"], "v": ["v", "\ue05e", "\ue05f"], "w": ["w", "\ue060", "\ue061"], "x": ["x", "\ue062", "\ue063"], "y": ["y", "\ue064", "\ue065"], "z": ["z", "\ue066", "\ue067"]}, {"A": ["A", "\ue000", "\ue001"], "B": ["B", "\ue002", "\ue003"], "C": ["C", "\ue004", "\ue005"], "D": ["D", "\ue006", "\ue007"], "E": ["E", "\ue008", "\ue009"], "F": ["F", "\ue00a", "\ue00b"], "G": ["G", "\ue00c", "\ue00d"], "H": ["H", "\ue00e", "\ue00f"], "I": ["I", "\ue010", "\ue011"], "J": ["J", "\ue012", "\ue013"], "K": ["K", "\ue014", "\ue015"], "L": ["L", "\ue016", "\ue017"], "M": ["M", "\ue018", "\ue019"], "N": ["N", "\ue01a", "\ue01b"], "O": ["O", "\ue01c", "\ue01d"], "P": ["P", "\ue01e", "\ue01f"], "Q": ["Q", "\ue020", "\ue021"], "R": ["R", "\ue022", "\ue023"], "S": ["S", "\ue024", "\ue025"], "T": ["T", "\ue026", "\ue027"], "U": ["U", "\ue028", "\ue029"], "V": ["V", "\ue02a", "\ue02b"], "W": ["W", "\ue02c", "\ue02d"], "X": ["X", "\ue02e", "\ue02f"], "Y": ["Y", "\ue030", "\ue031"], "Z": ["Z", "\ue032", "\ue033"], "a": ["a", "\ue034", "\ue035"], "b": ["b", "\ue036", "\ue037"], "c": ["c", "\ue038", "\ue039"], "d": ["d", "\ue03a", "\ue03b"], "e": ["e", "\ue03c", "\ue03d"], "f": ["f", "\ue03e", "\ue03f"], "g": ["g", "\ue040", "\ue041"], "h": ["h", "\ue042", "\ue043"], "i": ["i", "\ue044", "\ue045"], "j": ["j", "\ue046", "\ue047"], "k": ["k", "\ue048", "\ue049"], "l": ["l", "\ue04a", "\ue04b"], "m": ["m", "\ue04c", "\ue04d"], "n": ["n", "\ue04e", "\ue04f"], "o": ["o", "\ue050", "\ue051"], "p": ["p", "\ue052", "\ue053"], "q": ["q", "\ue054", "\ue055"], "r": ["r", "\ue056", "\ue057"], "s": ["s", "\ue058", "\ue059"], "t": ["t", "\ue05a", "\ue05b"], "u": ["u", "\ue05c", "\ue05d"], "v": ["v", "\ue05e", "\ue05f"], "w": ["w", "\ue060", "\ue061"], "x": ["x", "\ue062", "\ue063"], "y": ["y", "\ue064", "\ue065"], "z": ["z", "\ue066", "\ue067"]}];
@@ -154,6 +155,17 @@ function inkLine(ctx,s,r){
 function paint(canvas,s,L,index,scale=2){
  canvas.width=Math.round(s.w*scale);canvas.height=Math.round(s.h*scale);const ctx=canvas.getContext('2d');ctx.scale(scale,scale);paper(ctx,s,L,index);for(const row of L.pages[index])inkLine(ctx,s,row);surface(ctx,s,index);
 }
+function paintPdfPage(canvas, sheet, book, index, scale, mode){
+ if(mode==='original')return paint(canvas,sheet,book,index,scale);
+ // The renderer knows the page bounds and lighting, so flatten them before
+ // enhancing the ink. No desk pixels, cropped margins or perspective distortion.
+ const flat={...sheet,light:false,texture:false,paper:sheet.paper==='cream'?'ruled':sheet.paper};
+ paint(canvas,flat,book,index,scale);
+ const context=canvas.getContext('2d');
+ const pixels=context.getImageData(0,0,canvas.width,canvas.height);
+ enhanceScan(pixels,mode==='gray');
+ context.putImageData(pixels,0,0);
+}
 function render(){
  state=getState();
  for(const button of root.querySelectorAll('[data-pen]')){
@@ -161,11 +173,12 @@ function render(){
   ctx.setTransform(2,0,0,2,0,0);ctx.clearRect(0,0,65,36);
   inkLine(ctx,{...state,pen:button.dataset.pen,fs:32,ink:'#213c83'},{kind:'body',x:11,y:29,text:'Aa',idx:1});
  }
- layouts=layout(state);page=Math.min(page,layouts.pages.length-1);paint($('preview'),state,layouts,page);
+ layouts=layout(state);page=Math.min(page,layouts.pages.length-1);if($('scanPreview').checked)paintPdfPage($('preview'),state,layouts,page,2,$('scanMode').value);
+ else paint($('preview'),state,layouts,page);
  $('pages').textContent='Page '+(page+1)+' of '+layouts.pages.length;$('previous').disabled=page===0;$('next').disabled=page===layouts.pages.length-1;
  $('dimensions').textContent=state.desc;$('count').textContent=(state.body.trim()?state.body.trim().split(/\s+/).length:0)+' words';
  $('fontSizeV').textContent=state.fs+' px';$('spacingV').textContent=state.line.toFixed(2)+'×';$('realismV').textContent=Math.round(state.variation*100)+'%';$('pressureV').textContent=Math.round(state.pressure*100)+'%';
- $('status').textContent='● Live';$('paperwrap').style.width=(zoom*100)+'%';$('zoomLabel').textContent=zoom===1?'Fit':Math.round(zoom*100)+'%';
+ $('status').textContent=$('scanPreview').checked?'PDF preview':'● Live';$('paperwrap').style.width=(zoom*100)+'%';$('zoomLabel').textContent=zoom===1?'Fit':Math.round(zoom*100)+'%';
 }
 function schedule(){$('pdfStatus').textContent='';cancelAnimationFrame(raf);raf=requestAnimationFrame(render)}
 for(const el of root.querySelectorAll('input, textarea, select'))el.addEventListener('input',()=>{if(el.id==='ink')syncColors();schedule()},{signal});
@@ -189,13 +202,13 @@ $('pdf').onclick=async()=>{
  const controls=[button,$('shuffle'),$('reset'),$('print'),root.querySelector('.ink-fields')];
  try{
   render();
-  const sheet=state, book=layouts, total=book.pages.length;
+  const sheet=state, book=layouts, total=book.pages.length, mode=$('scanMode').value;
   controls.forEach(el=>{el.disabled=true});
   feedback.textContent='Preparing PDF…';
   const pdf=await combinedPdf(sheet.format,total,async index=>{
    if(signal.aborted)throw new Error('Editor closed');
-   feedback.textContent='Preparing page '+(index+1)+' of '+total+'…';
-   paint(canvas,sheet,book,index,2.5);
+   feedback.textContent=(mode==='original'?'Preparing page ':'Scanning page ')+(index+1)+' of '+total+'…';
+   paintPdfPage(canvas,sheet,book,index,2.5,mode);
    const image=await new Promise(resolve=>canvas.toBlob(resolve,'image/jpeg',.94));
    return {image,width:canvas.width,height:canvas.height};
   });

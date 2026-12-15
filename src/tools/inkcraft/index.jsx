@@ -31,6 +31,16 @@ export default function Inkcraft() {
       </div>
       <p id="pdfStatus" role="status" aria-live="polite" />
       <fieldset className="ink-fields" disabled={status !== 'ready'}>
+<div className="scan-options">
+  <label htmlFor="scanMode">PDF finish</label>
+  <select id="scanMode" defaultValue="color">
+    <option value="color">Color scan</option>
+    <option value="gray">Grayscale scan</option>
+    <option value="original">Original paper</option>
+  </select>
+  <label className="scan-toggle"><input type="checkbox" id="scanPreview" /> Preview PDF finish</label>
+  <span>Applies to every page in the PDF.</span>
+</div>
 <div className="ink-layout">
 <aside className="panel editor">
 <div className="paneltop">
