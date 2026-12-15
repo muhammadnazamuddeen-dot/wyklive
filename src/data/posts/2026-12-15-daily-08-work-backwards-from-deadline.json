@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-15",
+  "title": "How to Work Backwards From a Project Deadline",
+  "slug": "work-backwards-from-deadline",
+  "category": "Productivity",
+  "excerpt": "Map a Friday submission back to Monday, allow for a busy reviewer and find the first task that really needs to happen today.",
+  "thumbnail": "/journal/work-backwards-from-deadline.webp",
+  "imageAlt": "Colored sticky notes marking dates on a paper calendar",
+  "imageWidth": 744,
+  "imageHeight": 488,
+  "body": [
+    "<p>Write down the last action that proves the project is finished. For an online assignment that might be a submission receipt. Work back one dependency at a time, putting other people’s availability on the calendar before you fill it with solo work.</p>",
+    "<h2>A Friday deadline with a Wednesday reviewer</h2>",
+    "<p>A report is due Friday at 5 pm. Reserve Friday morning for uploading and checking the receipt. Thursday becomes the final editing day. Your reviewer can only read on Wednesday at lunch, so the readable draft needs to leave your desk on Tuesday evening.</p>",
+    "<p>Now you have two days to prepare that draft. On Monday, choose the argument, locate the source figures and make one rough chart. On Tuesday, write the explanation and check that the chart supports it. Send the reviewer a specific question about the weakest section.</p>",
+    "<h2>What if the plan already slips?</h2>",
+    "<p>Suppose the source figures arrive Wednesday. Send the outline on Tuesday and ask for feedback on the argument alone. Arrange a separate check for the figures. If that is impossible, alert the project lead early and explain which requirement is at risk.</p>",
+    "<p>In a shared project, put each revised handoff into the <a href=\"/blog/meeting-minutes-action-items\">meeting record</a>. A buffer helps only when the person who needs it knows it exists.</p>"
+  ]
+}

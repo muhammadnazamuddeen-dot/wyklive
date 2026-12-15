@@ -2,6 +2,8 @@ import { utilityTools } from './utilityTools';
 
 // Each entry creates a directory listing, metadata, sitemap entry and /tools/:slug page.
 export const tools = [
+  {slug:'job-application-tracker', workflow:'jobs', category:'Careers', name:'Job Application Tracker', description:'Track job applications and interviews for free. Sort follow-ups by date, filter by hiring stage and back up your job search without an account.'},
+  {slug:'flashcard-maker', workflow:'cards', category:'Study', name:'Flashcard Maker & Review Decks', description:'Make free online flashcards, study one deck at a time, retry missed questions and export your cards with review progress. No sign-up needed.'},
   {slug:'grocery-budget-planner',daily:'shop',category:'Everyday',name:'Grocery List & Budget Planner',description:'Build a free shopping list with prices and quantities. Track your cart total, see what is left to buy and save weekly grocery lists without signing up.'},
   {slug:'shared-expense-tracker',daily:'split',category:'Everyday',name:'Shared Expense Tracker & Bill Splitter',description:'Split bills with roommates or friends. Log multiple payers, choose who shares each expense and see who owes whom. Free, with no sign-up.'},
   {

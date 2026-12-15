@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-15",
+  "title": "How to Find an Old Attachment in Gmail Without the Filename",
+  "slug": "find-gmail-attachments",
+  "category": "Technology",
+  "excerpt": "Narrow Gmail searches by sender, file type and date, then check the most common reasons a PDF or spreadsheet still seems to be missing.",
+  "thumbnail": "/journal/find-gmail-attachments.webp",
+  "imageAlt": "Laptop displaying an email inbox beside a mug and flowers",
+  "imageWidth": 744,
+  "imageHeight": 488,
+  "body": [
+    "<p>Start with <code>has:attachment</code> in Gmail’s search box. Add one clue at a time. If you know it was a PDF, try <code>filename:pdf</code> even when the original file name is a mystery.</p>",
+    "<h2>Rebuild the search from what you remember</h2>",
+    "<p>Suppose a tutor sent a reading list around the start of September. Try <code>from:tutor@example.com filename:pdf</code>, replacing the address. If there are years of results, add <code>after:2026/08/20 before:2026/09/15</code>. Leave space around the dates you remember in case the message came earlier.</p>",
+    "<p>If results disappear, remove the sender first. A department mailbox may have delivered the file. Remove the file type next and try a distinctive phrase in quotation marks.</p>",
+    "<h2>Was the document actually attached?</h2>",
+    "<p>For a shared Drive file, try <code>has:drive</code>. To widen a search to Spam and Trash, use <code>in:anywhere</code> with the subject or sender. Treat unexpected files cautiously and <a href=\"/blog/recognize-phishing-emails-and-texts\">verify the message</a> before opening them.</p>",
+    "<p>Google’s <a href=\"https://support.google.com/mail/answer/7190?hl=en\">Gmail search operator reference</a> lists further filters. Once you find the thread, check the dates of later replies for corrected copies.</p>"
+  ]
+}

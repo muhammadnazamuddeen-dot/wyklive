@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-15",
+  "title": "How to Take Cornell Notes During a Fast Lecture",
+  "slug": "cornell-notes-example",
+  "category": "Study",
+  "excerpt": "See how a rough economics lecture turns into a page of Cornell notes with useful cues, a summary and a question worth taking back to class.",
+  "thumbnail": "/journal/cornell-notes-example.webp",
+  "imageAlt": "Open notebook with a narrow cue column beside handwritten lecture notes",
+  "imageWidth": 744,
+  "imageHeight": 488,
+  "body": [
+    "<p>Draw a narrow column on the left, leave a few lines at the bottom and write in the wide right column during class. When the lecturer moves fast, leave the other spaces blank until the break. The part worth capturing now is how one idea leads to the next.</p>",
+    "<h2>What goes on the page?</h2>",
+    "<p>Imagine a lecturer explaining why a café sells fewer sandwiches. In the wide column you write “Price rises, same lunch crowd → fewer bought. Office moves away, same price → fewer buyers.” Leave a gap if you miss the diagram. A question mark beside the gap is easier to find than a half-copied graph.</p>",
+    "<p>After class, add a cue on the left. “Demand” gives you very little to do. Try “Which café example shifts the demand curve?” Cover the notes and explain why the office move changes the number of likely buyers at each price.</p>",
+    "<h2>Use the bottom margin to catch confusion</h2>",
+    "<p>A possible summary is “A change in the sandwich’s own price moves us along the curve. A change in the customer population can move the curve itself.” If you cannot explain that distinction, circle it for <a href=\"/blog/professor-office-hours\">office hours</a>.</p>",
+    "<p>The <a href=\"https://lsc.cornell.edu/how-to-study/taking-notes/cornell-note-taking-system/\">Cornell Learning Strategies Center</a> illustrates the layout. For revision across several lectures, transfer only the cues you struggled to answer into a <a href=\"/tools/flashcard-maker\">review deck</a>.</p>"
+  ]
+}

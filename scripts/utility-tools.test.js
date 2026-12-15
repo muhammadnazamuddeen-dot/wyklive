@@ -113,3 +113,29 @@ test('Percentage change differentiates increase, decrease, zero and undefined ba
   for (const original of ['0','-1','NaN','Infinity','', '0.0000001']) assert.throws(()=>percentageChange({original,updated:'1'}));
   for (const updated of ['-1','abc','1000000000001']) assert.throws(()=>percentageChange({original:'1',updated}));
 });
+
+import {validate, due, selectRows, localDay} from '../src/tools/daily/workflow.js'
+const job = {id:1,group:' Studio ',title:'Writer',detail:'Email',status:'Interview',date:'2028-02-29'}
+const card = {...job,date:'',status:'New'}
+const checkRows=(kind,items)=>validate(kind,{kind,items,version:1})
+test('job reminders use local days, respect closed stages and sort undated last',()=>{
+  const day=localDay(new Date(2028,1,29,23))
+  assert.equal(day,job.date)
+  assert.equal(due(job,day),true)
+  assert.equal(due(job,'2028-02-28'),false)
+  const rows=checkRows('jobs',[{...job,id:2,date:''},job,{...job,id:3,status:'Closed'}])
+  assert.deepEqual(selectRows(rows,'jobs','','','STUDIO',day).map(x=>x.id),[1,3,2])
+  assert.deepEqual(selectRows(rows,'jobs','','Due','',day),[rows[1]])
+  for(const date of ['2027-02-29','2028-04-31','2027-1-1',null,0]) assert.throws(()=>checkRows('jobs',[{...job,date}]))
+  assert.throws(()=>checkRows('jobs',[card]))
+})
+test('flashcard backup limits, deck and retry selection preserve original records',()=>{
+  const rows=checkRows('cards',[card,{...card,id:2,status:'Missed'},{...card,id:3,group:'Art',status:'Missed'}])
+  assert.deepEqual(selectRows(rows,'cards','Studio','Missed','mail'),[rows[1]])
+  assert.equal(rows.length,3)
+  const full=Array.from({length:500},(_,i)=>({...card,id:i+1,detail:'a'.repeat(600)}))
+  assert.equal(checkRows('cards',full).length,500)
+  for(const items of [[...full,{...card,id:501}],[card,card],[null],[job],...[{date:job.date},{detail:'  '},{title:'a'.repeat(201)},{group:1},{status:'bad'},{id:0}].map(x=>[{...card,...x}])]) assert.throws(()=>checkRows('cards',items))
+  assert.throws(()=>validate('cards',{version:1,kind:'jobs',items:[]}))
+  assert.deepEqual(checkRows('cards',[]),[])
+})

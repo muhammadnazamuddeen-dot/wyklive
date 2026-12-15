@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-15",
+  "title": "How to Freeze the Top Row and First Column in Google Sheets",
+  "slug": "freeze-google-sheets-headers",
+  "category": "Technology",
+  "excerpt": "Keep headers and names visible on a computer, handle a title above the real headers and undo a freeze that leaves too little room to scroll.",
+  "thumbnail": "/journal/freeze-google-sheets-headers.webp",
+  "imageAlt": "Spreadsheet with green column headings on a desktop monitor",
+  "imageWidth": 744,
+  "imageHeight": 488,
+  "body": [
+    "<p>On a computer, open the sheet and choose <strong>View → Freeze → 1 row</strong>. Open the same menu again and choose <strong>1 column</strong>. Scroll down and then right. The top labels and the first column should both stay in view.</p>",
+    "<h2>When your headers are in row three</h2>",
+    "<p>Imagine a class register with a course title in row one, term dates in row two and attendance headings in row three. Select row three and choose the option to freeze up to that row. All three rows will remain visible.</p>",
+    "<p>That takes up space on a small laptop. If you control the layout, move the title and dates to a separate overview tab and put the field names on the first row. Check any formulas that depend on the old layout before moving data.</p>",
+    "<h2>Fix a sheet that barely scrolls</h2>",
+    "<p>Use <strong>View → Freeze</strong> and choose no rows or no columns for the affected direction. Then add back only the labels you need. Google documents the controls in its <a href=\"https://support.google.com/docs/answer/9060449?hl=en\">Sheets guide to freezing rows and columns</a>.</p>",
+    "<p>Freezing changes what stays visible. It leaves cells editable. For a <a href=\"/blog/manage-university-group-project\">shared project list</a>, agree on who updates each column before handing out editing access.</p>"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "published": "2026-12-15",
+  "title": "How to Write Meeting Minutes People Can Act On",
+  "slug": "meeting-minutes-action-items",
+  "category": "Productivity",
+  "excerpt": "Turn a messy project discussion into a short record of decisions, owners and unresolved questions, with a sample you can reuse.",
+  "thumbnail": "/journal/meeting-minutes-action-items.webp",
+  "imageAlt": "Colleagues reviewing a diagram on a whiteboard",
+  "imageWidth": 744,
+  "imageHeight": 488,
+  "body": [
+    "<p>For an informal project meeting, record what changed, who agreed to do what and when the group will check back. Put the decision first so someone who missed the conversation can act without reading a transcript.</p>",
+    "<h2>A four-line example</h2>",
+    "<p><strong>Tuesday, launch review.</strong> Present were Jo, Lee and Noor. The group agreed to open registration with a single ticket type.</p>",
+    "<p><strong>Action.</strong> Lee will publish the registration page by Thursday at noon and send the working link to Jo.</p>",
+    "<p><strong>Check.</strong> Jo will test registration on a phone by Thursday at 3 pm and attach a confirmation screenshot.</p>",
+    "<p><strong>Unresolved.</strong> The venue has yet to confirm capacity. Noor will call on Wednesday morning and report the answer in the project thread.</p>",
+    "<h2>Catch vague promises while everyone is there</h2>",
+    "<p>If someone says “We should fix the form,” ask what a completed fix would look like. A working registration link and a confirmation screenshot give two people a clear handoff. Read back names and deadlines before everyone leaves.</p>",
+    "<p>Share one editable copy, invite corrections and carry open items into the <a href=\"/blog/manage-university-group-project\">team’s project plan</a>. For a formal board or committee, use its required minutes format and approval process.</p>"
+  ]
+}

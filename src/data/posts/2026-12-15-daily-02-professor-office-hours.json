@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-15",
+  "title": "What Should You Bring to a Professor’s Office Hours?",
+  "slug": "professor-office-hours",
+  "category": "Study",
+  "excerpt": "Prepare a specific question, show what you tried and leave with a way to test your understanding, even if you feel behind in class.",
+  "thumbnail": "/journal/professor-office-hours.webp",
+  "imageAlt": "Student discussing coursework with a professor across a desk",
+  "imageWidth": 744,
+  "imageHeight": 488,
+  "body": [
+    "<p>Bring the original problem, your attempt and a mark beside the first step you cannot explain. If you have no attempt yet, bring two possible starting points and say what makes the choice difficult.</p>",
+    "<h2>Turn “I’m lost” into a conversation</h2>",
+    "<p>Suppose you can trace a loop on paper but your program skips the final item. You might open with “I expected four names. My trace shows three. Could we look at what the counter means on this line?” Put the four sample names and the three outputs on one screen.</p>",
+    "<p>You have given the instructor a small case to examine. If they ask what happens with just one name, resist the urge to open a different file. Work through that tiny input together.</p>",
+    "<h2>When other people are waiting</h2>",
+    "<p>Check the course page for booking instructions and whether the session is shared. Start with the issue blocking the rest of the assignment. Save questions about individual grades for a private conversation.</p>",
+    "<p>Before leaving, try a fresh example without prompting. For the loop, predict what happens with an empty list. Write the rule you used in your own words, then check it against the <a href=\"/blog/feynman-technique-study\">explanation you could give a classmate</a>. If the new case fails, you already have a precise follow-up.</p>"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "published": "2026-12-15",
+  "title": "What to Email a Customer When an Ordered Item Is Out of Stock",
+  "slug": "out-of-stock-customer-email",
+  "category": "Business",
+  "excerpt": "Use a clear stockout message for a paid order, offer realistic alternatives and explain what happens to the rest of the shipment.",
+  "thumbnail": "/journal/out-of-stock-customer-email.webp",
+  "imageAlt": "Single box on a nearly empty wooden shop shelf",
+  "imageWidth": 744,
+  "imageHeight": 488,
+  "body": [
+    "<p>Name the missing item in the first sentence, apologize and tell the customer what you can do now. Check stock, payment status and your available refund options before writing. A guessed restock date creates a second promise you may have to break.</p>",
+    "<h2>Sample email for a partially available order</h2>",
+    "<p><strong>Subject — Order 418, an update on the green notebook</strong></p>",
+    "<p>“Hi Jo, I’m sorry we accepted your order when the green A5 notebook was sold out. The pen set is available. We can send the pens today and refund the notebook, or replace it with the navy version at the same price with your approval. We can also cancel and refund the whole order if you prefer.</p>",
+    "<p>“We don’t have a confirmed restock date. I’ve held the pens for you until Thursday at noon. Please reply with your preference. If I haven’t heard back by then, I’ll contact you again before dispatch. — Lee”</p>",
+    "<h2>Adapt the promise before sending</h2>",
+    "<p>Use only options you can honor. State any change in shipping charges and make the time zone clear for a deadline. If the order was a matching gift set, make the full-order option easy to find.</p>",
+    "<p>Record the customer’s choice beside the order and update the <a href=\"/blog/pack-small-business-orders\">packing checklist</a>. Check that the original item has also been removed from the pick list.</p>"
+  ]
+}
