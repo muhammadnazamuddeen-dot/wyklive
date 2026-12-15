@@ -1,0 +1,92 @@
+
+.inkcraft *{box-sizing:border-box}
+.inkcraft button,.inkcraft input,.inkcraft select,.inkcraft textarea{font:inherit}
+.inkcraft button{cursor:pointer}
+.inkcraft button:focus-visible,.inkcraft input:focus-visible,.inkcraft textarea:focus-visible,.inkcraft select:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.inkcraft p{margin:0;color:var(--muted)}
+.inkcraft button{border:1px solid var(--line);background:white;color:var(--ink);border-radius:8px;padding:9px 12px;font-size:14px}
+.inkcraft .primary{background:var(--green);color:white;border-color:var(--green);font-weight:700;padding:12px 17px}
+.inkcraft .secondary:hover,.inkcraft .quiet:hover{background:var(--cream)}
+.inkcraft .primary:hover{background:var(--ink)}
+.inkcraft .ink-layout{display:grid;grid-template-columns:minmax(240px, .92fr) minmax(360px, 1.7fr) minmax(240px,.88fr);gap:16px;align-items:start}
+.inkcraft .panel,.inkcraft .workspace{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.inkcraft .panel{padding:17px}
+.inkcraft .paneltop,.inkcraft .previewhead,.inkcraft .previewhead>div{display:flex;align-items:center;gap:8px}
+.inkcraft .paneltop{margin-bottom:20px}
+.inkcraft .step{color:var(--green);font-size:12px;font-weight:700;border-radius:6px;background:var(--cream);padding:5px 7px}
+.inkcraft h2{font-size:17px;margin:0;letter-spacing:-.5px}
+.inkcraft .subtle,.inkcraft .live{margin-left:auto;color:var(--primary);font-size:12px}
+.inkcraft .editor label,.inkcraft .controls label{display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:700;margin:12px 0 6px}
+.inkcraft .count{color:var(--muted);font-size:12px;font-weight:400}
+.inkcraft input:not([type=range]):not([type=color]):not([type=checkbox]),.inkcraft textarea,.inkcraft select{width:100%;border:1px solid #dce0dc;background:#fffcf8;border-radius:7px;padding:10px;color:#26312b;font-size:15px}
+.inkcraft textarea{height:342px;resize:vertical;line-height:1.6}
+.inkcraft .hint{font-size:12px;line-height:1.5;margin-top:7px}
+.inkcraft .minor{display:flex;justify-content:space-between;margin-top:14px}
+.inkcraft .quiet{border:0;color:#69776d}
+.inkcraft .notice{background:var(--cream);padding:13px;display:flex;gap:9px;border-radius:8px;margin-top:20px;color:var(--green);font-size:13px}
+.inkcraft .notice p{font-size:12px;line-height:1.5;margin-top:4px}
+.inkcraft .previewhead{padding:17px}
+.inkcraft .paperbar,.inkcraft .previewfoot{padding:9px 14px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);font-size:13px;color:#59655c;gap:6px}
+.inkcraft .paperbar>div{display:flex;align-items:center;gap:8px}
+.inkcraft .paperbar button{padding:4px 9px;font-size:18px}
+.inkcraft .paperbar button:disabled{opacity:.3;cursor:default}
+.inkcraft #desk{background:#e6e9e4;padding:22px;overflow:auto;min-height:450px;max-height:72vh;display:flex;align-items:flex-start}
+.inkcraft .paperwrap{margin:0 auto;width:100%;flex-shrink:0;box-shadow:0 3px 14px #252f2538;background:white}
+.inkcraft canvas{display:block;width:100%;height:auto}
+.inkcraft .previewfoot{padding:13px 14px}
+.inkcraft .ink-section{border-top:1px solid var(--line);padding:12px 0 15px}
+.inkcraft .ink-section:last-child{padding-bottom:0}
+.inkcraft h3{font-size:15px;margin:0 0 10px}
+.inkcraft .pen-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.inkcraft .pen-grid button{display:flex;flex-direction:column;align-items:center;gap:0;padding:4px 4px 7px;background:#fffcf8;font-size:12px}
+.inkcraft .pen-grid button.selected{border-color:var(--green);background:var(--cream);box-shadow:inset 0 0 0 1px var(--green)}
+.inkcraft .colors{display:flex;gap:9px;align-items:center}
+.inkcraft .colors button{width:28px;height:28px;background:var(--swatch);border-radius:50%;padding:0;border:2px solid white;outline:1px solid #d8ddd8}
+.inkcraft .colors button.chosen{outline:2px solid var(--green)}
+.inkcraft input[type=color]{width:35px;height:30px;border:1px solid #dce0dc;border-radius:6px;padding:2px;background:white;cursor:pointer}
+.inkcraft .inline{display:flex;align-items:center;justify-content:space-between;margin-top:9px}
+.inkcraft .inline label{margin:3px 0}
+.inkcraft .ranges input[type=range]{width:100%;accent-color:var(--green);margin:0}
+.inkcraft .ranges output{font-weight:400;color:var(--green)}
+.inkcraft input[type=checkbox]{accent-color:var(--green);width:18px;height:18px}
+.inkcraft #printPages{display:none}@media(max-width:1080px){
+.inkcraft .ink-layout{grid-template-columns:minmax(235px,1fr) minmax(320px,1.6fr)}
+.inkcraft .controls{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.inkcraft .controls .paneltop{grid-column:1/-1;margin:0}
+.inkcraft .controls .ink-section{border-top:1px solid var(--line)}}@media(max-width:690px){
+.inkcraft .ink-layout{grid-template-columns:1fr}
+.inkcraft .controls{grid-column:auto;display:block}
+.inkcraft .workspace{grid-row:2}
+.inkcraft .editor textarea{height:220px}
+.inkcraft #desk{padding:12px;min-height:0;max-height:65vh}
+.inkcraft .previewfoot{flex-wrap:wrap}}
+.inkcraft #desk{background:radial-gradient(ellipse at 45% 10%,#b9ac97,#998974),#ab9883;padding:19px 15px 23px}
+.inkcraft .paperwrap{transform:rotate(-.32deg);box-shadow:1px 2px 2px #35291f66,2px 4px 0 -1px #eeeadd,3px 5px 1px #473c3280,4px 8px 0 -2px #e7e3d5,6px 12px 19px #231b1459}
+.inkcraft .workspace{position:sticky;top:8px} @media(max-width:690px){
+.inkcraft .workspace{position:static}}
+.inkcraft{--primary:#ad2b0b;--green:var(--primary);--line:var(--rule,#d7cbbd);line-height:1.4}
+.inkcraft .ink-toolbar,.inkcraft .ink-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.inkcraft .ink-toolbar{justify-content:space-between;padding:18px 0}
+.inkcraft .ink-toolbar p{font-size:14px}
+.inkcraft .ink-fields{border:0;margin:0;padding:0;min-width:0}
+.inkcraft .pen-sample{width:65px;height:36px}
+.inkcraft .workspace{top:90px}
+.inkcraft h2{font-family:inherit;font-weight:700}
+.inkcraft .ink-layout>*{min-width:0}
+.inkcraft .ink-actions button{font-weight:600}
+.inkcraft button:hover{border-color:var(--green)}
+.inkcraft button:disabled{opacity:.5;cursor:default}
+.inkcraft #printPages{display:none}
+.wy-tools:has(.inkcraft) .wt-title h1{font-size:clamp(2.3rem,5vw,4.5rem)}
+@media(max-width:1160px) and (min-width:1081px){.inkcraft .panel{padding:12px}}
+@media(max-width:780px){.inkcraft .ink-layout{grid-template-columns:1fr}.inkcraft .controls{display:block}.inkcraft .workspace{position:static}.inkcraft .ink-actions{gap:5px}.inkcraft .ink-actions button{flex:auto;padding:10px 7px}.inkcraft .ink-actions{width:100%}}
+@media print{
+ body:has(.inkcraft){background:white}
+ body:has(.inkcraft) #root>:not(main),body:has(.inkcraft) main>:not(.wy-tools),.inkcraft>:not(#printPages){display:none!important}
+ .wy-tools:has(.inkcraft){margin:0;padding:0;width:100%;max-width:none}
+ .inkcraft #printPages{display:block}
+ .inkcraft #printPages canvas{display:block;width:100%;height:auto;break-after:page}
+ .inkcraft #printPages canvas:last-child{break-after:auto}
+}
+@font-face{font-family:InkcraftNotes;font-weight:400;src:url('/inkcraft/notes-400.ttf') format('truetype');font-display:swap}
+@font-face{font-family:InkcraftNotes;font-weight:700;src:url('/inkcraft/notes-700.ttf') format('truetype');font-display:swap}

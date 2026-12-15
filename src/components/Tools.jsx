@@ -1,3 +1,4 @@
+import Inkcraft from '../tools/inkcraft/index.jsx';
 import Workflow from '../tools/daily/Workflow';
 import Daily from '../tools/daily/Daily';
 import { useState } from 'react';
@@ -24,7 +25,7 @@ export default function Tools({ path }) {
         <p className="lead">{tool?.description || 'Practical calculators and utilities for study, business, marketing, writing, development, design, home improvement, planning and data analysis.'}</p>
       </div>
       {tool ? (
-        tool.workflow ? <Workflow key={tool.slug} kind={tool.workflow} /> : tool.daily ? <Daily key={tool.slug} split={tool.daily === 'split'} /> : tool.slug === 'cipherlab' ? <CipherLab /> : tool.slug === 'codemotion' ? <CodeMotionLab /> : <UtilityForm tool={tool} />
+        tool.slug === 'text-to-handwriting' ? <Inkcraft /> : tool.workflow ? <Workflow key={tool.slug} kind={tool.workflow} /> : tool.daily ? <Daily key={tool.slug} split={tool.daily === 'split'} /> : tool.slug === 'cipherlab' ? <CipherLab /> : tool.slug === 'codemotion' ? <CodeMotionLab /> : <UtilityForm tool={tool} />
       ) : (
         <>
           <div className="tools-search">

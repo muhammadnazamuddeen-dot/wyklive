@@ -2,6 +2,12 @@ import { utilityTools } from './utilityTools';
 
 // Each entry creates a directory listing, metadata, sitemap entry and /tools/:slug page.
 export const tools = [
+  {
+    slug: 'text-to-handwriting',
+    category: 'Study',
+    name: 'Inkcraft Text to Handwriting Converter',
+    description: 'Turn typed notes into handwritten pages with ballpoint or fountain pen ink and marker headings. Download a PNG or print to PDF for free.',
+  },
   {slug:'job-application-tracker', workflow:'jobs', category:'Careers', name:'Job Application Tracker', description:'Track job applications and interviews for free. Sort follow-ups by date, filter by hiring stage and back up your job search without an account.'},
   {slug:'flashcard-maker', workflow:'cards', category:'Study', name:'Flashcard Maker & Review Decks', description:'Make free online flashcards, study one deck at a time, retry missed questions and export your cards with review progress. No sign-up needed.'},
   {slug:'grocery-budget-planner',daily:'shop',category:'Everyday',name:'Grocery List & Budget Planner',description:'Build a free shopping list with prices and quantities. Track your cart total, see what is left to buy and save weekly grocery lists without signing up.'},
