@@ -90,3 +90,6 @@
 }
 @font-face{font-family:InkcraftNotes;font-weight:400;src:url('/inkcraft/notes-400.ttf') format('truetype');font-display:swap}
 @font-face{font-family:InkcraftNotes;font-weight:700;src:url('/inkcraft/notes-700.ttf') format('truetype');font-display:swap}
+
+.inkcraft #pdfStatus:not(:empty){margin:0 0 12px;text-align:right;font-size:14px;color:var(--ink)}
+@media(max-width:580px){.inkcraft .ink-actions #pdf{flex-basis:100%}}

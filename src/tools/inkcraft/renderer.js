@@ -1,3 +1,4 @@
+import { combinedPdf } from './pdf.js';
 // Alternate letterforms mapped to private-use characters in the local OFL font subsets.
 const alternates=[{"A": ["A", "\ue000", "\ue001"], "B": ["B", "\ue002", "\ue003"], "C": ["C", "\ue004", "\ue005"], "D": ["D", "\ue006", "\ue007"], "E": ["E", "\ue008", "\ue009"], "F": ["F", "\ue00a", "\ue00b"], "G": ["G", "\ue00c", "\ue00d"], "H": ["H", "\ue00e", "\ue00f"], "I": ["I", "\ue010", "\ue011"], "J": ["J", "\ue012", "\ue013"], "K": ["K", "\ue014", "\ue015"], "L": ["L", "\ue016", "\ue017"], "M": ["M", "\ue018", "\ue019"], "N": ["N", "\ue01a", "\ue01b"], "O": ["O", "\ue01c", "\ue01d"], "P": ["P", "\ue01e", "\ue01f"], "Q": ["Q", "\ue020", "\ue021"], "R": ["R", "\ue022", "\ue023"], "S": ["S", "\ue024", "\ue025"], "T": ["T", "\ue026", "\ue027"], "U": ["U", "\ue028", "\ue029"], "V": ["V", "\ue02a", "\ue02b"], "W": ["W", "\ue02c", "\ue02d"], "X": ["X", "\ue02e", "\ue02f"], "Y": ["Y", "\ue030", "\ue031"], "Z": ["Z", "\ue032", "\ue033"], "a": ["a", "\ue034", "\ue035"], "b": ["b", "\ue036", "\ue037"], "c": ["c", "\ue038", "\ue039"], "d": ["d", "\ue03a", "\ue03b"], "e": ["e", "\ue03c", "\ue03d"], "f": ["f", "\ue03e", "\ue03f"], "g": ["g", "\ue040", "\ue041"], "h": ["h", "\ue042", "\ue043"], "i": ["i", "\ue044", "\ue045"], "j": ["j", "\ue046", "\ue047"], "k": ["k", "\ue048", "\ue049"], "l": ["l", "\ue04a", "\ue04b"], "m": ["m", "\ue04c", "\ue04d"], "n": ["n", "\ue04e", "\ue04f"], "o": ["o", "\ue050", "\ue051"], "p": ["p", "\ue052", "\ue053"], "q": ["q", "\ue054", "\ue055"], "r": ["r", "\ue056", "\ue057"], "s": ["s", "\ue058", "\ue059"], "t": ["t", "\ue05a", "\ue05b"], "u": ["u", "\ue05c", "\ue05d"], "v": ["v", "\ue05e", "\ue05f"], "w": ["w", "\ue060", "\ue061"], "x": ["x", "\ue062", "\ue063"], "y": ["y", "\ue064", "\ue065"], "z": ["z", "\ue066", "\ue067"]}, {"A": ["A", "\ue000", "\ue001"], "B": ["B", "\ue002", "\ue003"], "C": ["C", "\ue004", "\ue005"], "D": ["D", "\ue006", "\ue007"], "E": ["E", "\ue008", "\ue009"], "F": ["F", "\ue00a", "\ue00b"], "G": ["G", "\ue00c", "\ue00d"], "H": ["H", "\ue00e", "\ue00f"], "I": ["I", "\ue010", "\ue011"], "J": ["J", "\ue012", "\ue013"], "K": ["K", "\ue014", "\ue015"], "L": ["L", "\ue016", "\ue017"], "M": ["M", "\ue018", "\ue019"], "N": ["N", "\ue01a", "\ue01b"], "O": ["O", "\ue01c", "\ue01d"], "P": ["P", "\ue01e", "\ue01f"], "Q": ["Q", "\ue020", "\ue021"], "R": ["R", "\ue022", "\ue023"], "S": ["S", "\ue024", "\ue025"], "T": ["T", "\ue026", "\ue027"], "U": ["U", "\ue028", "\ue029"], "V": ["V", "\ue02a", "\ue02b"], "W": ["W", "\ue02c", "\ue02d"], "X": ["X", "\ue02e", "\ue02f"], "Y": ["Y", "\ue030", "\ue031"], "Z": ["Z", "\ue032", "\ue033"], "a": ["a", "\ue034", "\ue035"], "b": ["b", "\ue036", "\ue037"], "c": ["c", "\ue038", "\ue039"], "d": ["d", "\ue03a", "\ue03b"], "e": ["e", "\ue03c", "\ue03d"], "f": ["f", "\ue03e", "\ue03f"], "g": ["g", "\ue040", "\ue041"], "h": ["h", "\ue042", "\ue043"], "i": ["i", "\ue044", "\ue045"], "j": ["j", "\ue046", "\ue047"], "k": ["k", "\ue048", "\ue049"], "l": ["l", "\ue04a", "\ue04b"], "m": ["m", "\ue04c", "\ue04d"], "n": ["n", "\ue04e", "\ue04f"], "o": ["o", "\ue050", "\ue051"], "p": ["p", "\ue052", "\ue053"], "q": ["q", "\ue054", "\ue055"], "r": ["r", "\ue056", "\ue057"], "s": ["s", "\ue058", "\ue059"], "t": ["t", "\ue05a", "\ue05b"], "u": ["u", "\ue05c", "\ue05d"], "v": ["v", "\ue05e", "\ue05f"], "w": ["w", "\ue060", "\ue061"], "x": ["x", "\ue062", "\ue063"], "y": ["y", "\ue064", "\ue065"], "z": ["z", "\ue066", "\ue067"]}];
 import { scriptForms, writeGlyph } from './strokes.js';
@@ -166,7 +167,7 @@ function render(){
  $('fontSizeV').textContent=state.fs+' px';$('spacingV').textContent=state.line.toFixed(2)+'×';$('realismV').textContent=Math.round(state.variation*100)+'%';$('pressureV').textContent=Math.round(state.pressure*100)+'%';
  $('status').textContent='● Live';$('paperwrap').style.width=(zoom*100)+'%';$('zoomLabel').textContent=zoom===1?'Fit':Math.round(zoom*100)+'%';
 }
-function schedule(){cancelAnimationFrame(raf);raf=requestAnimationFrame(render)}
+function schedule(){$('pdfStatus').textContent='';cancelAnimationFrame(raf);raf=requestAnimationFrame(render)}
 for(const el of root.querySelectorAll('input, textarea, select'))el.addEventListener('input',()=>{if(el.id==='ink')syncColors();schedule()},{signal});
 function syncColors(){for(const b of root.querySelectorAll('[data-color]')){const selected=b.dataset.color===$('ink').value;b.classList.toggle('chosen',selected);b.setAttribute('aria-pressed',selected)}}
 for(const b of root.querySelectorAll('[data-color]'))b.onclick=()=>{$('ink').value=b.dataset.color;syncColors();schedule()};
@@ -181,6 +182,41 @@ $('sample').onclick=()=>{$('heading').value=sample.heading;$('body').value=sampl
 $('reset').onclick=()=>{for(const [id,value] of Object.entries(defaults)){const e=$(id);if(e.type==='checkbox')e.checked=value;else e.value=value}selectPen('ball');syncColors();seed=4821;zoom=1;page=0;schedule()};
 function downloadPage(){render();const c=document.createElement('canvas');paint(c,state,layouts,page,3);c.toBlob(blob=>{if(!blob){alert('Could not create image. Please try again.');return}const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='inkcraft-page-'+(page+1)+'.png';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)},'image/png')}
 $('png').onclick=downloadPage;
+$('pdf').onclick=async()=>{
+ const button=$('pdf'), feedback=$('pdfStatus');
+ if(button.disabled)return;
+ const canvas=document.createElement('canvas');
+ const controls=[button,$('shuffle'),$('reset'),$('print'),root.querySelector('.ink-fields')];
+ try{
+  render();
+  const sheet=state, book=layouts, total=book.pages.length;
+  controls.forEach(el=>{el.disabled=true});
+  feedback.textContent='Preparing PDF…';
+  const pdf=await combinedPdf(sheet.format,total,async index=>{
+   if(signal.aborted)throw new Error('Editor closed');
+   feedback.textContent='Preparing page '+(index+1)+' of '+total+'…';
+   paint(canvas,sheet,book,index,2.5);
+   const image=await new Promise(resolve=>canvas.toBlob(resolve,'image/jpeg',.94));
+   return {image,width:canvas.width,height:canvas.height};
+  });
+  if(signal.aborted)return;
+  const url=URL.createObjectURL(pdf);
+  const link=document.createElement('a');
+  link.href=url;
+  link.download='inkcraft-notes.pdf';
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),60000);
+  feedback.textContent='PDF ready · '+total+(total===1?' page':' pages');
+ }catch(error){
+  if(!signal.aborted)feedback.textContent='Could not create the PDF. Try again or use Print.';
+ }finally{
+  canvas.width=canvas.height=0;
+  if(!signal.aborted)controls.forEach(el=>{el.disabled=false});
+ }
+};
+
 $('print').onclick=()=>{render();const holder=$('printPages');holder.replaceChildren();let printStyle=document.getElementById('inkcraft-print');if(!printStyle){printStyle=document.createElement('style');printStyle.id='inkcraft-print';document.head.append(printStyle)}printStyle.textContent='@page {size:'+state.format+';margin:0}';for(let i=0;i<layouts.pages.length;i++){const c=document.createElement('canvas');paint(c,state,layouts,i,2.5);holder.append(c)}window.print()};
 function clearPrint(){
  $('printPages').replaceChildren();

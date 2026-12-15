@@ -25,9 +25,11 @@ export default function Inkcraft() {
         <div className="ink-actions">
           <button id="reset" disabled={status !== 'ready'}>Reset studio</button>
           <button id="shuffle" disabled={status !== 'ready'}>New variation</button>
-          <button id="print" disabled={status !== 'ready'} className="primary">Print / Save PDF</button>
+          <button id="print" disabled={status !== 'ready'}>Print</button>
+          <button id="pdf" disabled={status !== 'ready'} className="primary">Download all pages as PDF</button>
         </div>
       </div>
+      <p id="pdfStatus" role="status" aria-live="polite" />
       <fieldset className="ink-fields" disabled={status !== 'ready'}>
 <div className="ink-layout">
 <aside className="panel editor">
