@@ -16,7 +16,7 @@ export const pages = {
     'Website design for commercial cleaning and janitorial companies. Explore service pages, local search foundations and a free mobile website checklist.',
   ],
   '/tool': ['Tool | CipherLab by Wyklive', 'Explore ten ciphers with interactive encryption, decryption and printable step-by-step calculations.'],
-  '/tools': ['Free Online Calculators & Tools | Wyklive', 'Use free online calculators and utilities for study, business, marketing, writing, development, design, home improvement, planning and data analysis.'],
+  '/tools': ['Free Online Tools, Planners & Calculators | Wyklive', 'Plan groceries, split group expenses and explore free online tools for study, programming, business, writing, design and home projects.'],
   ...Object.fromEntries(tools.map(t => ['/tools/' + t.slug, [(t.slug === 'cipherlab' ? 'CipherLab: Classical Cipher Solver' : t.slug === 'codemotion' ? 'CodeMotion Lab: Interactive DSA & Programming Visualizer' : t.name) + ' | Wyklive', t.description]])),
   '/blog': [
     'Everyday Life, Career & Business Guides | Wyklive',

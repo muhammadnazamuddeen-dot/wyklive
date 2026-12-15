@@ -1,0 +1,29 @@
+.dy{margin:24px 0;overflow-wrap:anywhere;color:#142039}
+.dy-top,.dy-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:14px 0}
+.dy-top>:first-child,.dy-row>div{flex:1 1 180px;min-width:0}
+.dy-top span,.dy small{display:block;font-size:14px;color:#475569}
+.dy-grid,.dy-layout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.dy-layout{grid-template-columns:1.4fr 1fr;margin:18px 0}
+.dy-box{min-width:0;padding:clamp(16px,3vw,32px);border:1px solid #d8cfc4;border-radius:14px;background:#fffdf9}
+.dy h2,.dy-summary strong{display:block;font-size:clamp(28px,3vw,42px);letter-spacing:-.035em;line-height:1.16;margin-bottom:18px}
+.dy h3{font:600 19px/1.4 Inter,sans-serif;margin:18px 0 8px}
+.dy p{line-height:1.65;margin:8px 0}
+.dy button,.dy input,.dy select{font:inherit;font-size:16px;min-height:44px;background:white;color:#111b30;border:1px solid #aaa49c;border-radius:8px;padding:10px 12px;max-width:100%}
+.dy input,.dy select{display:block;width:100%;margin:6px 0}
+.dy input{scroll-margin-top:130px}
+.dy label,.dy legend{font-size:14px;font-weight:600}
+.dy form>label,.dy fieldset{display:block;margin:12px 0}
+.dy fieldset{border:1px solid #d8cfc4;border-radius:8px;padding:8px}
+.dy .dy-check{display:inline-flex;align-items:center;margin:4px 12px 4px 0;gap:8px;max-width:100%}
+.dy input[type=checkbox]{width:21px;min-height:21px;accent-color:#b9390a;cursor:pointer;flex:none}
+.dy button{cursor:pointer;font-weight:600}
+.dy button:hover{border-color:#f54a10}
+.dy button:disabled{opacity:.55;cursor:default}
+.dy .dy-main{background:#142039;color:white;padding-inline:22px;margin:12px 8px 0 0}
+.dy-summary{background:#142039;color:white;border-top:5px solid #ff500e}
+.dy-summary strong{margin-top:10px}
+.dy-error{color:#8d2200;background:#ffe2d4;padding:12px}
+.dy-row{border-top:1px solid #ddd;padding-top:12px}
+.dy-info{max-width:760px;margin:52px auto;font-size:17px}
+.dy-info a{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:740px){.dy-layout,.dy-grid{grid-template-columns:minmax(0,1fr);gap:10px}.dy-top>label{flex-basis:100%}.dy-row>div{flex-basis:75%}}

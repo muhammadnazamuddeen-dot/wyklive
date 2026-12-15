@@ -2,6 +2,8 @@ import { utilityTools } from './utilityTools';
 
 // Each entry creates a directory listing, metadata, sitemap entry and /tools/:slug page.
 export const tools = [
+  {slug:'grocery-budget-planner',daily:'shop',category:'Everyday',name:'Grocery List & Budget Planner',description:'Build a free shopping list with prices and quantities. Track your cart total, see what is left to buy and save weekly grocery lists without signing up.'},
+  {slug:'shared-expense-tracker',daily:'split',category:'Everyday',name:'Shared Expense Tracker & Bill Splitter',description:'Split bills with roommates or friends. Log multiple payers, choose who shares each expense and see who owes whom. Free, with no sign-up.'},
   {
     slug: 'cipherlab',
     category: 'Study',

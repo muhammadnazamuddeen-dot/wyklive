@@ -1,3 +1,4 @@
+import Daily from '../tools/daily/Daily';
 import { useState } from 'react';
 import { ArrowUpRight, Search } from 'lucide-react';
 import { tools } from '../data/tools';
@@ -22,7 +23,7 @@ export default function Tools({ path }) {
         <p className="lead">{tool?.description || 'Practical calculators and utilities for study, business, marketing, writing, development, design, home improvement, planning and data analysis.'}</p>
       </div>
       {tool ? (
-        tool.slug === 'cipherlab' ? <CipherLab /> : tool.slug === 'codemotion' ? <CodeMotionLab /> : <UtilityForm tool={tool} />
+        tool.daily ? <Daily key={tool.slug} split={tool.daily === 'split'} /> : tool.slug === 'cipherlab' ? <CipherLab /> : tool.slug === 'codemotion' ? <CodeMotionLab /> : <UtilityForm tool={tool} />
       ) : (
         <>
           <div className="tools-search">

@@ -55,6 +55,8 @@ export default function BlogDetail({ article }) {
           className="prose"
           dangerouslySetInnerHTML={{ __html: article.content }}
         />
+        {article.slug === 'weekly-grocery-shopping-budget' && <p className="prose">Ready to shop? <a href="/tools/grocery-budget-planner">Build a priced grocery list</a> and check each item against your spending limit.</p>}
+        {article.slug === 'plan-a-one-day-trip' && <p className="prose">Traveling with friends? <a href="/tools/shared-expense-tracker">Track shared trip expenses</a> and settle transport and meal costs separately.</p>}
         {(service || related.length > 0) && <div className="prose article-takeaway">
           {service && <p>Need help putting this into practice? <a href={servicePath(service)}>Explore {service.title.toLowerCase()}</a>.</p>}
           {related.length > 0 && <><h3>Related guides</h3><ul>{related.map(item => <li key={item.slug}><a href={'/blog/' + item.slug}>{item.title}</a></li>)}</ul></>}
