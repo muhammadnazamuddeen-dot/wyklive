@@ -2,6 +2,8 @@ import { utilityTools } from './utilityTools';
 
 // Each entry creates a directory listing, metadata, sitemap entry and /tools/:slug page.
 export const tools = [
+  {slug:'freelance-timesheet', planner:'work', category:'Business', name:'Freelance Timesheet & Billable Hours Tracker', description:'Log work by client, subtract breaks, calculate hourly fees and export a filtered CSV timesheet. Track unbilled sessions without signing up.'},
+  {slug:'cleaning-schedule', planner:'home', category:'Everyday', name:'Recurring Cleaning Schedule Planner', description:'Organize chores by room and person. See what is due today, mark tasks done and automatically plan the next cleaning date. Download a reusable schedule.'},
   {
     slug: 'text-to-handwriting',
     category: 'Study',

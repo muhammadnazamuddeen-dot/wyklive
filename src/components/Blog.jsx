@@ -58,15 +58,15 @@ export default function Blog({ limit }) {
           </div>
         )}
         <div className="article-grid">
-          {articles.map((article) => (
+          {articles.map((article, index) => (
             <article className="article-card" key={article.slug}>
               <a href={'/blog/' + article.slug}>
                 <img
                   src={article.thumbnail}
                   alt=""
-                  loading="lazy"
-                  width="640"
-                  height="400"
+                  loading={!limit && index === 0 ? "eager" : "lazy"}
+                  width={article.imageWidth || 640}
+                  height={article.imageHeight || 400}
                 />
                 <div className="card-meta">
                   {article.category}

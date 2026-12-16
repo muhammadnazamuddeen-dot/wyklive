@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-16",
+  "title": "How to Review a Graded Exam With a Mistake Log",
+  "slug": "exam-mistake-log",
+  "category": "Study",
+  "excerpt": "Turn a marked paper into a short practice plan by finding the first wrong step, classifying lost marks and retesting with fresh questions.",
+  "thumbnail": "/journal/exam-mistake-log.webp",
+  "imageAlt": "Marked mathematics exam beside a pencil and eraser",
+  "imageWidth": 740,
+  "imageHeight": 484,
+  "body": [
+    "<p>Start with the first line of working that went wrong on each question. Write down what you did, what would have alerted you to the mistake and how you’ll test the correction. A score tells you how much you lost. Those three details tell you what to practice tonight.</p>",
+    "<h2>Follow the marks back to the decision</h2>",
+    "<p>Suppose you lost six marks on a graph question. You used the right formula, read the vertical axis in ones instead of fives and carried that number through every calculation. Recopying the formula ten times would leave the original problem untouched.</p>",
+    "<p>Your log entry could read “Q4, six marks. Misread scale. Before calculating, write the value of one grid square. Retry on a graph with a different interval.” Record one underlying mistake even if it affected three answers.</p>",
+    "<h2>Separate a knowledge gap from a time problem</h2>",
+    "<p>Try a blank question again without a timer or the answer key. If you can solve it now, practice a timed set with a checkpoint for moving on. If you still cannot start, take the exact sticking point to <a href=\"/blog/professor-office-hours\">office hours</a>.</p>",
+    "<p>Carnegie Mellon’s <a href=\"https://www.cmu.edu/teaching/designteach/teach/examwrappers/\">exam wrappers</a> also invite students to examine how they prepared. Add one preparation change to each recurring error. A few days later, try an unfamiliar problem and keep the entry open until you can explain the fix without the log.</p>"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-16",
+  "title": "How to Clear an Email Backlog After Vacation",
+  "slug": "email-backlog-after-vacation",
+  "category": "Productivity",
+  "excerpt": "Use a first-hour triage plan to find live deadlines, skip resolved threads and tell colleagues when they can expect a complete reply.",
+  "thumbnail": "/journal/email-backlog-after-vacation.webp",
+  "imageAlt": "Email inbox on a laptop beside a clock and desk lamp",
+  "imageWidth": 740,
+  "imageHeight": 484,
+  "body": [
+    "<p>Read the handover from your cover person first. Then check today’s calendar and the latest messages in active threads. A ten-message discussion may have ended with someone else solving the problem.</p>",
+    "<h2>A first hour for 180 unread messages</h2>",
+    "<p><strong>First ten minutes.</strong> Find commitments that can expire today. Search for the names of people covering your work and check calendar changes. Put anything with an immediate consequence at the top of a short action list.</p>",
+    "<p><strong>Next twenty minutes.</strong> Open the most recent reply in each important conversation. If a quote was requested Monday, approved Wednesday and sent Friday, check whether a response is still expected before drafting another quote.</p>",
+    "<p><strong>Remaining half hour.</strong> Answer the urgent items and give a reliable response time for work that needs investigation. “I’m checking the revised totals with accounts and will update you by 3 pm tomorrow” is useful when you can meet it.</p>",
+    "<h2>What can wait until tomorrow?</h2>",
+    "<p>Set aside newsletters and routine notices for a separate pass. Preserve messages that contain approvals or decisions according to your team’s retention rules. If the only missing piece is a document, a <a href=\"/blog/find-gmail-attachments\">targeted attachment search</a> may settle the question faster than rereading an entire week of email.</p>"
+  ]
+}

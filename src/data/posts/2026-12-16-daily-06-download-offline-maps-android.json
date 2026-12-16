@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-16",
+  "title": "How to Download Google Maps for Offline Driving on Android",
+  "slug": "download-offline-maps-android",
+  "category": "Technology",
+  "excerpt": "Save the whole route before leaving Wi-Fi, test your map offline and understand which directions and live updates still need a connection.",
+  "thumbnail": "/journal/download-offline-maps-android.webp",
+  "imageAlt": "Traveler looking at a map on a phone in a narrow street",
+  "imageWidth": 740,
+  "imageHeight": 484,
+  "body": [
+    "<p>Download an area that covers the start, destination and every stretch of road in between. A saved pin for your hotel gives you a destination but does little for a mountain road outside the downloaded rectangle.</p>",
+    "<h2>Choose the coverage before leaving</h2>",
+    "<p>While online and signed in to Google Maps on Android, search for the destination. Open the place details, look for <strong>More → Download offline map</strong>, adjust the rectangle and download. You can also use the Offline maps section under your profile to select your own map.</p>",
+    "<p>For a long coastal drive, check the inland part of the route. A line of towns near the sea may be linked by a road that swings well away from the coast. Download adjoining areas if necessary.</p>",
+    "<h2>Test it while you still have Wi-Fi</h2>",
+    "<p>Before departure, turn off Wi-Fi and mobile data temporarily and try a driving route between two places inside the saved area. Check a planned rest stop too. Reconnect and update any maps nearing expiry.</p>",
+    "<p>Google’s <a href=\"https://support.google.com/maps/answer/6291838?hl=en\">offline maps guide</a> explains regional restrictions and limits. Offline navigation lacks live traffic and alternate routes. Walking, cycling and transit directions require a connection. Keep a separate copy of onward travel instructions and allow time for <a href=\"/blog/road-trip-stop-planning\">planned stops</a>.</p>"
+  ]
+}

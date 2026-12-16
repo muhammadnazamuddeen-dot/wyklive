@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-16",
+  "title": "How to Recover Deleted Text in Google Docs Without Losing New Edits",
+  "slug": "recover-deleted-text-google-docs",
+  "category": "Technology",
+  "excerpt": "Find a missing paragraph in version history, copy the old document and return only the text you need to the current shared draft.",
+  "thumbnail": "/journal/recover-deleted-text-google-docs.webp",
+  "imageAlt": "Document and revision sidebar on a laptop screen",
+  "imageWidth": 740,
+  "imageHeight": 484,
+  "body": [
+    "<p>If other people have edited the document since a paragraph disappeared, make a copy of the earlier version and retrieve the paragraph from that copy. Restoring the whole document would also move everyone else’s work back to that point.</p>",
+    "<h2>Find the last version that contains the passage</h2>",
+    "<p>On a computer, open the original Google Doc with editing permission. Choose <strong>File → Version history → See version history</strong>. Expand grouped changes in the right panel if necessary and select an entry from before the deletion.</p>",
+    "<p>Look for a distinctive phrase near the missing section. If you are recovering a table, check its headings and last row as well. The first version containing the table may predate a correction.</p>",
+    "<h2>Move just the missing material</h2>",
+    "<p>Use the menu beside the earlier version and choose <strong>Make a copy</strong>. Give it a recognizable name such as “Methods recovery, Tuesday morning” and keep its sharing appropriate to the document. Google explains both options in its <a href=\"https://support.google.com/docs/answer/190843?hl=en\">version history instructions</a>.</p>",
+    "<p>Open the copy and the current document side by side. Paste the missing passage into the current file, check numbering and references, and tell your <a href=\"/blog/manage-university-group-project\">project group</a> what you restored. If you cannot access history, ask an editor to retrieve the passage. This procedure assumes the original document still exists.</p>"
+  ]
+}

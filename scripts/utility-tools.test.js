@@ -139,3 +139,38 @@ test('flashcard backup limits, deck and retry selection preserve original record
   assert.throws(()=>validate('cards',{version:1,kind:'jobs',items:[]}))
   assert.deepEqual(checkRows('cards',[]),[])
 })
+
+import {bill, summary, csv, complete, nextDay, unpack} from '../src/tools/daily/plans.js'
+const session={id:1,group:'A',task:'Proofs',date:'2026-12-16',start:'09:00',end:'10:30',overnight:false,pause:'15',rate:'24',billed:false}
+const chore={id:1,group:'Hall',task:'Sweep',person:'Pat',every:'7',last:'',date:'2026-12-16'}
+const backup=(kind,rows)=>unpack(kind,{kind,version:1,rows})
+test('timesheets subtract breaks, cross midnight, round half cents and separate invoiced fees',()=>{
+  assert.deepEqual(bill(session),{minutes:75,fee:3000})
+  const night={...session,id:2,start:'23:30',end:'00:30',overnight:true,billed:true}
+  assert.deepEqual(summary(backup('work',[session,night])),{minutes:120,fee:4800,open:3000})
+  assert.equal(bill({...session,end:'09:16',rate:'0.30'}).fee,1)
+  assert.equal(bill({...night,start:'00:30',pause:'0'}).minutes,1440)
+  assert.equal(bill({...session,rate:'0'}).fee,0)
+  assert.match(csv([{...session,group:'=SUM(2)',task:'A,"B"'}],true),/'=SUM\(2\)","A,""B"""/)
+  for(const x of [{end:'08:00'},{pause:'90'},{rate:'1e3'},{rate:'0.123'},{start:'24:00'},{overnight:true},{billed:1},{pause:'-1'}])
+    assert.throws(()=>backup('work',[{...session,...x}]))
+})
+test('cleaning recurrence follows completion through leap day and year boundaries',()=>{
+  assert.equal(nextDay('2028-02-28','1'),'2028-02-29')
+  assert.equal(nextDay('2026-12-31','365'),'2027-12-31')
+  const done=complete(chore,'2026-12-29')
+  assert.deepEqual(backup('home',[done]),[{...chore,last:'2026-12-29',date:'2027-01-05'}])
+  assert.match(csv([done],false),/2027-01-05/)
+  for(const x of [{every:'0'},{every:'366'},{every:4},{date:'2026-02-29'},{person:' '},{last:chore.date},{date:'9999-12-31'}])
+    assert.throws(()=>backup('home',[{...chore,...x}]))
+})
+test('backups reject wrong versions, repeated IDs, invalid records and overflow',()=>{
+  for(const kind of ['work','home']){
+    const item=kind==='work'?session:chore
+    const full=Array.from({length:500},(_,i)=>({...item,id:i+1}))
+    assert.equal(backup(kind,full).length,500)
+    assert.throws(()=>unpack(kind,{version:2,kind,rows:[]}))
+    assert.throws(()=>unpack(kind,{version:1,kind:kind==='home'?'work':'home',rows:[]}))
+    for(const rows of [[null],[item,item],[...full,item],[{...item,id:0}],[{...item,task:'x'.repeat(151)}]])assert.throws(()=>backup(kind,rows))
+  }
+})

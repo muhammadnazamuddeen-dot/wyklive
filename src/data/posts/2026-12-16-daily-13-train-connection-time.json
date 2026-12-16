@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-16",
+  "title": "Is There Enough Time to Change Trains at a Busy Station?",
+  "slug": "train-connection-time",
+  "category": "Travel",
+  "excerpt": "Test a short rail connection against the station layout, boarding cutoff and your own walking time before choosing between departures.",
+  "thumbnail": "/journal/train-connection-time.webp",
+  "imageAlt": "Traveler with a rolling suitcase beside a train",
+  "imageWidth": 740,
+  "imageHeight": 484,
+  "body": [
+    "<p>Check the connection in the rail operator’s journey planner, then look at the station map. Subtract the time needed to leave the first train and reach the second platform before boarding closes. The difference between timetable entries is only the starting point.</p>",
+    "<h2>What a 14-minute change might allow</h2>",
+    "<p>Imagine arriving at 11:06 for an 11:20 departure. Allow three minutes to get off a crowded train and six to reach the next platform. If your service requires boarding two minutes before departure, you have three minutes left. A four-minute arrival delay would use all of that margin and more.</p>",
+    "<p>Those are example timings. Check the actual departure rules and allow for a lift, luggage or assistance. A station name shared by two separate buildings deserves particular attention.</p>",
+    "<h2>Compare the cost of missing each option</h2>",
+    "<p>For travel in Great Britain, <a href=\"https://www.nationalrail.co.uk/travel-information/changing-trains/\">National Rail explains station-specific minimum connection times</a>. Elsewhere, consult the operator for that journey. Check the implications of separate tickets before combining services yourself.</p>",
+    "<p>A frequent onward service may leave room for flexibility. For the last train of the day, look at an earlier first leg. Save the station map and the onward departure details alongside your <a href=\"/blog/plan-a-one-day-trip\">day itinerary</a>.</p>"
+  ]
+}

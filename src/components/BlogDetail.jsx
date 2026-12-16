@@ -41,11 +41,12 @@ export default function BlogDetail({ article }) {
           <p className="lead">{article.excerpt}</p>
           <div className="byline">
             <span>{article.author}</span>
-            <span>{article.date}</span>
+            {article.published ? <time dateTime={article.published}>{article.date}</time> : <span>{article.date}</span>}
           </div>
         </div>
         <img
           className="reading-image"
+          fetchPriority="high"
           src={article.thumbnail}
           alt={article.imageAlt || ''}
           width={article.imageWidth || 1200}

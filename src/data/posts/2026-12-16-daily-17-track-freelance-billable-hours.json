@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-16",
+  "title": "How to Track Billable Hours Without Rounding Away Your Work",
+  "slug": "track-freelance-billable-hours",
+  "category": "Freelancing",
+  "excerpt": "Follow one project from start and stop times to a client-ready invoice line, with breaks, revisions and short calls accounted for.",
+  "thumbnail": "/journal/track-freelance-billable-hours.webp",
+  "imageAlt": "Freelancer at a laptop with a stopwatch and notebook",
+  "imageWidth": 740,
+  "imageHeight": 484,
+  "body": [
+    "<p>Record start and finish times as you work, subtract breaks and keep the original minutes. Apply any agreed billing increment only at the point specified in your agreement. Rounding every small task separately can change the invoice substantially.</p>",
+    "<h2>What belongs on the timesheet?</h2>",
+    "<p>Use a client name, date, deliverable and a description someone outside the project can recognize. “Replaced four product images and checked the mobile layout” gives the client something concrete to verify. Separate internal administration from client work and confirm how your agreement treats meetings, research and corrections.</p>",
+    "<p>Suppose you work from 9:10 to 10:35 with a 15-minute break. That leaves 70 minutes. Add a 20-minute review call and the total is 90 minutes, or 1.5 hours. At 32 per hour the fee is 48. A decimal entry of 1.30 would represent only 78 minutes.</p>",
+    "<h2>Where rounding changes the result</h2>",
+    "<p>Three six-minute calls total 18 minutes. Under a hypothetical rule that rounds up to the next quarter hour, applying it once gives 30 minutes. Applying it per call produces 45. Agree on the method before billing and retain the actual times.</p>",
+    "<p>At the end of the week, filter the <a href=\"/tools/freelance-timesheet\">timesheet</a> by client, check for overlaps and reconcile the export with your <a href=\"/blog/freelance-invoice-checklist\">invoice lines</a>. Mark each included session so it cannot quietly slip into next week’s total.</p>"
+  ]
+}

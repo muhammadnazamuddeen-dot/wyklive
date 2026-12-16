@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-16",
+  "title": "How to Find Forgotten Subscriptions Across Multiple Accounts",
+  "slug": "find-forgotten-subscriptions",
+  "category": "Budgeting",
+  "excerpt": "Trace recurring charges through receipts and account settings, spot annual renewals and avoid counting a single subscription twice.",
+  "thumbnail": "/journal/find-forgotten-subscriptions.webp",
+  "imageAlt": "Phone between headphones and a television remote",
+  "imageWidth": 740,
+  "imageHeight": 484,
+  "body": [
+    "<p>Review a full year of statements if you have them, then compare recurring charges with email receipts and the subscription lists in each account you use. A monthly scan alone can miss a yearly renewal that landed last spring.</p>",
+    "<h2>Follow one charge from payment to provider</h2>",
+    "<p>Imagine a 7.99 payment on the third of each month. Search your receipts for the exact amount, then check the dates and the service period. A receipt from a billing platform and the matching card transaction usually describe one payment. Give them one row in your list.</p>",
+    "<p>Record the service, billing channel, amount, frequency, next known renewal and who uses it. Keep full card numbers and login details out of that list. For household plans, check with other users before changing access.</p>",
+    "<h2>Which account controls the renewal?</h2>",
+    "<p>If a service is missing from one list, check older email addresses and direct website purchases. For platform billing, see the instructions for <a href=\"https://support.apple.com/en-us/118428\">Apple subscriptions</a> or <a href=\"https://support.google.com/googleplay/answer/7018481?hl=en\">Google Play subscriptions</a>. Go through the official account settings and keep the confirmation of any cancellation.</p>",
+    "<p>If a charge remains unfamiliar, contact the payment provider using its official channel. For annual services you decide to keep, add the full renewal date and cost to your <a href=\"/blog/save-for-annual-expenses\">annual expense plan</a>.</p>"
+  ]
+}
