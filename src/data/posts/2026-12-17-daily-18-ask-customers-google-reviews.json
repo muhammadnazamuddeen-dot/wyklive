@@ -1,0 +1,21 @@
+{
+  "published": "2026-12-17",
+  "title": "How to Ask Customers for Google Reviews Without Offering Rewards",
+  "slug": "ask-customers-google-reviews",
+  "category": "Business",
+  "excerpt": "Get the correct review link, choose a natural moment to share it and adapt two short requests that welcome honest feedback.",
+  "thumbnail": "/journal/ask-customers-google-reviews.webp",
+  "imageAlt": "Shop owner placing a QR code card beside the checkout",
+  "imageWidth": 740,
+  "imageHeight": 484,
+  "body": [
+    "<p>After a real customer interaction, send a short invitation to share an honest review and include a direct link. Make the request optional. Use the same invitation whether the customer praised the work or raised a concern.</p>",
+    "<h2>Get the link for the right business</h2>",
+    "<p>Open the Business Profile you manage, choose <strong>Read reviews</strong> and then <strong>Get more reviews</strong>. Copy the link. For printed materials, Google’s <a href=\"https://support.google.com/business/answer/16816815?hl=en\">review link and QR code instructions</a> explain how to generate a code from a computer browser.</p>",
+    "<p>Test the destination on a phone before printing a stack of receipts. If you manage several locations, check the name and address on the destination page.</p>",
+    "<h2>Two requests that leave the wording to the customer</h2>",
+    "<p><strong>After a service visit</strong> — “Thanks for booking with us. If you’d like to describe how the visit went, you can leave a Google review here [link].”</p>",
+    "<p><strong>At a shop counter</strong> — “Would you like to share feedback about today’s visit? The review link is on your receipt.”</p>",
+    "<p>Google prohibits incentives for reviews, including free products or discounts. Leave the star rating and the choice of details to the reviewer. Keep a direct support contact available for customers who need help with an order, including anyone waiting on an <a href=\"/blog/out-of-stock-customer-email\">unavailable item</a>.</p>"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-17",
+  "title": "How to Find a Specific Moment in a YouTube Video Using the Transcript",
+  "slug": "find-youtube-transcript",
+  "category": "Technology",
+  "excerpt": "Jump back to a worked example in a long lecture, even when the title and chapter names give you few clues.",
+  "thumbnail": "/journal/find-youtube-transcript.webp",
+  "imageAlt": "Student wearing headphones watching a lecture with a text panel beside the video",
+  "imageWidth": 740,
+  "imageHeight": 484,
+  "body": [
+    "<p>Open the video description and choose <strong>Show transcript</strong> if the video has captions. Select a line of caption text to jump to that point in the recording. This is especially useful when you remember a phrase but have forgotten the timestamp.</p>",
+    "<h2>Look for the example, then rewind to the explanation</h2>",
+    "<p>Imagine a 50-minute statistics lecture. You need the part where the instructor compares waiting times at two shops. A search for “average” could match half the lesson. Try “queue” or “customers” in the transcript search field if your player offers one. Otherwise skim the lines for those words.</p>",
+    "<p>Choose a matching line and listen a little earlier. The speaker may have introduced the sample size or the missing observation just before the line you found. Record the timestamp where the explanation actually starts.</p>",
+    "<h2>Why the transcript might not help</h2>",
+    "<p>Open the full description on the original watch page if the embedded player has limited controls. <a href=\"https://support.google.com/youtube/answer/15930243?hl=en\">YouTube’s transcript instructions</a> describe availability for captioned videos. Without captions, try chapter markers or scan the timeline for the slide you remember.</p>",
+    "<p>Check names, numbers and formulas against the audio and screen before adding them to your <a href=\"/blog/cornell-notes-example\">lecture notes</a>. A displayed equation may never have been read aloud.</p>"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-17",
+  "title": "How to Scan Multiple Pages Into One PDF on an iPhone",
+  "slug": "scan-multiple-pages-iphone",
+  "category": "Technology",
+  "excerpt": "Keep a paper packet together in one Notes scan, correct the page edges and verify the finished PDF before sharing it.",
+  "thumbnail": "/journal/scan-multiple-pages-iphone.webp",
+  "imageAlt": "Phone camera framing a printed sheet on a desk",
+  "imageWidth": 740,
+  "imageHeight": 484,
+  "body": [
+    "<p>In Apple Notes, open a note, tap the attachment button and choose <strong>Scan Documents</strong>. Capture all the sheets in the same scanning session before saving. Saving after every sheet can leave you with several separate attachments.</p>",
+    "<h2>Set up a readable first page</h2>",
+    "<p>Put the paper on a contrasting surface under even light. Hold the phone parallel to the sheet and keep all four corners visible. In automatic mode, pause while the camera captures the page. In manual mode, use the shutter and adjust the crop handles before keeping the scan.</p>",
+    "<p>Check a line near the bottom. If a signature or page number is cut off, retake the page now. A neat-looking crop can still remove the information someone needs.</p>",
+    "<h2>Keep the packet in order</h2>",
+    "<p>Move each scanned sheet to a second pile, face down. Continue capturing until you reach the last page, then save the scan. Apple’s <a href=\"https://support.apple.com/en-ie/guide/iphone/-iph653f28965/ios\">Notes scanning guide</a> explains the capture controls and how a document scan differs from inserting recognized text.</p>",
+    "<p>Open the scanned attachment itself to share the PDF. Check the first and last sheets, count the pages and zoom in on the smallest print. Give the file a <a href=\"/blog/organize-computer-files-folders\">descriptive name</a> and confirm the recipient before sending.</p>"
+  ]
+}

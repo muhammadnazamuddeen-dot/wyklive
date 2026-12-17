@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-17",
+  "title": "How to Plan a Weekend Errand Run With Fewer Return Trips",
+  "slug": "plan-errands-efficiently",
+  "category": "Productivity",
+  "excerpt": "Build a route around closing times, collection windows and items you need to bring, with a simple example for a busy Saturday.",
+  "thumbnail": "/journal/plan-errands-efficiently.webp",
+  "imageAlt": "Bicycle carrying groceries outside a row of shops",
+  "imageWidth": 740,
+  "imageHeight": 484,
+  "body": [
+    "<p>Put the least flexible stop on the calendar first. Group the others by neighborhood and check what has to happen before each one. A shorter route can still cost an extra trip if you arrive before a collection is ready.</p>",
+    "<h2>Work through one Saturday</h2>",
+    "<p>The repair counter closes at noon. A print order will be ready at 11:30 nearby. The parcel shop opens at nine and sits on the way home. A grocery store is close to your front door.</p>",
+    "<p>Suppose it takes 25 minutes to reach the repair counter and you want 20 minutes there. Leaving at 10:35 gets you there around eleven. That gives you room to handle a queue and reach the printer after the collection window opens. Stop at the parcel shop on the return leg and buy groceries last.</p>",
+    "<h2>Give each stop an exit condition</h2>",
+    "<p>“Printer” is easy to tick off even if the order is incomplete. Write “collect two posters and check both sizes.” For the parcel shop, put the return code and packed parcel together before leaving. Verify any label or identification requirements with the shop.</p>",
+    "<p>If the printer sends a delay notice, decide whether to keep the repair visit and postpone the rest. A small <a href=\"/blog/time-blocking-interruptions\">overflow block</a> helps absorb ordinary delays without sacrificing the only fixed deadline.</p>"
+  ]
+}

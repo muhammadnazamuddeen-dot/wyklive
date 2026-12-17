@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-17",
+  "title": "How Much Mobile Data Do You Need Each Month?",
+  "slug": "estimate-mobile-data-needs",
+  "category": "Technology",
+  "excerpt": "Compare complete billing cycles, identify unusual spikes and use your iPhone’s app breakdown to decide whether a smaller plan would work.",
+  "thumbnail": "/journal/estimate-mobile-data-needs.webp",
+  "imageAlt": "Phone displaying a blue bar chart beside wired earphones",
+  "imageWidth": 740,
+  "imageHeight": 484,
+  "body": [
+    "<p>Start with your carrier’s usage records for three complete billing cycles. Look at the highest ordinary month as well as the average. A plan that covers your average can still run short whenever you spend a few extra days away from Wi-Fi.</p>",
+    "<h2>Read the spike before choosing a plan</h2>",
+    "<p>Imagine monthly usage of 4.2 GB, 5.1 GB and 11.7 GB. The average is 7 GB. The last month included a week of laptop tethering during a move. If that was exceptional, compare the price of an occasional add-on with the extra monthly cost of a bigger plan.</p>",
+    "<p>If the tethering was for a new weekly commute, keep it in your estimate. A permanent change to your routine matters more than a tidy average.</p>",
+    "<h2>Find the apps behind the total</h2>",
+    "<p>On an iPhone, open <strong>Settings → Cellular</strong> and look at usage by app. Check when the statistics were last reset before treating the displayed period as your billing month. With two lines, confirm which line supplied the data.</p>",
+    "<p><a href=\"https://support.apple.com/guide/iphone/view-or-change-cellular-data-settings-iph3dd5f213/ios\">Apple’s cellular settings guide</a> explains the controls and recommends checking with your carrier for accurate current-period usage. Before changing plans, compare any hotspot limits and the cost of extra data against your <a href=\"/blog/track-weekly-household-expenses\">usual spending</a>.</p>"
+  ]
+}

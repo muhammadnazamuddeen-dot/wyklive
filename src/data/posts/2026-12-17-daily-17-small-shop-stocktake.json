@@ -1,0 +1,21 @@
+{
+  "published": "2026-12-17",
+  "title": "How to Count Stock in a Small Shop Without Counting It Twice",
+  "slug": "small-shop-stocktake",
+  "category": "Business",
+  "excerpt": "Set a cutoff, count by physical location and reconcile deliveries and sales before adjusting the stock record.",
+  "thumbnail": "/journal/small-shop-stocktake.webp",
+  "imageAlt": "Shopkeeper holding a clipboard and checking merchandise on a shelf",
+  "imageWidth": 740,
+  "imageHeight": 484,
+  "body": [
+    "<p>Divide the shop into small, numbered areas and count each area once. Use one cutoff time for the entire count. If you cannot pause sales or deliveries, record every movement after the cutoff so you can reconstruct what was present at that time.</p>",
+    "<h2>Start with the shelf, then add the back room</h2>",
+    "<p>Suppose blue notebooks are displayed by the door, at the till and in a storeroom. Enter a separate line for each location using the same product code. Count 12 by the door, five at the till and two sealed packs of ten in storage. That makes 37 individual notebooks.</p>",
+    "<p>Mark each area complete on a simple floor plan. Keep a return awaiting inspection apart from saleable stock. If a pack has been opened, count its contents instead of trusting the printed quantity.</p>",
+    "<h2>Reconcile before changing a balance</h2>",
+    "<p>The register showed 39 at noon. Two notebooks sold at 12:05 before those shelves were counted. Adding the two sales back to your physical count gives 39 at noon. There is no unexplained shortage.</p>",
+    "<p>A delivery after noon that you already counted would need the opposite treatment. Subtract it to compare like with like. If a difference remains, ask someone to recount the affected locations without showing them the expected number.</p>",
+    "<p>Keep the signed count sheet, note any approved correction and start your <a href=\"/tools/inventory-tracker\">stock movement log</a> from a clearly dated balance.</p>"
+  ]
+}

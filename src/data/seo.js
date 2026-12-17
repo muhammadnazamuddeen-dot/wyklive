@@ -138,6 +138,16 @@ export function getSeo(path, article) {
     publisher: { '@id': organizationId },
     ...(crumbNodes.length ? { breadcrumb: { '@id': crumbNodes[0]['@id'] } } : {}),
   };
+  if (canonicalPath === '/tools') {
+    page.mainEntity = {
+      '@type': 'ItemList',
+      numberOfItems: tools.length,
+      itemListElement: tools.map((entry, index) => ({
+        '@type': 'ListItem', position: index + 1, name: entry.name,
+        url: origin + '/tools/' + entry.slug,
+      })),
+    }
+  }
   const nodes = [organization, founder, website, page, ...crumbNodes];
   if (article) {
     const authorNode = author === brand ? { '@id': organizationId }

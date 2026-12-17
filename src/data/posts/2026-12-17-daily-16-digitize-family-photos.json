@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-17",
+  "title": "How to Digitize Old Family Photos and Keep the Stories Attached",
+  "slug": "digitize-family-photos",
+  "category": "Photography",
+  "excerpt": "Build a small scanning workflow that connects each picture to its handwritten back, original location and relatives’ recollections.",
+  "thumbnail": "/journal/digitize-family-photos.webp",
+  "imageAlt": "Old family photographs arranged beside an open flatbed scanner",
+  "imageWidth": 740,
+  "imageHeight": 484,
+  "body": [
+    "<p>Give each photograph a short identifier before scanning it. Use the same identifier for the image, the back and the notes about who appears in it. Keep the original order long enough to record which envelope or album the photograph came from.</p>",
+    "<h2>Try five photographs before committing to a box</h2>",
+    "<p>Start with loose prints in good condition. Work on a clean surface and handle the edges. For fragile items or photographs stuck to a page, avoid pulling them apart. Consult the <a href=\"https://www.archives.gov/preservation/family-archives/digitizing\">National Archives guidance on digitizing family records</a> before choosing equipment.</p>",
+    "<p>For the fourth photograph in envelope two, name the files <code>E02-004-front</code> and <code>E02-004-back</code>. Keep the uncropped scan and make a separate copy for color corrections. Zoom in on the faintest handwriting before moving on.</p>",
+    "<h2>Separate what you know from what you think</h2>",
+    "<p>In the matching note, transcribe the inscription exactly. Add a separate line for a relative’s recollection, including who supplied it. If two people disagree about the year, preserve both possibilities instead of turning a guess into a filename.</p>",
+    "<p>Copy the folder to another storage location and open several files from that copy. Keep the prints and record their physical location in your <a href=\"/blog/organize-computer-files-folders\">folder index</a>.</p>"
+  ]
+}

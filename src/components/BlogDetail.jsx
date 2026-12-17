@@ -6,7 +6,11 @@ import { servicePages, servicePath } from '../data/servicePages';
 export default function BlogDetail({ article }) {
   const serviceId = { Website: 'web-design', SEO: 'seo-optimization', Branding: 'branding', Marketing: 'digital-marketing' }[article.category];
   const service = servicePages.find(item => item.id === serviceId);
-  const related = siteData.articles.filter(item => item.slug !== article.slug && item.category === article.category).slice(0, 2);
+  // Link adjacent guides so older posts remain reachable as the journal grows.
+  const peers = siteData.articles.filter(item => item.category === article.category)
+  const index = peers.findIndex(item => item.slug === article.slug)
+  const related = [...new Set([peers[index + 1], peers[index - 1], peers[0], peers.at(-1)])]
+    .filter(item => item && item.slug !== article.slug).slice(0, 2)
   const [shareStatus, setShareStatus] = useState('');
   async function share() {
     try {

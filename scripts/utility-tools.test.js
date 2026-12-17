@@ -174,3 +174,41 @@ test('backups reject wrong versions, repeated IDs, invalid records and overflow'
     for(const rows of [[null],[item,item],[...full,item],[{...item,id:0}],[{...item,task:'x'.repeat(151)}]])assert.throws(()=>backup(kind,rows))
   }
 })
+
+import {verify,append,balance,metrics as logMetrics,integer,report} from '../src/tools/daily/entries.js'
+const record={name:'Paper',code:'A',limit:5,start:12,events:[]}
+const logDay='2028-02-29'
+const verifyRows=(kind,rows)=>verify(kind,{version:1,kind,rows})
+test('inventory additions, issues, zero and inclusive reorder point',()=>{
+  const incoming=append('stock',record,logDay,'4')
+  const low=append('stock',incoming,logDay,'11',true)
+  assert.deepEqual(logMetrics([low],logDay,true),{today:-7,count:5,marked:1})
+  assert.equal(balance(append('stock',low,logDay,'5',true)),0)
+  assert.throws(()=>append('stock',low,logDay,'6',true))
+  assert.throws(()=>append('stock',incoming,'2027-02-29','2'))
+  assert.throws(()=>verifyRows('stock',[record,{...record,code:' a '}]))
+  assert.match(report([{...low,name:'=SUM(1)'}],true),/'=SUM/)
+  assert.equal(record.events.length,0)
+})
+test('reading log excludes opening progress, sums sessions, stops at the last page',()=>{
+  const item={...record,start:60,limit:100}
+  const first=append('books',item,logDay,'82')
+  const last=append('books',first,logDay,'100')
+  assert.deepEqual(logMetrics([last],logDay,false),{today:40,count:100,marked:1})
+  assert.equal(logMetrics([first],'2028-03-01',false).today,0)
+  assert.match(report([first],false),/"22","82"/)
+  for(const x of ['60','0','101','5.5','-2',''])assert.throws(()=>append('books',item,logDay,x))
+  assert.throws(()=>append('books',first,'2028-02-28','90'))
+  assert.throws(()=>verifyRows('books',[record]))
+})
+test('log backup boundaries, invalid structures and date validation',()=>{
+  assert.equal(integer('9999999'),9999999)
+  assert.throws(()=>integer('10000000'))
+  for(const kind of ['stock','books']){
+    const item={...record,start:0,limit:9999999}
+    assert.throws(()=>verify(kind,{version:1,kind:kind==='stock'?'books':'stock',rows:[]}))
+    const full=Array.from({length:300},(_,i)=>({...item,code:String(i)}))
+    assert.equal(verifyRows(kind,full).length,300)
+    for(const rows of [[null],[...full,item],[{...item,events:[{date:'2026-02-29',change:1}]}],[{...item,events:Array(10001).fill({date:logDay,change:1})}],[{...item,events:[{date:logDay,change:'3'}]}]])assert.throws(()=>verifyRows(kind,rows))
+  }
+})
