@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-18",
+  "title": "How to Change a Scheduled Email in Gmail Without Sending It Now",
+  "slug": "schedule-gmail-change-time",
+  "category": "Technology",
+  "excerpt": "Find a scheduled Gmail message on desktop, return it to drafts, change the time or attachment and verify that only one copy is waiting.",
+  "thumbnail": "/journal/schedule-gmail-change-time.webp",
+  "imageAlt": "Phone showing an inbox beside a small analog clock",
+  "imageWidth": 734,
+  "imageHeight": 478,
+  "body": [
+    "<p>Open <strong>Scheduled</strong> in Gmail on your computer, select the message and choose <strong>Cancel send</strong>. Gmail returns it to drafts. Edit that draft, then use the arrow beside Send and select <strong>Schedule send</strong> to choose a new time.</p>",
+    "<h2>Move a Monday email to Tuesday</h2>",
+    "<p>Suppose a meeting moves a day later. Open the scheduled invitation, cancel its scheduled delivery and change both the subject and the date inside. Replace the old agenda if necessary. Choose Tuesday at 9 a.m. in the scheduling picker, taking account of the time zone shown.</p>",
+    "<p>Return to Scheduled and open the entry to verify the recipient, attachment and new time. If you started a second message earlier, compare the two before removing the obsolete scheduled copy.</p>",
+    "<h2>If Scheduled looks empty</h2>",
+    "<p>Check which Google account is open. Search Sent for the subject before creating a replacement. A message already sent cannot be moved back into the schedule by this procedure. Check Drafts too, especially if you canceled delivery and closed the editor.</p>",
+    "<p><a href=\"https://support.google.com/mail/answer/9214606?hl=en\">Google’s scheduling instructions</a> note that delivery can occur a few minutes late. Allow margin for a deadline. If the agenda is buried in another thread, try these <a href=\"/blog/find-gmail-attachments\">attachment searches</a>.</p>"
+  ]
+}

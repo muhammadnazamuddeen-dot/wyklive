@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-18",
+  "title": "How to Reopen a Closed Tab in Chrome on Windows or Mac",
+  "slug": "reopen-closed-tabs-chrome",
+  "category": "Technology",
+  "excerpt": "Recover a recently closed Chrome tab with a shortcut, find an older page in History and avoid losing a second copy of a form.",
+  "thumbnail": "/journal/reopen-closed-tabs-chrome.webp",
+  "imageAlt": "Laptop browser with many tabs above a mountain scene",
+  "imageWidth": 734,
+  "imageHeight": 478,
+  "body": [
+    "<p>In desktop Chrome, press <strong>Ctrl + Shift + T</strong> on Windows or Linux, or <strong>Command + Shift + T</strong> on Mac. Repeat the shortcut to work back through recent closures. Stop when the page you want appears.</p>",
+    "<h2>When three tabs disappear at once</h2>",
+    "<p>Imagine closing a course outline, a reading list and then a timetable. If those were three separate closures, the first shortcut brings back the timetable. Press again for the reading list and once more for the outline. Check the tab strip between presses, especially if you closed an entire window.</p>",
+    "<h2>Find one page without reopening everything</h2>",
+    "<p>Open Chrome’s three-dot menu and choose History. Look through the recent entries or open the full history and search for a distinctive word from the title or the site’s domain. If you remember downloading a handout, check your <a href=\"/blog/organize-computer-files-folders\">downloads folder</a> as well.</p>",
+    "<h2>The page is back but the text is missing</h2>",
+    "<p>Restoring an address does not guarantee that an unsent form will return with it. Check for a saved draft or submission receipt before sending again. For keyboard layouts and platform differences, see <a href=\"https://support.google.com/chrome/answer/157179?hl=en\">Google’s Chrome shortcut list</a>.</p>"
+  ]
+}

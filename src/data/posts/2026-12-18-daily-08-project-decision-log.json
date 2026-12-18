@@ -1,0 +1,21 @@
+{
+  "published": "2026-12-18",
+  "title": "What Goes in a Project Decision Log? A Worked Example",
+  "slug": "project-decision-log",
+  "category": "Productivity",
+  "excerpt": "Record a decision, its reason and the condition that would reopen it so a team can revisit choices without repeating every meeting.",
+  "thumbnail": "/journal/project-decision-log.webp",
+  "imageAlt": "Team comparing two printed layouts pinned to a corkboard",
+  "imageWidth": 734,
+  "imageHeight": 478,
+  "body": [
+    "<p>A decision log answers “Why did we choose this?” Record the date, decision maker, choice, alternatives and reason. Include a review trigger if the answer depends on an assumption that could change.</p>",
+    "<h2>A choice a new teammate can understand</h2>",
+    "<blockquote><p><strong>May 6 · Registration · Approved by the event lead</strong></p><p>Use one check-in desk for the workshop. A second desk would take a volunteer away from room setup. We expect 24 attendees arriving in two groups. Revisit if registrations exceed 30 or the groups arrive together.</p></blockquote>",
+    "<p>“Use one desk” alone would make a later request for two look like an argument about preferences. The longer entry tells a new organizer exactly what to check when a bus carrying both groups is announced.</p>",
+    "<h2>Keep assignments somewhere else</h2>",
+    "<p>“Lee will print the guest list by Friday” belongs in the <a href=\"/blog/meeting-minutes-action-items\">meeting action list</a>. Link that task to the decision so the person doing the printing can see why only one copy was requested.</p>",
+    "<h2>When the choice changes</h2>",
+    "<p>Add a dated entry explaining what changed and point the earlier one to its replacement. Mark the old choice as superseded. Someone reading a month-old email can now follow the change without asking the whole team to reconstruct the discussion.</p>"
+  ]
+}

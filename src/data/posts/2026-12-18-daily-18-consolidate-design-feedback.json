@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-18",
+  "title": "How to Combine Conflicting Design Feedback Into One Client Reply",
+  "slug": "consolidate-design-feedback",
+  "category": "Business",
+  "excerpt": "Resolve contradictory design comments with a named approver, a clear version number and a short decision request that protects the deadline.",
+  "thumbnail": "/journal/consolidate-design-feedback.webp",
+  "imageAlt": "Designer examining a print layout marked with colorful notes",
+  "imageWidth": 734,
+  "imageHeight": 478,
+  "body": [
+    "<p>Collect comments against one numbered design, group them by the part of the design they affect and ask one authorized reviewer to settle genuine conflicts. Preserve the reason for each request so a designer can propose a solution that meets both needs.</p>",
+    "<h2>When “bigger” and “smaller” can both be right</h2>",
+    "<p>Sales wants a larger logo on a flyer because the sponsor is hard to recognize. The event lead wants it smaller because the date disappears. Look at the flyer at its intended size. The logo might need stronger contrast and the date might need less surrounding text.</p>",
+    "<p>Mark the current size as unchanged until the reviewer agrees. Keep factual fixes, such as a misspelled name, separate from unresolved design choices.</p>",
+    "<h2>Send a reply that can be answered in one line</h2>",
+    "<blockquote><p>For flyer v3 we’ll correct the speaker name and keep the venue line. For the header, option A keeps the logo size and adds contrast. Option B enlarges the logo and moves the date below the title. Jordan, please confirm A or B by Wednesday noon for Friday delivery.</p></blockquote>",
+    "<p>Attach both options at equal scale. Record the decision against v3 and check the next proof against the combined list. If a reviewer requests a separate banner, handle it as a <a href=\"/blog/freelance-scope-creep\">change in scope</a>.</p>"
+  ]
+}

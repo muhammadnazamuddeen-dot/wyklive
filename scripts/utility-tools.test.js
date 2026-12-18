@@ -212,3 +212,28 @@ test('log backup boundaries, invalid structures and date validation',()=>{
     for(const rows of [[null],[...full,item],[{...item,events:[{date:'2026-02-29',change:1}]}],[{...item,events:Array(10001).fill({date:logDay,change:1})}],[{...item,events:[{date:logDay,change:'3'}]}]])assert.throws(()=>verifyRows(kind,rows))
   }
 })
+
+import {blank,build} from '../src/tools/daily/builds.js'
+test('quote cents, free items, limits and backup validation',()=>{
+  const row={label:'Copy',units:'3',detail:'0.10'}
+  const quote={...blank('quote'),rows:[row,{...row,detail:'0'}]}
+  assert.equal(build('quote',quote).summary,'Subtotal USD 0.30')
+  assert.equal(build('quote',JSON.parse(JSON.stringify(quote))).report,build('quote',quote).report)
+  const max={...row,units:'9999',detail:'9999999.99'}
+  assert.equal(build('quote',{...quote,rows:Array(100).fill(max)}).total,999999999*9999*100)
+  for(const bad of [{units:'0'},{units:'1.5'},{detail:'.5'},{detail:'1e5'},{detail:'-1'},{detail:'1.123'},{label:'\n'}]){
+    assert.throws(()=>build('quote',{...quote,rows:[{...row,...bad}]}))
+  }
+  for(const bad of [{setting:'XYZ'},{version:2},{rows:Array(101).fill(max)},{notes:42},{rows:[null]}])
+    assert.throws(()=>build('quote',{...quote,...bad}))
+})
+test('run sheet recomputes adjacent times and carries midnight once',()=>{
+  const row={label:'Intro',units:'10',detail:'Host'}
+  const event={...blank('event'),setting:'23:50',rows:[row,{...row,units:'20'}]}
+  assert.equal(build('event',event).lines[1],'00:00 (+1 day) – 00:20 (+1 day) · Intro (20 min) · Host')
+  assert.match(build('event',{...event,rows:event.rows.slice().reverse()}).lines[1],/^00:10/)
+  assert.equal(build('event',{...event,rows:[{...row,units:'1440'}]}).total,1440)
+  assert.equal(build('event',blank('event')).total,0)
+  for(const bad of [{setting:'24:00'},{setting:'19:60'},{rows:[row,{...row,units:'1431'}]},{rows:[{...row,units:'-1'}]},{rows:[{...row,detail:{}}]},blank('quote')])
+    assert.throws(()=>build('event',{...event,...bad}))
+})
