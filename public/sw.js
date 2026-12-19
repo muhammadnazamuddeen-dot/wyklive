@@ -1,6 +1,3 @@
-self.options = {
-    "domain": "5gvci.com",
-    "zoneId": 12525633
-}
-self.lary = ""
-importScripts('https://5gvci.com/act/files/service-worker.min.js?r=sw')
+// Retire any previously registered advertising worker on its next update.
+self.addEventListener('install', event => event.waitUntil(self.skipWaiting()));
+self.addEventListener('activate', event => event.waitUntil(self.registration.unregister()));

@@ -8,7 +8,7 @@ function escapeHtml(value) {
     .replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 }
 
-function pageHtml(template, { path, title, url, meta, schema, markup }) {
+function pageHtml(template, { title, url, meta, schema, markup }) {
   const tags = Object.entries(meta).map(([key, value]) => {
     const attribute = key.startsWith('og:') || key.startsWith('article:') ? 'property' : 'name';
     return '<meta ' + attribute + '="' + key + '" content="' + escapeHtml(value) + '" />';
@@ -19,11 +19,7 @@ function pageHtml(template, { path, title, url, meta, schema, markup }) {
   // Retain favicon, verification tokens, viewport and all other unrelated
   // head entries. Replace the SEO metadata once per pre-rendered document.
   const oldMeta = /<meta (?:name|property)="(?:description|keywords|author|robots|theme-color|og:[^"]+|twitter:[^"]+|article:[^"]+)"[^>]*>\s*/g;
-  const adTag = /^\/(blog|tools)(?:\/|$)/.test(path)
-    ? `<script>(function(s){s.dataset.zone='12525648',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>`
-    : '';
   return template
-    .replace('<head>', () => adTag ? '<head>\n    ' + adTag : '<head>')
     .replace(/<title>.*?<\/title>/, () => '<title>' + escapeHtml(title) + '</title>')
     .replace(/<link rel="canonical"[^>]*>/, () => '<link rel="canonical" href="' + url + '" />')
     .replace(oldMeta, '')

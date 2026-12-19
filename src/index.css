@@ -1040,24 +1040,6 @@ footer p,
   max-width: 65ch;
 }
 
-.ad-slot {
-  width: min(728px, 100%);
-  aspect-ratio: 728 / 90;
-  container-type: inline-size;
-  overflow: hidden;
-  margin: 20px auto;
-}
-.ad-slot iframe {
-  display: block;
-  border: 0;
-  max-width: none;
-  transform-origin: top left;
-  transform: scale(calc(100cqw / 728px));
-}
-@media print {
-  .ad-slot { display: none; }
-}
-
 /* Keep the chat link clear of narrow reading columns and form controls. */
 @media (max-width: 800px) {
   main:has(.reading, .wy-tools) ~ .chat-link {

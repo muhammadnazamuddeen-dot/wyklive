@@ -1,5 +1,5 @@
 import Tools from './components/Tools';
-import { lazy, Suspense, useEffect } from 'react';
+import { useEffect } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Services from './components/Services';
@@ -19,8 +19,6 @@ import { getSeo, metaAttribute } from './data/seo';
 import CleaningWebsites from './components/CleaningWebsites';
 import ServicePage from './components/ServicePage';
 import { servicePages, servicePath } from './data/servicePages';
-
-const Advertisement = lazy(() => import('./components/Advertisement'));
 
 export default function App({ pathname = window.location.pathname }) {
   const requested = pathname.replace(/\/+$/, '') || '/';
@@ -92,11 +90,6 @@ export default function App({ pathname = window.location.pathname }) {
         {path === '/commercial-cleaning-websites' && <CleaningWebsites />}
         {path === '/blog' && <Blog />}
         {article && <BlogDetail article={article} />}
-        {(path === '/blog' || article || toolsPage) && (
-          <Suspense fallback={null}>
-            <Advertisement />
-          </Suspense>
-        )}
         {toolsPage && <Tools path={path} />}
         <ProjectInquiry standalone={path === '/contact'} />
       </main>
