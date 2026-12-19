@@ -1,3 +1,4 @@
+import AdBanner from './components/AdBanner';
 import Tools from './components/Tools';
 import { useEffect } from 'react';
 import Navbar from './components/Navbar';
@@ -91,6 +92,7 @@ export default function App({ pathname = window.location.pathname }) {
         {path === '/blog' && <Blog />}
         {article && <BlogDetail article={article} />}
         {toolsPage && <Tools path={path} />}
+        {/^\/(blog|tools)(\/|$)/.test(path) && <AdBanner />}
         <ProjectInquiry standalone={path === '/contact'} />
       </main>
       <Footer />
