@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-19",
+  "title": "How to Write a Weekly Status Update Your Manager Can Act On",
+  "slug": "weekly-status-update",
+  "category": "Productivity",
+  "excerpt": "Show what changed, explain one schedule risk and ask for a specific decision in a weekly project update with a finished example.",
+  "thumbnail": "/journal/weekly-status-update.webp",
+  "imageAlt": "Project lead checking colored notes on a wall calendar",
+  "imageWidth": 732,
+  "imageHeight": 476,
+  "body": [
+    "<p>Lead with the outcome most likely to change someone’s plans. If a decision is holding up delivery, put the request and deadline above the list of completed tasks. A reader who opens the message between meetings should know whether to reply.</p>",
+    "<h2>A Friday update for a workshop</h2>",
+    "<blockquote><p><strong>Decision needed by Monday noon.</strong> Can we use Room B for Thursday’s workshop? Room A has 30 confirmed guests and four people on the waiting list.</p><p><strong>Ready.</strong> Both speakers confirmed. The updated handout is attached.</p><p><strong>Next.</strong> I’ll send directions on Monday afternoon. If Room B is unavailable, I’ll contact the four people on the waiting list before opening any more places.</p></blockquote>",
+    "<p>The split matters. Saying “34 people registered” could prompt a colleague to send directions to four people who do not yet have seats.</p>",
+    "<h2>When there’s no decision to make</h2>",
+    "<p>Use a line such as “The workshop is on schedule for Thursday. No reply needed.” Include a link to the latest file and the next checkpoint. Skip routine activity like “sent emails” unless the replies changed the plan.</p>",
+    "<p>Move approved changes into a <a href=\"/blog/project-decision-log\">decision log</a> so next week’s update can begin with the new situation.</p>"
+  ]
+}

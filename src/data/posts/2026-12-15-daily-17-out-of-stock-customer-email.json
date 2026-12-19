@@ -3,7 +3,7 @@
   "title": "What to Email a Customer When an Ordered Item Is Out of Stock",
   "slug": "out-of-stock-customer-email",
   "category": "Business",
-  "excerpt": "Use a clear stockout message for a paid order, offer realistic alternatives and explain what happens to the rest of the shipment.",
+  "excerpt": "Adapt two out-of-stock email templates for a partially available order or a discontinued product, including how to explain a refund without guessing dates.",
   "thumbnail": "/journal/out-of-stock-customer-email.webp",
   "imageAlt": "Single box on a nearly empty wooden shop shelf",
   "imageWidth": 744,
@@ -14,6 +14,9 @@
     "<p><strong>Subject — Order 418, an update on the green notebook</strong></p>",
     "<p>“Hi Jo, I’m sorry we accepted your order when the green A5 notebook was sold out. The pen set is available. We can send the pens today and refund the notebook, or replace it with the navy version at the same price with your approval. We can also cancel and refund the whole order if you prefer.</p>",
     "<p>“We don’t have a confirmed restock date. I’ve held the pens for you until Thursday at noon. Please reply with your preference. If I haven’t heard back by then, I’ll contact you again before dispatch. — Lee”</p>",
+    "<h2>When a discontinued item was the whole order</h2>",
+    "<blockquote><p>Subject — Refund issued for the oak desk tray</p><p>Hello Taylor, I’m sorry we accepted your order for a tray we can no longer supply. The oak finish has been discontinued. We issued a full refund of $36 today, including $6 shipping, to your original payment method. I’ve sent the refund confirmation separately.</p><p>If you’d like the dimensions of the walnut version, reply here. You don’t need to place another order or take any action for the refund.</p></blockquote>",
+    "<p>Use “issued” only after confirming the transaction. If it is still awaiting approval, give the next update time instead. Distinguish the date you initiate a refund from the date the <a href=\"/blog/track-online-returns\">customer sees the credit</a>.</p>",
     "<h2>Adapt the promise before sending</h2>",
     "<p>Use only options you can honor. State any change in shipping charges and make the time zone clear for a deadline. If the order was a matching gift set, make the full-order option easy to find.</p>",
     "<p>Record the customer’s choice beside the order and update the <a href=\"/blog/pack-small-business-orders\">packing checklist</a>. Check that the original item has also been removed from the pick list.</p>"

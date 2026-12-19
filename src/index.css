@@ -1057,3 +1057,19 @@ footer p,
 @media print {
   .ad-slot { display: none; }
 }
+
+/* Keep the chat link clear of narrow reading columns and form controls. */
+@media (max-width: 800px) {
+  main:has(.reading, .wy-tools) ~ .chat-link {
+    position: static;
+    display: flex;
+    margin: 16px auto;
+    width: fit-content;
+    padding-inline: 18px;
+    border-radius: 24px;
+    gap: 8px;
+  }
+  main:has(.reading, .wy-tools) ~ .chat-link::after {
+    content: "Chat on WhatsApp";
+  }
+}

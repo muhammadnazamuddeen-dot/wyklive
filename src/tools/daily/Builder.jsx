@@ -1,62 +1,20 @@
-import {useEffect,useRef,useState} from 'react'
+import {useRef,useState} from 'react'
 import {blank,build,currencies} from './builds'
+import {download,useWorkspace} from './useWorkspace'
 import './daily.css'
-
-function download(name,text){
-  const link=document.createElement('a')
-  link.href=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}))
-  link.download=name
-  link.click()
-  setTimeout(()=>URL.revokeObjectURL(link.href),30000)
-}
 
 export default function Builder({kind}){
   const quote=kind==='quote'
   const key='wyklive-builder-'+kind
   const empty={label:'',units:quote?'1':'',detail:''}
-  const [data,set]=useState(()=>blank(kind))
+  const {data,previous,mode,error,warn,pending,ask,last,change,restore}=useWorkspace(key,kind,blank,build)
   const [row,draft]=useState(empty)
   const [edit,index]=useState(-1)
-  const [previous,undo]=useState(null)
-  const [mode,status]=useState('Loading')
-  const [error,warn]=useState('')
-  const [pending,ask]=useState(null)
-  const last=useRef(null)
   const focus=useRef(null)
   const {rows,title,notes,setting}=data
   const {lines,summary,report}=build(kind,data)
   const locked=mode==='Loading'||!!pending
   const active=edit>=0||row.label!==''||row.detail!==''||row.units!==empty.units
-  useEffect(()=>{
-    try{
-      last.current=localStorage.getItem(key)
-      if(last.current!==null){
-        const saved=JSON.parse(last.current)
-        build(kind,saved)
-        set(saved)
-      }
-      status('Saved locally')
-    }catch{status(last.current===null?'Temporary only':'Unreadable save')}
-  },[key,kind])
-  function change(next,record=true,repair=false){
-    try{build(kind,next)}catch(e){warn(e.message);return false}
-    if(record) undo(data)
-    set(next)
-    warn('')
-    ask(null)
-    if(mode==='Saved locally'||repair){
-      try{
-        if(localStorage.getItem(key)!==last.current) status('Another tab changed this file. Export and reload.')
-        else{
-          const raw=JSON.stringify(next)
-          localStorage.setItem(key,raw)
-          last.current=raw
-          status('Saved locally')
-        }
-      }catch{status('Temporary only')}
-    }
-    return true
-  }
   function cancel(){
     draft(empty)
     index(-1)
@@ -72,18 +30,6 @@ export default function Builder({kind}){
     const next=rows.slice()
     next.splice(j,0,...next.splice(i,1))
     change({...data,rows:next})
-  }
-  async function restore(e){
-    const file=e.target.files[0]
-    e.target.value=''
-    if(!file)return
-    try{
-      if(file.size>250000)throw Error()
-      const saved=JSON.parse(await file.text())
-      build(kind,saved)
-      ask({next:saved,label:'Replace this workspace with '+saved.rows.length+' backup rows?'})
-      warn('')
-    }catch{warn('Invalid backup. Choose a matching JSON file under 250 KB. Your work is unchanged.')}
   }
   const example={...blank(kind),title:quote?'Poster design':'Open house',rows:quote?
     [{label:'Poster',units:'1',detail:'120'},{label:'Size adaptation',units:'2',detail:'25'}]:

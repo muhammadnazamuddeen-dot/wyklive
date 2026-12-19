@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-19",
+  "title": "How to Set Up iPhone Text Replacement for Frequently Typed Replies",
+  "slug": "iphone-text-replacement",
+  "category": "Technology",
+  "excerpt": "Create a short keyboard shortcut for a reusable message, test it in Notes and prevent accidental expansions in ordinary conversations.",
+  "thumbnail": "/journal/iphone-text-replacement.webp",
+  "imageAlt": "Hands typing a message on a phone outdoors",
+  "imageWidth": 732,
+  "imageHeight": 476,
+  "body": [
+    "<p>In an iPhone text field, hold the emoji or keyboard-switch key and tap Keyboard Settings. Choose Text Replacement and tap the plus button. Put the full message in <strong>Phrase</strong>, the letters you’ll type in <strong>Shortcut</strong>, then tap Save.</p>",
+    "<h2>Build a reply that stays true tomorrow</h2>",
+    "<p>A seller could use “zzsize” for “Could you send the width measured flat, from one side seam to the other?” A second shortcut, “zzpick”, could ask “Which pickup window would work best for you?”</p>",
+    "<p>These messages ask for changing details instead of promising a time that may no longer be available. Avoid saving passwords, personal records or anything you would regret inserting into the wrong chat.</p>",
+    "<h2>Test the boundary between words</h2>",
+    "<p>Open Notes, type the shortcut and press space. Read the expanded sentence, then try it in the middle of a longer message. If normal typing triggers a reply, give the shortcut an unusual prefix and edit the entry in Text Replacement.</p>",
+    "<p>Keep shortcuts short enough to remember and distinct enough to recognize. Check <a href=\"https://support.apple.com/guide/iphone/iph6d01d862/ios\">Apple’s text replacement guide</a> for the keyboard controls. For a message that needs more judgment, adapt a <a href=\"/blog/out-of-stock-customer-email\">customer email</a> before sending.</p>"
+  ]
+}

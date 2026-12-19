@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-19",
+  "title": "How to Make Just One Page Landscape in Google Docs",
+  "slug": "one-landscape-page-google-docs",
+  "category": "Technology",
+  "excerpt": "Turn a wide chart sideways in a portrait Google Doc on desktop and fix the section settings if the following pages rotate too.",
+  "thumbnail": "/journal/one-landscape-page-google-docs.webp",
+  "imageAlt": "Wide project timeline printed among portrait pages",
+  "imageWidth": 732,
+  "imageHeight": 476,
+  "body": [
+    "<p>On a computer, select the text or image that needs more width, right-click the selection and choose <strong>Change page to landscape</strong>. Use a document in Pages format. If you’re in Pageless, open File, choose Page setup and switch to Pages first.</p>",
+    "<h2>Keep the caption with the chart</h2>",
+    "<p>Suppose your report has a portrait introduction, a timeline and a portrait conclusion. Select the timeline and its caption together. Check the first lines of the conclusion after changing orientation. The selected content may occupy more than one page if it is too tall.</p>",
+    "<h2>When the rest of the report turns sideways</h2>",
+    "<p>For more control, place the cursor before the chart and choose Insert, Break, then Section break (next page). Add another section break after its caption. Click inside the chart section, open File and Page setup, choose Landscape and set <strong>Apply to</strong> to <strong>This section</strong>.</p>",
+    "<p>Inspect the previous and following pages in print preview. If an extra blank sheet appears, look for an old page break beside the new section break before removing anything.</p>",
+    "<a href=\"https://support.google.com/docs/answer/10296604/change-page-settings-on-google-docs?hl=en\">Google’s page setup instructions</a> cover both methods. If text disappeared during editing, check <a href=\"/blog/recover-deleted-text-google-docs\">version history</a>."
+  ]
+}

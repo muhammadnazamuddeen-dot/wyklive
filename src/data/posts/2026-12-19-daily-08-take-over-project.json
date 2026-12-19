@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-19",
+  "title": "Taking Over a Project Midway? Ask These Handover Questions",
+  "slug": "take-over-project",
+  "category": "Productivity",
+  "excerpt": "Find the last approved version, check promises made outside the plan and test your access before the previous project lead leaves.",
+  "thumbnail": "/journal/take-over-project.webp",
+  "imageAlt": "Two engineers comparing details on a shared plan",
+  "imageWidth": 732,
+  "imageHeight": 476,
+  "body": [
+    "<p>Ask the outgoing lead to show you the next deliverable, the person who can approve it and the most recent approved file. Then try to complete one ordinary task while they are still available to explain the parts missing from the handover notes.</p>",
+    "<h2>Walk through a real request</h2>",
+    "<p>Imagine taking over a conference website. The launch date is Friday, but a sponsor has asked for a logo change. Ask “Which logo did they approve?” and “Where is the written approval?” A file named final may predate the last conversation.</p>",
+    "<p>Open the shared folder using your own account. Confirm you can find the source artwork and save a test copy in the agreed location. Ask the administrator for any missing access through the normal process.</p>",
+    "<h2>Find the promises nobody wrote down</h2>",
+    "<ul><li>What does the client expect to see at the next check-in?</li><li>Which deadline depends on someone outside the team?</li><li>What have we already ruled out, and why?</li><li>Who needs a message if the date changes?</li></ul>",
+    "<p>Send a short recap naming the responsible person and date for each open item. Keep unresolved questions separate from confirmed commitments. A <a href=\"/blog/vacation-handover-notes\">temporary handover</a> also needs a date for returning responsibility.</p>"
+  ]
+}

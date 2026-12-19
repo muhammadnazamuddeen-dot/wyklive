@@ -237,3 +237,30 @@ test('run sheet recomputes adjacent times and carries midnight once',()=>{
   for(const bad of [{setting:'24:00'},{setting:'19:60'},{rows:[row,{...row,units:'1431'}]},{rows:[{...row,units:'-1'}]},{rows:[{...row,detail:{}}]},blank('quote')])
     assert.throws(()=>build('event',{...event,...bad}))
 })
+
+import * as lists from '../src/tools/daily/checklist.js'
+test('packing totals count units and reject ambiguous or corrupted entries',()=>{
+  const shirt={...lists.empty(true),item:'Shirt',group:'Bag',target:'999',value:'998'}
+  const bag={...lists.blank('packing'),rows:[shirt,{...shirt,group:'Other',target:'1',value:'1'}]}
+  assert.equal(lists.overview(bag).summary,'999 of 1000 packed')
+  assert.equal(lists.overview(bag).list[1].open,false)
+  assert.deepEqual(lists.overview(JSON.parse(JSON.stringify(bag))),lists.overview(bag))
+  for(const bad of [{value:'1000'},{target:'0'},{value:'-1'},{value:'2.5'},{target:'1e2'},{group:' '},{note:'a\nb'},{item:null},{value:'01'}])
+    assert.throws(()=>lists.validate('packing',{...bag,rows:[{...shirt,...bad}]}))
+  assert.throws(()=>lists.validate('packing',{...bag,rows:[shirt,{...shirt,item:' shirt '}]}))
+  assert.throws(()=>lists.validate('packing',{...bag,version:0}))
+  assert.throws(()=>lists.validate('packing',{...bag,rows:Array(201).fill(shirt)}))
+})
+test('return action dates handle leap years, closed items and refund follow-ups',()=>{
+  const item={...lists.empty(false),item:'Hat',group:'Shop',target:'2028-02-29'}
+  const returns={...lists.blank('returns'),rows:[item,{...item,item:'Coat',target:'2028-02-28',value:'Refund pending'},{...item,item:'Cap',value:'Kept'}]}
+  const result=lists.overview(returns,'2028-02-29')
+  assert.equal(result.summary,'2 due or past · 1 pending refund')
+  assert.match(result.list[0].label,/Past action date/)
+  assert.match(result.list[1].label,/Today/)
+  assert.match(lists.overview(returns,'2028-02-27').list[0].label,/Upcoming/)
+  for(const bad of [{target:'2027-02-29'},{target:'2028-13-01'},{target:''},{value:'Unknown'},{note:3}])
+    assert.throws(()=>lists.validate('returns',{...returns,rows:[{...item,...bad}]}))
+  assert.throws(()=>lists.validate('returns',lists.blank('packing')))
+  assert.throws(()=>lists.validate('returns',null))
+})

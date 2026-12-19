@@ -2,6 +2,8 @@ import { utilityTools } from './utilityTools';
 
 // Each entry creates a directory listing, metadata, sitemap entry and /tools/:slug page.
 export const tools = [
+  {slug:'return-tracker', checklist:'returns', category:'Everyday', name:'Online Return and Refund Tracker', description:'Organize shopping returns by store, flag deadlines and follow up on pending refunds. Save locally and export your return list without signing up.'},
+  {slug:'packing-list', checklist:'packing', category:'Planning', name:'Reusable Travel Packing List', description:'Build a packing checklist by bag or traveler, count packed quantities and find missing items. Export the list and reset progress for your next trip.'},
   {slug:'quote-builder', builder:'quote', category:'Business', name:'Free Quote Builder for Freelancers', description:'Create an itemized client quote with quantities, unit prices and scope notes. Edit line items, save locally and download a shareable text quote.'},
   {slug:'run-of-show', builder:'event', category:'Planning', name:'Run of Show Generator for Events', description:'Build an event run sheet with owners and cues. Reorder segments, recalculate start and end times automatically and export a schedule for your crew.'},
   {slug:'inventory-tracker', ledger:'stock', category:'Business', name:'Inventory Tracker & Low Stock Alerts', description:'Track stock in and out by SKU, flag items at their reorder level and export inventory counts and movement history as CSV. Free, no sign-up.'},

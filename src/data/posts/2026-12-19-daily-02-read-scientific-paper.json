@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-19",
+  "title": "How to Read a Scientific Paper When the Methods Feel Overwhelming",
+  "slug": "read-scientific-paper",
+  "category": "Study",
+  "excerpt": "Start with one research question and a figure, then trace the result back to the method that produced it and write a cautious summary.",
+  "thumbnail": "/journal/read-scientific-paper.webp",
+  "imageAlt": "Reader examining a printed line graph in a library",
+  "imageWidth": 732,
+  "imageHeight": 476,
+  "body": [
+    "<p>Read the abstract for the question, locate the main comparison in the results and choose one figure or table. Use its caption to decide which part of the methods you need to understand first. Return to the full paper before relying on the conclusion.</p>",
+    "<h2>Read the axes before the headline</h2>",
+    "<p>Suppose a chart shows two classes scoring 78 and 84 on a quiz. Check whether the bars show means, percentages passing or changes from an earlier test. If both are average scores out of 100, the gap is six points. The chart alone cannot tell you why.</p>",
+    "<p>Look for the number of students, how the groups were formed and whether they took the same quiz. If the classes chose their own study method, write that detail beside the result. It matters when judging a claim that one method caused the difference.</p>",
+    "<h2>Make a note you can use later</h2>",
+    "<p>Try three sentences. “The authors compared two classes. The class using practice quizzes averaged six points higher. Students chose their class, so other differences may explain the gap.” Include the figure number and page.</p>",
+    "<a href=\"https://arc.duke.edu/quick-tips-reading-scientific-articles/\">Duke’s reading guide</a> offers another route through the sections. Turn your note into an <a href=\"/blog/annotated-bibliography-entry\">annotated bibliography entry</a> by adding why the paper matters to your question."
+  ]
+}

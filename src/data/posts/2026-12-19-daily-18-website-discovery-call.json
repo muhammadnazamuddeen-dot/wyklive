@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-19",
+  "title": "What to Ask on a Website Redesign Discovery Call",
+  "slug": "website-discovery-call",
+  "category": "Business",
+  "excerpt": "Use a recent customer inquiry to identify the website’s job, uncover hidden content work and decide what belongs in a redesign quote.",
+  "thumbnail": "/journal/website-discovery-call.webp",
+  "imageAlt": "Designer showing website sketches to a shopkeeper",
+  "imageWidth": 732,
+  "imageHeight": 476,
+  "body": [
+    "<p>Ask the owner to walk you through the last inquiry they actually wanted. Where did that person arrive, what did they ask and what did staff have to explain before they could respond? That story gives you a concrete path to examine together.</p>",
+    "<h2>Follow the inquiry across the desk</h2>",
+    "<p>A furniture shop wants a modern homepage. Its last three customers sent photos asking whether a table came in another length. Open a product page together. Can a visitor find the available sizes? Does the inquiry form tell the shop which table the visitor saw?</p>",
+    "<p>Now ask who keeps dimensions current. A single size chart and a catalog with independently updated product options require different amounts of work.</p>",
+    "<h2>Questions to settle before estimating</h2>",
+    "<ul><li>Which existing pages must customers still be able to reach?</li><li>Who supplies approved photos, dimensions and descriptions?</li><li>Where should each request go, and who tests that it arrives?</li><li>Who can approve the final version?</li></ul>",
+    "<p>Close with a playback. “We’ll prototype one table page and its inquiry form. You’ll supply sizes for three examples by Tuesday. Catalog migration remains unpriced until we see the export.” Use the agreed boundaries in your <a href=\"/blog/write-client-quote\">client quote</a>.</p>"
+  ]
+}
