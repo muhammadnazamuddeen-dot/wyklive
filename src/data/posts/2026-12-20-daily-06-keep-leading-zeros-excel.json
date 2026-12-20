@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-20",
+  "title": "How to Keep Leading Zeros in Excel When Entering or Importing IDs",
+  "slug": "keep-leading-zeros-excel",
+  "category": "Technology",
+  "excerpt": "Protect codes like 00127, choose between text and a display format and check a CSV import before saving over the original file.",
+  "thumbnail": "/journal/keep-leading-zeros-excel.webp",
+  "imageAlt": "Barcode labels and a spreadsheet beside a shipping box",
+  "imageWidth": 732,
+  "imageHeight": 476,
+  "body": [
+    "<p>For identifiers, select the empty destination column and set its number format to <strong>Text</strong> before typing or pasting the codes. For one manual entry, type an apostrophe before the digits, as in <strong>&#39;00127</strong> using the straight apostrophe key.</p>",
+    "<h2>Why formatting afterward can fail</h2>",
+    "<p>Suppose one supplier uses 0127 and another uses 00127. If both have already become the number 127, applying a five-digit display format shows 00127 for both. You need the original records to recover which code belonged to which supplier.</p>",
+    "<p>A custom format such as 00000 is useful when you deliberately store a number and only want five places on screen. For codes that travel between systems, preserve the characters as text.</p>",
+    "<h2>Import a CSV without guessing the width</h2>",
+    "<p>In desktop Excel versions with Power Query, choose Data, From Text/CSV and Transform Data. Inspect the applied steps. Remove an automatic type change if it already stripped zeros, then set the identifier column to Text before loading.</p>",
+    "<p>Compare a short code and the longest one with the original in a plain text viewer. See <a href=\"https://support.microsoft.com/en-us/excel/keeping-leading-zeros-and-large-numbers\">Microsoft’s guidance on leading zeros</a> before importing a full <a href=\"/blog/small-shop-stocktake\">stock count</a>.</p>"
+  ]
+}

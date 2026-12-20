@@ -264,3 +264,32 @@ test('return action dates handle leap years, closed items and refund follow-ups'
   assert.throws(()=>lists.validate('returns',lists.blank('packing')))
   assert.throws(()=>lists.validate('returns',null))
 })
+
+import * as week from '../src/tools/daily/weekly.js'
+test('Meal plan sorts slots and sums matching units in thousandths',()=>{
+  const row={name:'Soup',day:'Tuesday',value:'Lunch',note:'0.1 kg RED  onion\n1 g red onion'}
+  const plan={...week.blank('meal'),rows:[row,{...row,day:'Monday',note:'0.2 kg red onion\n0.001 g salt'}]}
+  week.validate('meal',plan)
+  const result=week.summarize(plan)
+  assert.equal(result.rows[0].id,1)
+  assert.deepEqual(result.items,['red onion · g × 1','red onion · kg × 0.3','salt · g × 0.001'])
+  assert.throws(()=>week.validate('meal',{...plan,rows:[row,row]}))
+  assert.equal(week.ingredients('9999.999 ml water')[0][2],9999999)
+  for(const note of ['','0 g rice','1 kg','-2 g milk','0.0001 l milk','2 oz oil','10000 each apple','1 g tea\n'.repeat(13),null])
+    assert.throws(()=>week.validate('meal',{...plan,rows:[{...row,note}]}))
+})
+test('Practice totals include Sunday across years and separate the following Monday',()=>{
+  const row={day:'2026-12-28',name:'Prelude',value:'1',note:''}
+  const log={...week.blank('music'),rows:[row,{...row,day:'2027-01-03',name:'PRELUDE',value:'119'},{...row,day:'2027-01-04',value:'1440'}]}
+  week.validate('music',log)
+  const result=week.summarize(log,'2027-01-01')
+  assert.deepEqual(result.items,['prelude × 120 min'])
+  assert.match(result.heading,/Goal met/)
+  assert.equal(week.summarize(log,'2027-01-04').rows.length,1)
+  assert.ok(week.validDate('2024-02-29'))
+  for(const bad of [{day:'2026-02-29'},{day:'2026-13-01'},{name:' '},{value:'0'},{value:'1440'},{value:'1.5'},{note:[]}])
+    assert.throws(()=>week.validate('music',{...log,rows:[row,{...row,...bad}]}))
+  for(const bad of [{goal:'10081'},{goal:'0'},{goal:1},{version:2},{kind:'meal'},{rows:Array(101).fill(row)},{rows:null}]){
+    assert.throws(()=>week.validate('music',{...log,...bad}))
+  }
+})

@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-20",
+  "title": "How to Unsend an Email in Gmail and Get 30 Seconds to Undo",
+  "slug": "gmail-undo-send",
+  "category": "Technology",
+  "excerpt": "Find Gmail’s Undo button, extend the cancellation period on a computer and send a clear correction if the button has disappeared.",
+  "thumbnail": "/journal/gmail-undo-send.webp",
+  "imageAlt": "Laptop showing an inbox next to a small hourglass",
+  "imageWidth": 732,
+  "imageHeight": 476,
+  "body": [
+    "<p>Click <strong>Undo</strong> in the “Message sent” notification immediately after sending. If that option has disappeared, changing your settings now will only help with future messages.</p>",
+    "<h2>Set the cancellation period on a computer</h2>",
+    "<ol><li>Open Gmail and select the settings gear, then <strong>See all settings</strong>.</li><li>On the General tab, find <strong>Undo Send</strong>.</li><li>Choose 30 seconds from the cancellation periods and select <strong>Save Changes</strong> at the bottom.</li></ol>",
+    "<p><a href=\"https://support.google.com/mail/answer/2819488\">Google’s Gmail instructions</a> list 5, 10, 20 and 30 seconds. Try it with a short message to yourself first. Click Undo and check the draft before sending again.</p>",
+    "<h2>What if you forgot an attachment?</h2>",
+    "<p>If the window has closed, reply in the original thread with the missing file. “I left the agenda off my previous message. The attached PDF is the version for Thursday’s meeting.” Check that the file finished attaching before you send.</p>",
+    "<p>For a message containing sensitive information, follow your organization’s reporting process promptly. A correction email cannot retrieve the original. If the message is still waiting in Scheduled, use the <a href=\"/blog/schedule-gmail-change-time\">scheduled message controls</a> instead.</p>"
+  ]
+}

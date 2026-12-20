@@ -2,6 +2,8 @@ import { utilityTools } from './utilityTools';
 
 // Each entry creates a directory listing, metadata, sitemap entry and /tools/:slug page.
 export const tools = [
+  {slug:'weekly-meal-planner', weekly:'meal', category:'Planning', name:'Weekly Meal Planner and Grocery List', description:'Plan breakfast, lunch and dinner for seven days. Combine matching ingredient quantities automatically and download a grocery list and menu.'},
+  {slug:'music-practice-tracker', weekly:'music', category:'Everyday', name:'Music Practice Tracker and Journal', description:'Log practice sessions by piece, set a weekly minutes goal and save notes for next time. Review any week and export your music practice journal.'},
   {slug:'return-tracker', checklist:'returns', category:'Everyday', name:'Online Return and Refund Tracker', description:'Organize shopping returns by store, flag deadlines and follow up on pending refunds. Save locally and export your return list without signing up.'},
   {slug:'packing-list', checklist:'packing', category:'Planning', name:'Reusable Travel Packing List', description:'Build a packing checklist by bag or traveler, count packed quantities and find missing items. Export the list and reset progress for your next trip.'},
   {slug:'quote-builder', builder:'quote', category:'Business', name:'Free Quote Builder for Freelancers', description:'Create an itemized client quote with quantities, unit prices and scope notes. Edit line items, save locally and download a shareable text quote.'},

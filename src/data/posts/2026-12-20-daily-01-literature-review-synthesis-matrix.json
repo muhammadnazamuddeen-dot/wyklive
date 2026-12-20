@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-20",
+  "title": "How to Build a Synthesis Matrix for a Literature Review",
+  "slug": "literature-review-synthesis-matrix",
+  "category": "Study",
+  "excerpt": "Compare sources by theme, separate conflicting findings from different measures and turn one row of notes into a literature review paragraph.",
+  "thumbnail": "/journal/literature-review-synthesis-matrix.webp",
+  "imageAlt": "Research papers and a hand drawing a comparison grid in a notebook",
+  "imageWidth": 732,
+  "imageHeight": 476,
+  "body": [
+    "<p>Put themes down the left side of a grid and sources across the top. Where they meet, record what that source says about the theme, where to find it and how the authors reached their conclusion. Read across a row when you start writing.</p>",
+    "<h2>Build one row before sorting every paper</h2>",
+    "<p>Suppose you’re reviewing whether recorded lectures help students catch up. In an imaginary study A, students report feeling better prepared after watching a replay. Study B compares quiz scores and finds little difference. Study C describes why commuters use recordings but never measures learning.</p>",
+    "<p>Under “confidence,” enter A’s finding and mark B and C as unmeasured. Under “quiz performance,” only B has an entry. Keep C for a separate row about access. A blank cell should never turn into evidence of no effect.</p>",
+    "<h2>Turn the grid into an argument</h2>",
+    "<p>Try a sentence like “Students described feeling more prepared, although the quiz comparison gave little evidence of higher scores.” Cite the actual sources beside the claims they support. Explain how the two outcomes differ before moving on to access.</p>",
+    "<p><a href=\"https://library.webster.edu/literature-reviews/process\">Webster University’s literature review guide</a> includes ways to organize readings. If your notes are already in an <a href=\"/blog/annotated-bibliography-entry\">annotated bibliography</a>, transfer just one theme at a time and keep page references intact.</p>"
+  ]
+}
