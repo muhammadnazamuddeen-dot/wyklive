@@ -24,3 +24,9 @@ test('Farewell Gate rejects invalid tickets, duplicate or out-of-order scans and
   assert.ok(!report(served).includes(code))
   assert.match(report(merge(blank(),parse('Name,ID\n=TEST,3').rows)),/'=TEST/)
 })
+
+import {filename} from '../src/tools/gate/cards.js'
+test('Ticket filenames cannot create paths or collide after normalization',()=>{
+  assert.equal(filename({roll:'../001'},0),'pass-001-___001.png')
+  assert.notEqual(filename({roll:'A/B'},1),filename({roll:'A_B'},2))
+})

@@ -1,9 +1,9 @@
 import {useEffect,useMemo,useState} from 'react'
 import {createPortal} from 'react-dom'
 import qr from 'qrcode-generator'
-import {blank,merge,parse,redeem,report,sample,update} from './roster'
+import {blank,merge,parse,redeem,sample,update} from './roster'
 import Scanner from './Scanner'
-import {download} from '../daily/useWorkspace'
+import Desk,{CardDownload} from './Desk'
 import '../daily/daily.css'
 import './gate.css'
 
@@ -83,10 +83,15 @@ export default function Gate(){
     <div className="dy-top"><div><b>Single-browser test</b><span>Use fictional records only. Tabs in this browser share one event. Separate phones do not sync. Anyone with this browser profile can view or change the list.</span></div>
       {!rows.length&&<button className="dy-main" onClick={()=>commit(d=>merge(d,parse(sample).rows),'Two sample tickets ready. Open a guest below.')}>Load demo guests</button>}
     </div>
-    <section className="dy-box dy-summary">
+    <nav className="gate-links" aria-label="Farewell Gate shortcuts">
+      <a href="#gate-overview">Overview</a><a href="#ticket-tools">Ticket desk</a><a href="#gate-scan">Gate scanner</a><a href="#gate-guests">Guests</a>
+      <a href="#gate-settings" onClick={()=>{document.getElementById('gate-settings').open=true}}>Event setup</a>
+    </nav>
+    <section id="gate-overview" className="dy-box dy-summary">
       <h2>{event.title}</h2><p>{[event.date,event.venue].filter(Boolean).join(' · ')}</p>
       <div className="gate-count" aria-live="polite">{[['Tickets',rows.length],['Entered',entered],['Waiting',rows.length-entered],['Dinner',served]].map(([label,n])=><div key={label}>{label}<strong>{n}</strong></div>)}</div>
     </section>
+    <Desk event={event} onPrint={()=>setPrint(rows)}/>
     <div id="gate-scan" className="dy-layout">
       <section className="dy-box">
         <h2>Gate desk</h2>
@@ -96,13 +101,13 @@ export default function Gate(){
           <p>Entry · {current.entry?new Date(current.entry).toLocaleString():'Waiting'}<br/>Dinner · {current.dinner?new Date(current.dinner).toLocaleString():'Unused'}</p>
           <button className="dy-main" disabled={!!current.entry} onClick={()=>commit(d=>redeem(d,selected,'entry'),'Entry recorded for '+current.name)}>Confirm entry</button>
           <button disabled={!current.entry||!!current.dinner} onClick={()=>commit(d=>redeem(d,selected,'dinner'),'Dinner recorded for '+current.name)}>Redeem dinner</button>
-          <div className="dy-top"><button onClick={()=>setPrint([current])}>Print ticket</button><button onClick={()=>{select('');say('');warn('')}}>Close pass</button></div>
+          <div className="dy-top"><button onClick={()=>setPrint([current])}>Print ticket</button><CardDownload guest={current} event={event}/><button onClick={()=>{select('');say('');warn('')}}>Close pass</button></div>
         </>}
         {message&&<p role="status" className="gate-ok">{message}</p>}
       </section>
       <section className="dy-box">
         <h2>Guest list setup</h2>
-        <details><summary>Event settings</summary>
+        <details id="gate-settings"><summary>Event settings</summary>
           <form key={JSON.stringify([event.title,event.date,event.venue])} onSubmit={e=>{
             e.preventDefault()
             const values=Object.fromEntries(new FormData(e.currentTarget))
@@ -116,21 +121,18 @@ export default function Gate(){
           </form>
         </details>
         <p>Use Name, Roll Number, Section and Dinner Paid. Yes, Paid or 1 qualify. Unpaid rows are skipped. Reimporting preserves existing scans and tickets.</p>
-        <button onClick={()=>download('test-guests.csv',sample)}>CSV template</button>
         <label>Import test CSV<input type="file" accept=".csv,text/csv" onChange={load}/></label>
         {pending&&<div className="gate-alert">{pending.reset?'Delete all local test tickets, scans and settings?':(pending.assume?'No payment column. All rows will count as paid. ':'')+pending.rows.length+' eligible, '+pending.skipped+' skipped. Existing guests stay on the list.'}
           <div className="dy-top"><button onClick={()=>{if(pending.reset)reset();else commit(d=>merge(d,pending.rows),'Roster imported.')}}>{pending.reset?'Delete test':'Confirm import'}</button>
             <button onClick={()=>confirm(null)}>Cancel</button></div></div>}
         <div className="dy-top">
-          <button disabled={!rows.length} onClick={()=>download('attendance.csv','\uFEFF'+report(event))}>Export attendance</button>
-          <button disabled={!rows.length} onClick={()=>setPrint(rows)}>Print all</button>
           <button disabled={!globalThis.navigator?.locks} onClick={()=>confirm({reset:true})}>Reset test</button>
         </div>
         <small>Up to 500 guests. Reports exclude ticket codes. Clearing site data deletes local records.</small>
       </section>
     </div>
     {error&&<p className="dy-error" role="alert">{error}</p>}
-    <section className="dy-box">
+    <section id="gate-guests" className="dy-box">
       <h2>Guests · {filtered.length}</h2>
       <div className="dy-grid">
         <label>Search guests<input type="search" value={query} placeholder="Name, roll or section" onChange={e=>{go(0);search(e.target.value)}}/></label>
@@ -140,7 +142,7 @@ export default function Gate(){
       {filtered.slice(offset,offset+20).map(r=><div key={r.code} className="dy-row">
         <div><b>{r.name}</b><small>{r.roll} · {r.section}</small></div>
         <span>{r.dinner?'Dinner redeemed':r.entry?'Inside':'Waiting'}</span>
-        <button onClick={()=>view(r.code)}>Open pass</button>
+        <button onClick={()=>view(r.code)}>Open pass</button><CardDownload event={event} guest={r}/>
       </div>)}
       {filtered.length>20&&<div className="dy-top"><button disabled={!offset} onClick={()=>go(offset/20-1)}>Previous</button><button disabled={offset+20>=filtered.length} onClick={()=>go(offset/20+1)}>Next</button></div>}
     </section>
