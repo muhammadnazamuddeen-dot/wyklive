@@ -2,6 +2,7 @@ import { utilityTools } from './utilityTools';
 
 // Each entry creates a directory listing, metadata, sitemap entry and /tools/:slug page.
 export const tools = [
+  {slug:'farewell-gate', category:'Planning', name:'Farewell Gate · QR Event Check-in', description:'Test QR tickets, event entry and one-time dinner passes. Import a sample CSV, scan tickets and download attendance reports in your browser.'},
   {slug:'weekly-meal-planner', weekly:'meal', category:'Planning', name:'Weekly Meal Planner and Grocery List', description:'Plan breakfast, lunch and dinner for seven days. Combine matching ingredient quantities automatically and download a grocery list and menu.'},
   {slug:'music-practice-tracker', weekly:'music', category:'Everyday', name:'Music Practice Tracker and Journal', description:'Log practice sessions by piece, set a weekly minutes goal and save notes for next time. Review any week and export your music practice journal.'},
   {slug:'return-tracker', checklist:'returns', category:'Everyday', name:'Online Return and Refund Tracker', description:'Organize shopping returns by store, flag deadlines and follow up on pending refunds. Save locally and export your return list without signing up.'},
