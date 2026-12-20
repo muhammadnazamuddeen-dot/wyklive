@@ -47,19 +47,3 @@ export function redeem(event,code,action){
 export function report(event){
   return Papa.unparse([['Name','Roll Number','Section','Entry UTC','Dinner UTC'],...event.rows.map(r=>[r.name,r.roll,r.section,r.entry,r.dinner])],{escapeFormulae:true})
 }
-
-// Serialize competing confirmations across tabs. Do not grant entry on storage failure.
-export async function update(transform){
-  if(!navigator.locks) throw Error('Open this test in a current browser over HTTPS with storage enabled.')
-  return navigator.locks.request('wyklive-gate-v1',()=>{
-    const key='wyklive-gate-v1'
-    const raw=localStorage.getItem(key)
-    const current=raw===null?blank():JSON.parse(raw)
-    if(!Array.isArray(current?.rows)||current.rows.length>500||!['title','date','venue'].every(k=>typeof current[k]==='string')||
-      !current.rows.every(r=>r&&['code','roll','name','section','entry','dinner'].every(k=>typeof r[k]==='string')&&r.code.startsWith('FAREWELL:')&&r.name&&r.roll&&(!r.dinner||r.entry)))throw Error('Unreadable event data. Clear the test to restart.')
-    if(!transform)return current
-    const next=transform(current)
-    localStorage.setItem(key,JSON.stringify(next))
-    return next
-  })
-}

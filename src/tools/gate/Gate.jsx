@@ -1,7 +1,9 @@
 import {useEffect,useMemo,useState} from 'react'
 import {createPortal} from 'react-dom'
 import qr from 'qrcode-generator'
-import {blank,merge,parse,redeem,sample,update} from './roster'
+import {blank,merge,parse,redeem,sample} from './roster'
+import Organizer from './Organizer'
+import {update} from './profiles'
 import Scanner from './Scanner'
 import Desk,{CardDownload} from './Desk'
 import '../daily/daily.css'
@@ -23,6 +25,16 @@ function Ticket({guest,event}){
 }
 
 export default function Gate(){
+  const [profile,open]=useState(null)
+  useEffect(()=>{
+    const lock=()=>open(null)
+    window.addEventListener('pagehide',lock)
+    return ()=>window.removeEventListener('pagehide',lock)
+  },[])
+  return profile?<EventDesk profile={profile} exit={()=>open(null)}/>:<Organizer open={open}/>
+}
+
+function EventDesk({profile,exit}){
   const [event,setEvent]=useState(blank),[selected,select]=useState('')
   const [message,say]=useState(''),[error,warn]=useState(''),[pending,confirm]=useState(null)
   const [query,search]=useState(''),[filter,show]=useState('All'),[print,setPrint]=useState([])
@@ -34,12 +46,12 @@ export default function Gate(){
     (filter==='All'||(filter==='Waiting'?!r.entry:filter==='Inside'?r.entry&&!r.dinner:r.dinner)))
   const offset=page*20<filtered.length?page*20:0
   useEffect(()=>{
-    const sync=()=>update().then(setEvent).catch(()=>warn('Cannot read the saved list. Check browser storage or reset this test.'))
-    const listen=e=>{if(!e.key||e.key==='wyklive-gate-v1'){sync();say('Another tab changed the guest list.');select('');confirm(null)}}
+    const sync=()=>update(profile).then(setEvent).catch(exit)
+    const listen=e=>{if(!e.key||e.key===profile.id){sync();say('Another tab changed the guest list.');select('');confirm(null)}}
     sync()
     window.addEventListener('storage',listen)
     return ()=>window.removeEventListener('storage',listen)
-  },[])
+  },[profile,exit])
   useEffect(()=>{
     if(!print.length)return
     const done=()=>setPrint([])
@@ -49,7 +61,7 @@ export default function Gate(){
   },[print])
   async function commit(transform,success){
     warn('');say('')
-    try{setEvent(await update(transform));say(success);confirm(null)}
+    try{setEvent(await update(profile,transform));say(success);confirm(null)}
     catch(e){warn(e.message)}
   }
   function lookup(code){
@@ -70,17 +82,15 @@ export default function Gate(){
     }catch(e){warn(e.message)}
   }
   function reset(){
-    navigator.locks.request('wyklive-gate-v1',()=>{
-      localStorage.removeItem('wyklive-gate-v1')
-      setEvent(blank());confirm(null);select('');warn('');say('Test cleared.');search('');show('All');go(0)
-    }).catch(()=>warn('Could not clear browser storage.'))
+    commit(()=>blank(),'Test cleared.')
+    select('');search('');show('All');go(0)
   }
   function view(code){
     lookup(code)
     document.getElementById('gate-scan').scrollIntoView({block:'start'})
   }
   return <div className="dy gate">
-    <div className="dy-top"><div><b>Single-browser test</b><span>Use fictional records only. Tabs in this browser share one event. Separate phones do not sync. Anyone with this browser profile can view or change the list.</span></div>
+    <div className="dy-top"><div><b>Organizer · {profile.name}</b><span>Local test only. Use fictional guests. Sign out of each open tab before leaving this browser.</span></div><button onClick={exit}>Sign out</button>
       {!rows.length&&<button className="dy-main" onClick={()=>commit(d=>merge(d,parse(sample).rows),'Two sample tickets ready. Open a guest below.')}>Load demo guests</button>}
     </div>
     <nav className="gate-links" aria-label="Farewell Gate shortcuts">
@@ -122,7 +132,7 @@ export default function Gate(){
         </details>
         <p>Use Name, Roll Number, Section and Dinner Paid. Yes, Paid or 1 qualify. Unpaid rows are skipped. Reimporting preserves existing scans and tickets.</p>
         <label>Import test CSV<input type="file" accept=".csv,text/csv" onChange={load}/></label>
-        {pending&&<div className="gate-alert">{pending.reset?'Delete all local test tickets, scans and settings?':(pending.assume?'No payment column. All rows will count as paid. ':'')+pending.rows.length+' eligible, '+pending.skipped+' skipped. Existing guests stay on the list.'}
+        {pending&&<div className="gate-alert">{pending.reset?'Clear this organizer’s event, tickets and scans? Your profile will remain.':(pending.assume?'No payment column. All rows will count as paid. ':'')+pending.rows.length+' eligible, '+pending.skipped+' skipped. Existing guests stay on the list.'}
           <div className="dy-top"><button onClick={()=>{if(pending.reset)reset();else commit(d=>merge(d,pending.rows),'Roster imported.')}}>{pending.reset?'Delete test':'Confirm import'}</button>
             <button onClick={()=>confirm(null)}>Cancel</button></div></div>}
         <div className="dy-top">
