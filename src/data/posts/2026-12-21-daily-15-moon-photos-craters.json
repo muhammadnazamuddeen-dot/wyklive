@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-21",
+  "title": "Why Does the Moon Look Like a White Dot in My Photos?",
+  "slug": "moon-photos-craters",
+  "category": "Photography",
+  "excerpt": "Recover lunar detail with a manual exposure test, check focus on the rim and decide when the moon is too small in the frame for a useful crop.",
+  "thumbnail": "/journal/moon-photos-craters.webp",
+  "imageAlt": "Bright moon with visible surface detail above dark treetops",
+  "imageWidth": 728,
+  "imageHeight": 472,
+  "body": [
+    "<p>A bright featureless disc usually means too much exposure. A tiny disc with no visible texture may also be too small in the frame. Solve brightness first, then zoom into the saved photograph to see how much detail your camera captured.</p>",
+    "<h2>Start with a bright moon and three frames</h2>",
+    "<p>With a camera that allows manual settings, try ISO 100, f/11 and 1/125 second as a starting experiment on a clear night near full moon. Support the camera, focus on the lunar edge and magnify the preview to check it.</p>",
+    "<p>Keep aperture and ISO fixed. Take one more frame at 1/250 and another at 1/60. The faster exposure admits less light. Pick the version that keeps the bright regions distinct. Haze, moon phase and your equipment can change the best setting.</p>",
+    "<h2>What if the sky turns black?</h2>",
+    "<p>If you want a moon above rooftops, try photographing earlier while the sky still has color. A correctly exposed moon in a dark sky can leave the foreground almost invisible. A tree silhouette can work well there.</p>",
+    "<p>If the disc occupies only a few pixels, cropping cannot reconstruct craters. Try a longer optical focal length if available. See <a href=\"https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/how-to-photograph-the-moon\">Nikon’s moon photography guide</a> and these <a href=\"/blog/night-photos-phone\">phone tips for night scenes</a>.</p>"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-21",
+  "title": "How to Make a Dropdown List in Google Sheets From Another Tab",
+  "slug": "google-sheets-dropdown-list",
+  "category": "Technology",
+  "excerpt": "Create a reusable status list on a separate sheet, apply it to a column and troubleshoot missing options or inconsistent old entries.",
+  "thumbnail": "/journal/google-sheets-dropdown-list.webp",
+  "imageAlt": "Spreadsheet on a monitor with a colored dropdown menu open",
+  "imageWidth": 728,
+  "imageHeight": 472,
+  "body": [
+    "<p>On a computer, select the cells that should contain the menu. Choose <strong>Data → Data validation → Add rule</strong>. Under Criteria, choose <strong>Dropdown from a range</strong> and select the cells that hold your options.</p>",
+    "<h2>Set up a status column without including the heading</h2>",
+    "<p>Imagine a workbook with two tabs named Orders and Lists. Put “Status” in Lists A1, followed by “New,” “Packed” and “Collected” in A2 through A4.</p>",
+    "<ol><li>Select D2 through D200 on Orders. Leave D1 for the heading.</li><li>In the validation rule, check that the destination is Orders!D2:D200.</li><li>Set the source to Lists!A2:A4 and click Done.</li><li>Choose Packed in D2 and check the menu in D200 as well.</li></ol>",
+    "<h2>Why a new option may be missing</h2>",
+    "<p>If you add “Returned” in Lists A5, the original range still ends at A4. Extend it to A5 and check the menu again. When replacing a label, inspect existing orders too. A renamed option can leave older cells with a different spelling.</p>",
+    "<p>For a short list that belongs to one column, the basic Dropdown criterion lets you enter choices directly. Compare both methods in <a href=\"https://support.google.com/docs/answer/186103?hl=en\">Google’s dropdown instructions</a>. For long order lists, <a href=\"/blog/freeze-google-sheets-headers\">keep the header visible</a> while you check rows.</p>"
+  ]
+}

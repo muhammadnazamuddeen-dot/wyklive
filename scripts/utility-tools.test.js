@@ -293,3 +293,35 @@ test('Practice totals include Sunday across years and separate the following Mon
     assert.throws(()=>week.validate('music',{...log,...bad}))
   }
 })
+
+import * as tracking from '../src/tools/daily/tracking.js'
+test('Item loans sort open records first and a due date stays current through today',()=>{
+  const today='2026-12-21'
+  const item={...tracking.empty(false,today),name:'Camera',person:'Sam'}
+  const data={...tracking.blank('loans'),rows:[item,{...item,due:'2026-12-19',returned:today},{...item,due:'2026-12-20',direction:'Borrowed'}]}
+  tracking.validate('loans',data)
+  const result=tracking.snapshot(data,today)
+  assert.equal(result.summary,'2 open · 1 overdue')
+  assert.deepEqual(result.list.map(x=>x.id),[2,0,1])
+  assert.match(result.report,/Borrowed from Sam/)
+  assert.match(result.report,/Due today/)
+  for(const bad of [{due:'2025-02-29'},{direction:'Other'},{person:'  '},{returned:null},{note:'a'.repeat(121)}])
+    assert.throws(()=>tracking.validate('loans',{...data,rows:[{...item,...bad}]}))
+  assert.throws(()=>tracking.validate('loans',{...data,rows:Array(201).fill(item)}))
+})
+test('Weekly habits count a date once across New Year and permit undoing a check',()=>{
+  const week=tracking.weekOf('2027-01-03')
+  assert.deepEqual([week[0],week[6]],['2026-12-28','2027-01-03'])
+  const habit={...tracking.empty(true),name:'Walk',goal:'1',dates:['2026-12-27']}
+  const marked=tracking.toggle(habit,week[6])
+  const data={...tracking.blank('habits'),rows:[marked]}
+  tracking.validate('habits',data)
+  assert.equal(tracking.snapshot(data,week[6],week).list[0].label,'1 / 1 days · Goal met')
+  assert.deepEqual(tracking.toggle(marked,week[6]),habit)
+  assert.equal(tracking.shift('2024-02-28',1),'2024-02-29')
+  for(const bad of [{goal:'0'},{goal:7},{goal:'8'},{dates:[week[0],week[0]]},{dates:['2024-02-31']},{dates:null},{name:''}])
+    assert.throws(()=>tracking.validate('habits',{...data,rows:[{...habit,...bad}]}))
+  assert.throws(()=>tracking.validate('habits',{...data,rows:[habit,{...habit,name:' WALK '}]}))
+  assert.throws(()=>tracking.validate('loans',data))
+  assert.throws(()=>tracking.weekOf('bad'))
+})

@@ -2,6 +2,8 @@ import { utilityTools } from './utilityTools';
 
 // Each entry creates a directory listing, metadata, sitemap entry and /tools/:slug page.
 export const tools = [
+  {slug:'borrowed-item-tracker', tracker:'loans', category:'Everyday', name:'Borrowed and Lent Item Tracker', description:'Record who has each borrowed or lent item, check return dates and mark complete sets returned. Export a handoff list without signing up.'},
+  {slug:'weekly-habit-tracker', tracker:'habits', category:'Planning', name:'Weekly Habit Tracker With Flexible Goals', description:'Choose how many days per week each habit needs, check off dates and review past weeks. Save progress locally and export your weekly habit log.'},
   {slug:'farewell-gate', category:'Planning', name:'Farewell Gate · QR Event Check-in', description:'Test QR tickets, event entry and one-time dinner passes. Import a sample CSV, scan tickets and download attendance reports in your browser.'},
   {slug:'weekly-meal-planner', weekly:'meal', category:'Planning', name:'Weekly Meal Planner and Grocery List', description:'Plan breakfast, lunch and dinner for seven days. Combine matching ingredient quantities automatically and download a grocery list and menu.'},
   {slug:'music-practice-tracker', weekly:'music', category:'Everyday', name:'Music Practice Tracker and Journal', description:'Log practice sessions by piece, set a weekly minutes goal and save notes for next time. Review any week and export your music practice journal.'},

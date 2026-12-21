@@ -1,0 +1,21 @@
+{
+  "published": "2026-12-21",
+  "title": "How to Set a Different Ringtone for One Contact on iPhone",
+  "slug": "iphone-ringtone-one-contact",
+  "category": "Technology",
+  "excerpt": "Give one caller a distinct ringtone, choose a separate text alert and check which contact card to edit if the usual tone still plays.",
+  "thumbnail": "/journal/iphone-ringtone-one-contact.webp",
+  "imageAlt": "Person holding a phone beside a small silver bell",
+  "imageWidth": 728,
+  "imageHeight": 472,
+  "body": [
+    "<p>Open Contacts on your iPhone, select the person and tap <strong>Edit</strong>. Tap <strong>Ringtone</strong>, choose the sound and tap Done. Save the contact with Done again if the editor remains open.</p>",
+    "<h2>Separate a call from a message</h2>",
+    "<p>Imagine you want to hear a familiar ring when your project partner calls, but keep ordinary messages quiet. Change Ringtone on their card and leave Text Tone at its existing setting. If you want a distinctive message sound too, edit Text Tone separately.</p>",
+    "<p>Choose sounds with clearly different opening notes. Two tunes that diverge after ten seconds can be hard to tell apart when you answer quickly.</p>",
+    "<h2>Why the default tone might still play</h2>",
+    "<p>Ask the person to place a regular phone call. Compare the incoming number in Recents with the number on the card you edited. A second work number may be saved on a different card. Check that the chosen sound still appears when you reopen the entry.</p>",
+    "<p>If you hear nothing at all, check Silent mode, alert volume and the active Focus before repeating the edit. A call inside a separate messaging app may use its own settings.</p>",
+    "<p><a href=\"https://support.apple.com/en-ph/guide/iphone/iph07c867f28/ios\">Apple’s sound settings guide</a> covers ringtone and alert controls. For another everyday shortcut, see <a href=\"/blog/iphone-text-replacement\">iPhone text replacement</a>.</p>"
+  ]
+}
