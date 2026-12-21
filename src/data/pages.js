@@ -22,6 +22,18 @@ export const pages = {
     'Everyday Life, Career & Business Guides | Wyklive',
     'Explore practical articles on studying, careers, everyday productivity, technology, home life and small business.',
   ],
+  '/about': [
+    'About Wyklive | Our Studio, Journal & Free Tools',
+    'Meet the founder of Wyklive, learn about our web design and marketing studio, and explore our editorial guides and interactive tools.',
+  ],
+  '/privacy-policy': [
+    'Privacy Policy | Wyklive',
+    'Understand how Wyklive processes contact enquiries, browser tool data, hosting information and advertising data, and how to exercise your privacy choices.',
+  ],
+  '/cookie-policy': [
+    'Cookie Policy | Wyklive',
+    'Learn how Wyklive and its advertising partners use cookies, browser storage and similar technologies, and how to manage your preferences.',
+  ],
   '/contact': [
     'Contact Wyklive | Get a Web Design or Marketing Quote',
     'Request a project quote for web design, SEO, branding or marketing. Contact Wyklive by form, email or WhatsApp.',

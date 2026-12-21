@@ -38,11 +38,12 @@ export default function ProjectInquiry({ standalone }) {
           Contact the studio
         </p>
         <h1>
-          Start a <em>project.</em>
+          Contact <em>Wyklive.</em>
         </h1>
         <p className="lead">
           Tell us about your business and what you need. Nazam will get back to
-          you to discuss scope, timing and price.
+          you to discuss scope, timing and price. For journal corrections, tool support,
+          advertising or privacy enquiries, email <a className="text-link" href={'mailto:' + siteData.email}>{siteData.email}</a>.
         </p>
         <Contact />
       </div>

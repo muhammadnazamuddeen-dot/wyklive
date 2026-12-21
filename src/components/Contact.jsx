@@ -398,6 +398,10 @@ export default function Contact() {
                   )}
                 </div>
 
+                <p className="contact-privacy">
+                  We use the details you submit to respond to your enquiry. The form is delivered through Web3Forms.
+                  Please avoid sending passwords, payment details or other sensitive information. Read our <a href="/privacy-policy">Privacy Policy</a>.
+                </p>
                 <button
                   type="submit"
                   disabled={status.loading}

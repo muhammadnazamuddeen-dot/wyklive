@@ -7,6 +7,7 @@ import Services from './components/Services';
 import WhatWeMake from './components/WhatWeMake';
 import HowWeWork from './components/HowWeWork';
 import About from './components/About';
+import InformationPage from './components/InformationPage';
 import Blog from './components/Blog';
 import BlogDetail from './components/BlogDetail';
 import Faq from './components/Faq';
@@ -89,11 +90,12 @@ export default function App({ pathname = window.location.pathname }) {
         )}
         {service && <ServicePage service={service} />}
         {path === '/commercial-cleaning-websites' && <CleaningWebsites />}
+        {['/about', '/privacy-policy', '/cookie-policy'].includes(path) && <InformationPage path={path} />}
         {path === '/blog' && <Blog />}
         {article && <BlogDetail article={article} />}
         {toolsPage && <Tools path={path} />}
         {/^\/(blog|tools)(\/|$)/.test(path) && <AdBanner />}
-        <ProjectInquiry standalone={path === '/contact'} />
+        {!["/privacy-policy", "/cookie-policy"].includes(path) && <ProjectInquiry standalone={path === '/contact'} />}
       </main>
       <Footer />
       <WhatsAppButton />

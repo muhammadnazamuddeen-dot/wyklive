@@ -17,7 +17,8 @@ export default function Footer() {
           <a href="/#studio">Studio</a>
           <a href="/blog">Journal</a>
           <a href="/tools">Tools</a>
-          <a href="/contact">Contact</a>
+          <a href="/about">About us</a>
+          <a href="/contact">Contact us</a>
         </nav>
         <div className="footer-contact">
           <a href={'mailto:' + siteData.email}>{siteData.email}</a>
@@ -26,7 +27,13 @@ export default function Footer() {
           </a>
         </div>
       </div>
-      <div className="wrap copyright">© {new Date().getFullYear()} Wyklive</div>
+      <div className="wrap copyright footer-bottom">
+        <span>© {new Date().getFullYear()} Wyklive</span>
+        <nav aria-label="Privacy and legal">
+          <a href="/privacy-policy">Privacy policy</a>
+          <a href="/cookie-policy">Cookie policy</a>
+        </nav>
+      </div>
     </footer>
   );
 }

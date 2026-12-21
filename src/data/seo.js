@@ -128,7 +128,7 @@ export function getSeo(path, article) {
   const crumbNodes = breadcrumbs(canonicalPath, title, article, tool, service);
   const pageId = url + '#webpage';
   const page = {
-    '@type': canonicalPath === '/contact' ? 'ContactPage' : ['/tools', '/blog', '/services'].includes(canonicalPath) ? 'CollectionPage' : 'WebPage',
+    '@type': canonicalPath === '/contact' ? 'ContactPage' : canonicalPath === '/about' ? 'AboutPage' : ['/tools', '/blog', '/services'].includes(canonicalPath) ? 'CollectionPage' : 'WebPage',
     '@id': pageId,
     url,
     name: title,

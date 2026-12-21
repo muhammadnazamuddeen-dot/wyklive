@@ -1073,3 +1073,28 @@ footer p,
 @media print {
   .ad-banner { display: none; }
 }
+
+/* Studio information and policy pages */
+.information-page .reading-head { max-width: 760px; }
+.information-page .reading-head .eyebrow { margin-top: 0; }
+.information-page .prose { max-width: 760px; margin-top: 32px; font: 1rem/1.75 Arial, sans-serif; }
+.information-page .prose h2 { font-size: clamp(1.35rem, 3vw, 1.75rem); }
+.information-page .prose h3 { font-size: 1.1rem; margin: 0; }
+.information-page .prose li + li { margin-top: .55em; }
+.policy-date { color: var(--muted); font-size: .88rem; border-bottom: 1px solid var(--rule); padding-bottom: 14px; }
+.about-profile { display: grid; grid-template-columns: minmax(0, 190px) minmax(0, 1fr); gap: 24px; align-items: center; }
+.about-profile img { width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 4px; }
+.about-profile h2 { margin-top: 0; }
+.cookie-types { display: grid; gap: 12px; margin: 20px 0; }
+.cookie-types section { padding: 18px; background: var(--cream); border: 1px solid var(--rule); }
+.cookie-types p { margin-bottom: 0; }
+.contact-privacy { font-size: .875rem; line-height: 1.6; color: var(--muted); }
+.contact-privacy a { text-decoration: underline; text-underline-offset: 3px; }
+.footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; }
+.footer-bottom nav { display: flex; flex-wrap: wrap; gap: 10px 20px; }
+.footer-bottom a:hover { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 540px) {
+  .about-profile { grid-template-columns: 1fr; }
+  .about-profile img { width: min(180px, 100%); }
+  .information-page .reading-head h1 { font-size: clamp(2.65rem, 11vw, 4rem); }
+}
