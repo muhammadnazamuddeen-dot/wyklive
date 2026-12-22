@@ -1,9 +1,9 @@
 {
   "published": "2026-12-15",
-  "title": "What to Email a Customer When an Ordered Item Is Out of Stock",
+  "title": "Out-of-Stock Email to Customers: 3 Templates for Delays, Replacements and Refunds",
   "slug": "out-of-stock-customer-email",
   "category": "Business",
-  "excerpt": "Adapt two out-of-stock email templates for a partially available order or a discontinued product, including how to explain a refund without guessing dates.",
+  "excerpt": "Use three out-of-stock customer email templates for partial orders, confirmed refunds and uncertain restocks, with a practical order-handling checklist.",
   "thumbnail": "/journal/out-of-stock-customer-email.webp",
   "imageAlt": "Single box on a nearly empty wooden shop shelf",
   "imageWidth": 744,
@@ -19,6 +19,17 @@
     "<p>Use “issued” only after confirming the transaction. If it is still awaiting approval, give the next update time instead. Distinguish the date you initiate a refund from the date the <a href=\"/blog/track-online-returns\">customer sees the credit</a>.</p>",
     "<h2>Adapt the promise before sending</h2>",
     "<p>Use only options you can honor. State any change in shipping charges and make the time zone clear for a deadline. If the order was a matching gift set, make the full-order option easy to find.</p>",
-    "<p>Record the customer’s choice beside the order and update the <a href=\"/blog/pack-small-business-orders\">packing checklist</a>. Check that the original item has also been removed from the pick list.</p>"
-  ]
+    "<p>Record the customer’s choice beside the order and update the <a href=\"/blog/pack-small-business-orders\">packing checklist</a>. Check that the original item has also been removed from the pick list.</p>",
+    "<h2>Sample email when restock timing is uncertain</h2>",
+    "<blockquote><p>Subject: Update on order [number] — availability of [item]</p><p>Hello [Name], I’m sorry that the item you ordered is unavailable. Our supplier has not confirmed the next delivery, so I cannot give you a reliable shipping date yet.</p><p>We can cancel and refund the unavailable item, or, if you prefer, keep your order open while we check availability. I will send another update by [date and time, including time zone]. If you choose a refund, I will confirm it after it has been processed.</p><p>Please let us know your preference. I’m sorry for the inconvenience.</p></blockquote>",
+    "<p>Offer the waiting option only if it is available and consistent with applicable consumer requirements and your store’s terms. Do not treat silence as agreement to a replacement, delay, or extra charge. Never invent a supplier date just to reassure someone.</p>",
+    "<h2>Use a clear subject line and a concrete next step</h2>",
+    "<ul><li>“Order [number]: availability update” for a first notice.</li><li>“Please choose an option for order [number]” if the customer must select from genuine alternatives.</li><li>“Refund processed for order [number]” only after processing has been confirmed.</li></ul>",
+    "<p>The customer should not need to search an account dashboard to understand why you contacted them. Include the order reference and exact missing item, but avoid exposing unnecessary personal or payment information in email.</p>",
+    "<h2>Before you send the message, check the order record</h2>",
+    "<p>For a fictional order with a 25-unit mug and a 10-unit coaster, a partial refund is not necessarily as simple as returning 25 units: discounts, taxes, delivery charges and the payment status may affect the actual transaction. Review the order and your payment platform’s recorded totals rather than calculating a refund from memory. If you accept a replacement, confirm the variant and any price difference with the customer before dispatch.</p>",
+    "<p>Assign someone responsibility for updating the customer by the deadline. When a stock record is corrected, use a brief note in the order history to record what changed, who approved it and what confirmation was sent. This makes it easier to continue the conversation if a different employee responds.</p>"
+  ],
+  "seoTitle": "Out-of-Stock Customer Email: 3 Templates",
+  "modified": "2026-12-23"
 }

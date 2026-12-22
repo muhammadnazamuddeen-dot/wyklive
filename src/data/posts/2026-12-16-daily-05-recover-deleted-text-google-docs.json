@@ -3,7 +3,7 @@
   "title": "How to Recover Deleted Text in Google Docs Without Losing New Edits",
   "slug": "recover-deleted-text-google-docs",
   "category": "Technology",
-  "excerpt": "Find a missing paragraph in version history, copy the old document and return only the text you need to the current shared draft.",
+  "excerpt": "Recover a missing paragraph in Google Docs with Undo or version history, copy only the old text without overwriting new edits, and troubleshoot missing versions.",
   "thumbnail": "/journal/recover-deleted-text-google-docs.webp",
   "imageAlt": "Document and revision sidebar on a laptop screen",
   "imageWidth": 740,
@@ -15,6 +15,19 @@
     "<p>Look for a distinctive phrase near the missing section. If you are recovering a table, check its headings and last row as well. The first version containing the table may predate a correction.</p>",
     "<h2>Move just the missing material</h2>",
     "<p>Use the menu beside the earlier version and choose <strong>Make a copy</strong>. Give it a recognizable name such as “Methods recovery, Tuesday morning” and keep its sharing appropriate to the document. Google explains both options in its <a href=\"https://support.google.com/docs/answer/190843?hl=en\">version history instructions</a>.</p>",
-    "<p>Open the copy and the current document side by side. Paste the missing passage into the current file, check numbering and references, and tell your <a href=\"/blog/manage-university-group-project\">project group</a> what you restored. If you cannot access history, ask an editor to retrieve the passage. This procedure assumes the original document still exists.</p>"
-  ]
+    "<p>Open the copy and the current document side by side. Paste the missing passage into the current file, check numbering and references, and tell your <a href=\"/blog/manage-university-group-project\">project group</a> what you restored. If you cannot access history, ask an editor to retrieve the passage. This procedure assumes the original document still exists.</p>",
+    "<h2>Choose the recovery method before you edit again</h2>",
+    "<ul><li><strong>You just deleted the text in your own editing session:</strong> try Undo immediately using the toolbar. Check that the deletion, rather than an unrelated recent edit, was reversed.</li><li><strong>Other edits were made after the deletion:</strong> find and copy the earlier version using the process above. Do not roll back the entire shared document just to recover one paragraph.</li><li><strong>The entire document is missing:</strong> locate the file itself in Google Drive before trying document version history.</li></ul>",
+    "<h2>Worked example: recover a deleted paragraph without overwriting a teammate’s work</h2>",
+    "<p>Imagine a shared report lost its methods paragraph at 10:15 a.m. A teammate edited the conclusion at 11:00 a.m. Select a version before 10:15, create its separate recovery copy, and compare the paragraph with the current surrounding sentences. Copy only the missing text into the current report. Keep the teammate’s conclusion, and check headings, footnotes and table numbering before notifying the group.</p>",
+    "<h2>Why you might not see the version you need</h2>",
+    "<p>Confirm that you are opening the original file in the right Google account. A newly created copy may not contain the previous file’s revision history. Google requires editing access to inspect the history of a shared document; ask a trusted editor to recover the relevant text if you only have viewing access. Versions can also be grouped, so expand earlier entries and compare what they contain.</p>",
+    "<p>If there is no recoverable version, check whether a teammate has a permitted local copy or an earlier draft. Do not upload a confidential document to an unknown recovery website.</p>",
+    "<h2>What if the entire Google Doc was deleted?</h2>",
+    "<p>Open Google Drive’s Trash (called Bin in some languages), identify the correct file and use its restore option if the file is still there. Google states that files normally remain in Trash for 30 days. If it is gone, see the <a href=\"https://support.google.com/drive/answer/1716222?hl=en\">official Drive recovery options</a> or ask your work or school administrator. Recovery is not guaranteed.</p>",
+    "<h2>Prevent another accidental loss</h2>",
+    "<p>Before reorganizing a shared document, create a named version such as “Before chapter restructuring.” Tell collaborators what you are changing and keep an appropriately secured backup when the document is important. Google’s <a href=\"https://support.google.com/docs/answer/190843?hl=en\">version history help</a> explains naming earlier versions and copying or restoring them.</p>"
+  ],
+  "seoTitle": "Recover Deleted Text in Google Docs: Undo or Version History",
+  "modified": "2026-12-23"
 }

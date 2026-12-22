@@ -1,8 +1,8 @@
 {
-  "title": "How to Take Professional-Looking Product Photos With Your Phone",
+  "title": "How to Take Product Photos With Your Phone: A Small-Business Guide",
   "slug": "take-better-product-photos-with-phone",
   "category": "Business",
-  "excerpt": "Use window light, a clean background and consistent angles to improve product photos for social media, online listings and your small business website.",
+  "excerpt": "Take clear smartphone product photos with window light, a low-cost tabletop setup, five useful listing angles, and a checklist for sharpness and color.",
   "thumbnail": "/journal/phone-product-photos.webp",
   "imageAlt": "Small business owner photographing a ceramic product with a smartphone",
   "published": "2026-12-14",
@@ -21,6 +21,17 @@
     "<p>Crop to a consistent shape, correct light and white balance where necessary, and check that the item still matches its actual appearance. Avoid altering colors or removing product defects in ways that could mislead buyers. Save original files so you can export other crops later.</p>",
     "<h2>Use the same setup for your next product</h2>",
     "<p>Mark the positions of the background and phone support, photograph in similar light and reserve space for a headline when creating promotional images. Consistency helps your product listings look organized. For website photos, resize and compress images for their actual display sizes without sacrificing important details.</p>",
-    "<p>Wyklive's <a href='/services/web-design'>website design services</a> can help businesses build a clear presentation for their products and services.</p>"
-  ]
+    "<p>Wyklive's <a href='/services/web-design'>website design services</a> can help businesses build a clear presentation for their products and services.</p>",
+    "<h2>A low-cost tabletop setup for small-business product photos</h2>",
+    "<p>Gather a clean sheet of plain paper, a second white card, a stable phone support and a product. Place the paper on the table and bend it upward behind the item to avoid a hard horizon line. Start near a window where direct sunlight is not falling across the product. Position the white card on the darker side and move it until the shadow suits the shape of the item.</p>",
+    "<p>For a dark notebook, photograph the front once against a light background and once against a neutral mid-tone. Compare the edges and the texture in both images. If details disappear into the shadow, adjust the reflector or change the angle instead of forcing brightening during editing. The <a href=\"https://help.shopify.com/en/manual/products/product-media/product-photography\">Shopify product photography guide</a> covers window lighting and phone stabilization.</p>",
+    "<h2>Five photos that help a shopper decide</h2>",
+    "<ol><li>Primary image: the complete item, centered with room to crop.</li><li>Side or three-quarter view: show depth, shape and relevant controls or features.</li><li>Detail: show stitching, surface texture or readable labels.</li><li>Scale: include a familiar reference or provide measured dimensions alongside the photo.</li><li>Contents: show exactly what comes in the order, distinguishing any display props from included accessories.</li></ol>",
+    "<p>A shop selling handmade pencil cases could use the side view to show the zipper, the close-up to show stitching and the contents photo to explain capacity. Do not photograph decorative pens beside the case in a way that implies they are included unless they really are.</p>",
+    "<h2>Fix these common smartphone photography problems</h2>",
+    "<ul><li><strong>Blurred image:</strong> improve the available light, clean the lens and use a stable support. Check sharpness in the saved image rather than the live preview.</li><li><strong>Uneven color:</strong> turn off mismatched lamps and compare the edited image with the actual item in neutral light.</li><li><strong>Distracting shadows:</strong> move the setup relative to the window or adjust the white reflector.</li><li><strong>Inconsistent crop:</strong> keep the camera position marked and preserve a margin around the product before exporting images for each platform.</li></ul>",
+    "<p>For a reflective product, compare the <a href=\"/blog/photograph-jewelry-reflections\">jewelry reflection guide</a>. For a food-based business, adapt the setup using <a href=\"/blog/food-photography-window-light\">window-light food photography</a>.</p>"
+  ],
+  "seoTitle": "How to Take Product Photos With Your Phone",
+  "modified": "2026-12-23"
 }

@@ -1,8 +1,8 @@
 {
   "slug": "ask-for-internship-email",
-  "title": "How to Ask for an Internship by Email With 2 Sample Messages",
+  "title": "How to Ask for an Internship by Email (3 Samples and Subject Lines)",
   "category": "Career",
-  "excerpt": "Choose a subject line and adapt two internship email examples, including a first inquiry with no work experience and a class project as evidence.",
+  "excerpt": "Write an internship inquiry with a clear subject line, three email examples for students, a no-experience template and a polite follow-up.",
   "published": "2026-12-14",
   "thumbnail": "/journal/ask-for-internship-email.webp",
   "imageAlt": "Student concentrating on a laptop while preparing a message",
@@ -19,8 +19,18 @@
     "<h2>Check before sending</h2>",
     "<ul><li>Confirm the recipient's name and company spelling.</li><li>Use a readable file name for your CV and check portfolio permissions.</li><li>Do not send identity documents or private information in the first inquiry.</li><li>Follow up once politely after a reasonable interval if you receive no response.</li></ul>",
     "<p>Need a CV first? See our <a href=\"/blog/write-cv-with-no-work-experience\">guide for students without work experience</a>.</p>",
-    "<p>Once you receive a written offer, see <a href=\"/blog/accept-internship-offer-email\">how to confirm the role and start date</a>.</p>"
+    "<p>Once you receive a written offer, see <a href=\"/blog/accept-internship-offer-email\">how to confirm the role and start date</a>.</p>",
+    "<h2>Internship email subject lines that tell the reader what you need</h2>",
+    "<p>Choose a subject that identifies the role or opportunity and the reason you are writing. For a general inquiry, use “Summer software engineering internship inquiry — June to August.” If you are following up on an advertised position, use the exact role title, for example “Application for junior design internship — [Your name].” Avoid urgent labels, all-capital letters or vague subjects such as “Need job.”</p>",
+    "<h2>Sample email after applying through a company website</h2>",
+    "<blockquote><p>Subject: Data analyst internship application — [Your name]</p><p>Hello [Name],</p><p>I submitted my application for the data analyst internship through your careers page on [date]. My coursework includes a spreadsheet analysis project where I cleaned survey responses and summarized the results in charts.</p><p>I wanted to confirm my interest in the position and ask whether there is anything else your team needs from applicants. I can provide a work sample if helpful.</p><p>Thank you,<br>[Your name]</p></blockquote>",
+    "<p>Only send this kind of message when you have actually applied and have a suitable contact. If the listing says not to contact the team directly, respect that instruction. The <a href=\"https://careers.newark.rutgers.edu/blog/2024/10/18/how-to-ask-for-an-internship-email-examples/\">Rutgers University–Newark career resource</a> distinguishes an existing application from an exploratory inquiry to a new contact.</p>",
+    "<h2>How to follow up when there is no reply</h2>",
+    "<p>Wait for the employer’s stated response window; if none is given, around a working week is a reasonable starting point. Reply to the original email so the context stays together. Keep it short: “Hello [Name], I wanted to check whether your team is accepting interns for [dates]. I’d be glad to send any additional materials. Thank you for considering my inquiry.” If the company still does not respond, move on rather than sending repeated reminders.</p>",
+    "<p>For a stronger example of your skills, prepare one relevant <a href=\"/blog/first-portfolio-case-study\">portfolio case study</a> that describes your own contribution. A small completed project is more informative than a long list of tools you have not used.</p>"
   ],
   "imageWidth": 477,
-  "imageHeight": 266
+  "imageHeight": 266,
+  "seoTitle": "How to Ask for an Internship by Email: 3 Examples",
+  "modified": "2026-12-23"
 }
