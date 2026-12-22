@@ -1,0 +1,29 @@
+{
+  "published": "2026-12-22",
+  "title": "How to Drop and Share a Pin on Google Maps on Android Without Sharing Live Location",
+  "slug": "share-dropped-pin-google-maps-android",
+  "category": "Technology",
+  "excerpt": "Send a fixed Google Maps pin on Android, choose the correct entrance or meeting point, verify the shared link and avoid sharing your live location by mistake.",
+  "seoTitle": "How to Drop and Share a Pin on Google Maps (Android)",
+  "thumbnail": "/journal/share-dropped-pin-google-maps-android.webp",
+  "imageAlt": "Hand holding a phone with an illustrative map pin near a station entrance",
+  "body": [
+    "<p>To share a fixed location on Google Maps for Android, press and hold the desired spot on the map until a pin appears, open its details and use Share. Send the resulting link to the person who needs to find that place. This shares a point on the map rather than continuously reporting where your phone is moving.</p>",
+    "<h2>How to drop a pin and send it to someone</h2>",
+    "<ol><li>Open Google Maps and zoom in on the area you want to share.</li><li>Touch and hold the exact point on the map. If you keep selecting a nearby business instead, zoom in further and select the unmarked spot.</li><li>Tap the place name, address or dropped-pin details shown at the bottom of the map.</li><li>Choose <strong>Share</strong> and select your messaging or email app. If your sharing menu offers a copy-link option, you can paste that link instead.</li></ol>",
+    "<p>Google explains this process in its <a href=\"https://support.google.com/maps/answer/7101463?co=GENIE.Platform%3DAndroid&amp;hl=en\">Android guide to sharing locations and directions</a>. The exact labels and layout can differ with your device and app version.</p>",
+    "<h2>Choose a meeting point people can actually reach</h2>",
+    "<p>Suppose you and a friend are meeting at a large railway station. Searching the name of the station may select the middle of the whole building, even though there are two entrances facing different streets. Instead, zoom in until you can distinguish the public pedestrian entrance you agreed on and place the pin there. Send the link with a brief description: “Meet at the east entrance, outside the ticket hall, at 10:15.”</p>",
+    "<p>A pin identifies a point, but it does not establish that the point is accessible, open or safe to approach. Check posted access rules and current conditions. For a ride pickup, choose a permitted stopping area rather than a point in the middle of the road. See our <a href=\"/blog/airport-pickup-plan\">airport pickup planning guide</a> for arranging a meeting when an arrival time may change.</p>",
+    "<h2>Fixed pin vs live location: which should you send?</h2>",
+    "<ul><li><strong>Fixed map pin:</strong> identifies a particular destination or meeting point, such as a park gate or agreed pickup. It does not continuously track the sender.</li><li><strong>Live location:</strong> describes the location of a moving device and may continue until sharing expires or is stopped. Use it only when appropriate and with people you trust.</li></ul>",
+    "<p>Google Maps has a separate <a href=\"https://support.google.com/maps/answer/15437054?co=GENIE.Platform%3DAndroid&amp;hl=en\">real-time Location Sharing feature</a>. It can expose information beyond the current position, including recent device location and battery status. Do not turn it on when all you need to send is an address. Remember that a fixed pin can still disclose a sensitive place if you share it publicly or with the wrong recipient.</p>",
+    "<h2>What if the pin opens in the wrong place?</h2>",
+    "<ul><li>Zoom in and confirm the red marker is on the correct side of the building.</li><li>Open the copied link before sending, and check that it points to the intended place rather than a different business or your current location.</li><li>Write the entrance name or a recognizable public landmark in the message. The recipient can use their own starting point to get directions.</li><li>If a shared link does not open, send the address or landmark as a separate message and resend the link.</li></ul>",
+    "<p>Map imagery and place listings may be outdated. For a private venue or an unfamiliar address, confirm the meeting instructions with the organizer rather than relying on a marker alone.</p>",
+    "<h2>Can I share a pin if the other person has no mobile data?</h2>",
+    "<p>Send the pin before they lose coverage, and include the plain-text address and agreed meeting instructions. A link alone is not a reliable offline navigation plan. If they are traveling by car on Android, they can prepare a downloaded map in advance using our <a href=\"/blog/download-offline-maps-android\">offline Google Maps guide</a>. For a group outing, agree on another meeting time or location in case communication fails.</p>"
+  ],
+  "imageWidth": 1100,
+  "imageHeight": 619
+}
