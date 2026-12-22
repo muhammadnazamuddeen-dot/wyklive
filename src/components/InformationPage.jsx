@@ -3,10 +3,10 @@ import { siteData } from '../data/siteData';
 const googleData = 'https://policies.google.com/technologies/partner-sites';
 const googleAds = 'https://myadcenter.google.com/';
 const googleAdsPolicy = 'https://policies.google.com/technologies/ads';
-const date = 'December 21, 2026';
+const date = 'December 22, 2026';
 
 function PolicyDate() {
-  return <p className="policy-date">Effective <time dateTime="2026-12-21">{date}</time></p>;
+  return <p className="policy-date">Effective <time dateTime="2026-12-22">{date}</time></p>;
 }
 
 function AboutContent() {
@@ -25,6 +25,8 @@ function AboutContent() {
     <h2>Our journal and online tools</h2>
     <p>The <a href="/blog">Wyklive Journal</a> covers practical questions about studying, careers, technology, home life, business and everyday planning. Our guides aim to offer clear explanations, examples and useful references. Some content and illustrations are created with AI assistance and reviewed before publication.</p>
     <p>Our <a href="/tools">free online tools</a> help readers calculate, organize, plan and learn. Many work in the browser without a server account, and some save a workspace on the same device. Tool results are for general information and should be checked before important decisions.</p>
+    <h2>Editorial standards</h2>
+    <p>We aim to answer a specific reader question with actionable steps, examples and reliable references where relevant. We distinguish illustrative examples from measured results and do not claim firsthand testing unless it took place. When we materially improve an article, we keep its original publication date and identify the update.</p>
     <h2>Corrections and feedback</h2>
     <p>We welcome reports of inaccurate information, inaccessible pages or tool errors. Email <a href={'mailto:' + siteData.email}>{siteData.email}</a> with the page address and a short description. Please use fictional examples when reporting a problem involving private data.</p>
     <h2>How the site is supported</h2>
@@ -47,7 +49,7 @@ function PrivacyContent() {
     <h2>How information is used</h2>
     <p>We use enquiry information to respond, discuss requested services and coordinate projects. Technical information supports site delivery, troubleshooting and security. Tool inputs support the operation you request. Advertising partners use information as described below and in their own policies.</p>
     <h2>Google AdSense and third-party advertising</h2>
-    <p>Wyklive uses Google AdSense code and may display ads from Google and other advertising networks, including Adsterra-related banner advertising. When an ad or its script loads, Google and other third parties may place or read cookies in your browser, use web beacons, IP addresses or similar identifiers to collect information, or use cookies based on visits to this and other websites. These technologies may support personalized or non-personalized ads, frequency controls, ad measurement and abuse prevention.</p>
+    <p>Advertising is currently paused while we review the website. A Google AdSense ownership-verification meta tag and authorized-seller record remain in place. These do not load an advertising script. If Google advertising is enabled in the future, Google and its partners may use cookies, web beacons, IP addresses and similar identifiers for ad delivery, measurement, frequency controls and abuse prevention. Personalized advertising will require the relevant consent choices where applicable.</p>
     <p>Read <a href={googleData}>how Google uses information from sites and apps that use its services</a> and <a href={googleAdsPolicy}>Google’s advertising technology information</a>. You can manage Google ad personalization through <a href={googleAds}>My Ad Center</a>. See our <a href="/cookie-policy">Cookie Policy</a> for additional controls and information about local storage.</p>
     <h2>Sharing and external services</h2>
     <p>Our website is hosted through Firebase Hosting. Contact forms are submitted to <a href="https://web3forms.com/privacy">Web3Forms</a>, which processes the submission for delivery to us. Google services may provide fonts and advertising. WhatsApp is an optional external communication channel. We may share information with service providers as needed to deliver the requested service, or when necessary to comply with law or protect the website and its users. External providers may process information under their own policies and in different countries.</p>
@@ -71,13 +73,13 @@ function CookieContent() {
     <div className="cookie-types">
       <section><h3>Essential site operations</h3><p>Hosting and service providers may use technical information or identifiers to deliver pages, protect services and troubleshoot errors. Session-based storage may expire when you close the browser.</p></section>
       <section><h3>Functional browser storage</h3><p>Tools such as planners, trackers and the event gate can store workspaces or local profiles on your device so you can return to them. Those records can persist until you reset the tool or clear browser storage.</p></section>
-      <section><h3>Advertising and measurement</h3><p>Google and other advertising providers, including the existing Adsterra-related banners, may read or set cookies, use web beacons or IP addresses, and collect browser or device information for ad delivery, measuring ads, limiting repeat impressions, detecting invalid traffic and personalization where permitted. Their storage periods and identifiers vary.</p></section>
+      <section><h3>Advertising and measurement</h3><p>Advertising scripts are currently disabled. If advertising resumes, Google and its partners may use cookies, web beacons, IP addresses and browser or device identifiers for advertising and measurement. Advertising storage periods depend on the provider.</p></section>
     </div>
     <h2>How to manage your preferences</h2>
     <ul>
       <li>Use your browser’s privacy settings to block third-party cookies, review stored site data or delete cookies and local storage. Clearing site data can erase saved tool workspaces, so export a backup first.</li>
       <li>Manage Google personalized advertising through <a href={googleAds}>My Ad Center</a> and learn about <a href={googleAdsPolicy}>Google’s use of advertising cookies and related technologies</a>.</li>
-      <li>If an advertising consent message is available in your region, use its options to manage or change your preferences. Browser controls and ad personalization controls have different effects and may not prevent all advertising or technical requests.</li>
+      <li>No advertising consent selection is needed for the currently disabled advertising scripts. Before advertising resumes, we will configure the applicable consent options and a way to revisit them. Browser privacy settings and ad personalization settings have different effects and may not prevent all technical requests.</li>
       <li>Visit the relevant third-party provider’s privacy or preference pages for further choices about that provider’s use of information.</li>
     </ul>
     <p>Blocking or clearing storage may affect site features. Cookie choices do not automatically remove files that you have downloaded or exported to your device.</p>

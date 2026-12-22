@@ -46,6 +46,7 @@ export default function BlogDetail({ article }) {
           <div className="byline">
             <span>{article.author}</span>
             {article.published ? <time dateTime={article.published}>{article.date}</time> : <span>{article.date}</span>}
+            {article.modified && article.modified !== article.published && <span>Updated <time dateTime={article.modified}>{new Intl.DateTimeFormat('en-US', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(article.modified))}</time></span>}
           </div>
         </div>
         <img

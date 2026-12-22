@@ -15,6 +15,9 @@
     "<p>B costs less per liter but more per basket. To tie A, its 25 washes would need to cost 25 × 0.40, or 10. That gives you a useful target when the shop advertises a discount.</p>",
     "<h2>When the division leaves a remainder</h2>",
     "<p>A 1,000 ml bottle at 60 ml gives 16 full doses and 40 ml left. For a single trip with no extra supply, plan for 16. For a long-run comparison where you use every remaining drop of the same product, multiply price per ml by 60.</p>",
-    "<p>Check the directions for your machine and conditions. Use <a href=\"/blog/compare-grocery-unit-prices\">unit prices</a> alone when both products require the same dose.</p>"
+    "<p>Check the directions for your machine and conditions. Use <a href=\"/blog/compare-grocery-unit-prices\">unit prices</a> alone when both products require the same dose.</p>",
+    "<h2>Include the refill price and remaining detergent</h2>",
+    "<p>Imagine a 1,200 ml bottle costs 9 and you normally use 40 ml: that is 30 loads, or 0.30 per load. A refill pouch costs 7.20 for 1,000 ml at the same dose, which is 25 loads, or 0.288 per load. Round only at the final comparison. If the pouch requires a different dose, redo the calculation using its label instead of assuming it performs identically.</p>",
+    "<p>When a product is sold as tablets or pods, divide the pack price by the number of washes you can complete at the recommended dose. If your normal load requires two units, a 24-unit pack supplies 12 washes. Keep the calculation consistent with the directions for your washing machine and water conditions.</p>"
   ]
 }

@@ -16,6 +16,10 @@
     "<h2>Keep the first entry unmarked</h2>",
     "<p>For a running check, use <code>=AND(A2&lt;&gt;\"\",COUNTIF($A$2:A2,A2)&gt;1)</code>. Only the second P12 should light up. Sorting can change which copy is first, so check the accompanying dates before removing anything.</p>",
     "<p>These examples assume simple letter and number IDs. COUNTIF ignores case. If your sheet uses semicolons between arguments, replace the commas. Extend both the range and rule as the list grows.</p>",
-    "<p>See <a href=\"https://support.google.com/docs/answer/78413?hl=en\">Google’s conditional formatting examples</a> and <a href=\"/blog/freeze-google-sheets-headers\">keep the header visible</a> while reviewing long lists.</p>"
+    "<p>See <a href=\"https://support.google.com/docs/answer/78413?hl=en\">Google’s conditional formatting examples</a> and <a href=\"/blog/freeze-google-sheets-headers\">keep the header visible</a> while reviewing long lists.</p>",
+    "<h2>Highlight the whole row while checking one ID column</h2>",
+    "<p>If A contains customer IDs and B through D contain contact or order fields, set the formatting range to A2:D100. Use <code>=AND($A2&lt;&gt;\"\",COUNTIF($A$2:$A$100,$A2)&gt;1)</code>. The column lock on $A2 tells every cell in the row to check column A. The search range stays fixed. Compare the duplicated rows before deciding whether they represent repeated records or separate orders from the same customer.</p>",
+    "<h2>Troubleshoot a duplicate that stays uncolored</h2>",
+    "<ul><li>Confirm the selected range includes the row.</li><li>Check that the first reference matches the first row of the selected range.</li><li>Look for spaces in copied identifiers. On a disposable helper column, compare <code>=LEN(A2)</code> with <code>=LEN(TRIM(A2))</code>. Avoid applying changes to original IDs until you understand whether spaces are meaningful.</li><li>Check existing overlapping conditional-format rules if a different color appears.</li></ul>"
   ]
 }

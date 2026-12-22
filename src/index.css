@@ -1056,24 +1056,6 @@ footer p,
   }
 }
 
-.ad-banner {
-  width: min(728px, 100%);
-  aspect-ratio: 728 / 90;
-  container-type: inline-size;
-  overflow: hidden;
-  margin: 24px auto;
-}
-.ad-banner iframe {
-  display: block;
-  border: 0;
-  max-width: none;
-  transform-origin: top left;
-  transform: scale(calc(100cqw / 728px));
-}
-@media print {
-  .ad-banner { display: none; }
-}
-
 /* Studio information and policy pages */
 .information-page .reading-head { max-width: 760px; }
 .information-page .reading-head .eyebrow { margin-top: 0; }

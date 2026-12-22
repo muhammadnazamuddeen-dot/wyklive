@@ -15,6 +15,11 @@
     "<p>If results disappear, remove the sender first. A department mailbox may have delivered the file. Remove the file type next and try a distinctive phrase in quotation marks.</p>",
     "<h2>Was the document actually attached?</h2>",
     "<p>For a shared Drive file, try <code>has:drive</code>. To widen a search to Spam and Trash, use <code>in:anywhere</code> with the subject or sender. Treat unexpected files cautiously and <a href=\"/blog/recognize-phishing-emails-and-texts\">verify the message</a> before opening them.</p>",
-    "<p>Google’s <a href=\"https://support.google.com/mail/answer/7190?hl=en\">Gmail search operator reference</a> lists further filters. Once you find the thread, check the dates of later replies for corrected copies.</p>"
-  ]
+    "<p>Google’s <a href=\"https://support.google.com/mail/answer/7190?hl=en\">Gmail search operator reference</a> lists further filters. Once you find the thread, check the dates of later replies for corrected copies.</p>",
+    "<h2>Choose a search that matches the clue you have</h2>",
+    "<p>If you remember only an unusual word in the subject, search <code>subject:orientation has:attachment</code>. If you forwarded a spreadsheet to a colleague, try <code>in:sent filename:xlsx</code>. If the message was unusually large, <code>has:attachment larger:5M</code> can reduce the candidate list. A large message is only a clue; its size includes more than the file you want.</p>",
+    "<h2>Make sure you recover the right version</h2>",
+    "<p>Imagine you find a January workbook and a corrected February workbook with the same name. Before saving either, open the message thread, expand the individual messages and note the sender and timestamp. Rename the download with a date and keep the original attachment intact. If a shared link is no longer accessible, ask the sender to restore access or send the approved copy. Do not look for ways around access restrictions.</p>"
+  ],
+  "modified": "2026-12-22"
 }

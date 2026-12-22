@@ -15,6 +15,12 @@
     "<p><a href=\"https://support.google.com/mail/answer/2819488\">Google’s Gmail instructions</a> list 5, 10, 20 and 30 seconds. Try it with a short message to yourself first. Click Undo and check the draft before sending again.</p>",
     "<h2>What if you forgot an attachment?</h2>",
     "<p>If the window has closed, reply in the original thread with the missing file. “I left the agenda off my previous message. The attached PDF is the version for Thursday’s meeting.” Check that the file finished attaching before you send.</p>",
-    "<p>For a message containing sensitive information, follow your organization’s reporting process promptly. A correction email cannot retrieve the original. If the message is still waiting in Scheduled, use the <a href=\"/blog/schedule-gmail-change-time\">scheduled message controls</a> instead.</p>"
-  ]
+    "<p>For a message containing sensitive information, follow your organization’s reporting process promptly. A correction email cannot retrieve the original. If the message is still waiting in Scheduled, use the <a href=\"/blog/schedule-gmail-change-time\">scheduled message controls</a> instead.</p>",
+    "<h2>What Undo Send can actually recover</h2>",
+    "<p>Think of the cancellation period as a short delay before delivery. If you notice a mistake 8 seconds after pressing Send, a setting of 5 seconds would be too late, while 30 seconds gives you time to act. It does not delete an email already delivered to another inbox.</p>",
+    "<h2>Decide whether to resend or correct</h2>",
+    "<ul><li><strong>Wrong time or date:</strong> reply to the original thread with the corrected information near the beginning and identify the earlier mistake.</li><li><strong>Wrong recipient:</strong> follow your workplace procedure, particularly if the message was confidential. Do not forward the sensitive content again in an explanation.</li><li><strong>Missing attachment:</strong> keep the subject and add a short note identifying the correct version.</li></ul>",
+    "<p>For a routine check, verify recipients, attachments and dates before sending. When several people have similar display names, inspect the expanded address instead of relying on the name shown in the recipient field.</p>"
+  ],
+  "modified": "2026-12-22"
 }

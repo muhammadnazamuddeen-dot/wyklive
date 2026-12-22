@@ -15,6 +15,11 @@
     "<h2>Find one page without reopening everything</h2>",
     "<p>Open Chrome’s three-dot menu and choose History. Look through the recent entries or open the full history and search for a distinctive word from the title or the site’s domain. If you remember downloading a handout, check your <a href=\"/blog/organize-computer-files-folders\">downloads folder</a> as well.</p>",
     "<h2>The page is back but the text is missing</h2>",
-    "<p>Restoring an address does not guarantee that an unsent form will return with it. Check for a saved draft or submission receipt before sending again. For keyboard layouts and platform differences, see <a href=\"https://support.google.com/chrome/answer/157179?hl=en\">Google’s Chrome shortcut list</a>.</p>"
-  ]
+    "<p>Restoring an address does not guarantee that an unsent form will return with it. Check for a saved draft or submission receipt before sending again. For keyboard layouts and platform differences, see <a href=\"https://support.google.com/chrome/answer/157179?hl=en\">Google’s Chrome shortcut list</a>.</p>",
+    "<h2>When the missing tab belonged to a different Chrome profile</h2>",
+    "<p>If you have separate school and personal profiles, switch to the profile where you opened the page. Search its History for part of the document name or host. A recently closed window can be restored from the recently closed items list; check the window title and number of tabs before selecting it.</p>",
+    "<h2>Recovering a tab is different from recovering work</h2>",
+    "<p>For an unfinished order or application, look for a saved confirmation or account draft before trying to submit again. For an online document, open the saved document and inspect the latest version. Take note of the restored URL and keep a bookmark once you locate the right page. Chrome cannot promise to recover unsubmitted form data or a page from a session that was not recorded.</p>"
+  ],
+  "modified": "2026-12-22"
 }

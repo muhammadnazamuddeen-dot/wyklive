@@ -15,6 +15,12 @@
     "<h2>When the rest of the report turns sideways</h2>",
     "<p>For more control, place the cursor before the chart and choose Insert, Break, then Section break (next page). Add another section break after its caption. Click inside the chart section, open File and Page setup, choose Landscape and set <strong>Apply to</strong> to <strong>This section</strong>.</p>",
     "<p>Inspect the previous and following pages in print preview. If an extra blank sheet appears, look for an old page break beside the new section break before removing anything.</p>",
-    "<a href=\"https://support.google.com/docs/answer/10296604/change-page-settings-on-google-docs?hl=en\">Google’s page setup instructions</a> cover both methods. If text disappeared during editing, check <a href=\"/blog/recover-deleted-text-google-docs\">version history</a>."
-  ]
+    "<a href=\"https://support.google.com/docs/answer/10296604/change-page-settings-on-google-docs?hl=en\">Google’s page setup instructions</a> cover both methods. If text disappeared during editing, check <a href=\"/blog/recover-deleted-text-google-docs\">version history</a>.",
+    "<h2>Diagnose the result in print layout</h2>",
+    "<p>Consider a three-page project report with body text on page one, a table on page two and references on page three. Place the first section break directly before the table and the second just after its caption. Open the orientation settings with your cursor inside the table section, not inside the references. Turn on the section-break indicators from the View menu to inspect the boundaries.</p>",
+    "<h2>Check the PDF before delivering the report</h2>",
+    "<ul><li>The introduction and references should remain portrait.</li><li>The table should fit inside its landscape page margins without cutting off its right edge.</li><li>Page numbering and headers should still be appropriate after the section breaks.</li><li>Remove only unintended breaks after saving a backup of the document.</li></ul>",
+    "<p>If the table needs two landscape pages, change its layout or shorten it before trying to force the whole section onto a single page. Reducing font size until a table becomes unreadable defeats the purpose of rotating it.</p>"
+  ],
+  "modified": "2026-12-22"
 }

@@ -15,6 +15,11 @@
     "<p>A custom format such as 00000 is useful when you deliberately store a number and only want five places on screen. For codes that travel between systems, preserve the characters as text.</p>",
     "<h2>Import a CSV without guessing the width</h2>",
     "<p>In desktop Excel versions with Power Query, choose Data, From Text/CSV and Transform Data. Inspect the applied steps. Remove an automatic type change if it already stripped zeros, then set the identifier column to Text before loading.</p>",
-    "<p>Compare a short code and the longest one with the original in a plain text viewer. See <a href=\"https://support.microsoft.com/en-us/excel/keeping-leading-zeros-and-large-numbers\">Microsoft’s guidance on leading zeros</a> before importing a full <a href=\"/blog/small-shop-stocktake\">stock count</a>.</p>"
-  ]
+    "<p>Compare a short code and the longest one with the original in a plain text viewer. See <a href=\"https://support.microsoft.com/en-us/excel/keeping-leading-zeros-and-large-numbers\">Microsoft’s guidance on leading zeros</a> before importing a full <a href=\"/blog/small-shop-stocktake\">stock count</a>.</p>",
+    "<h2>A four-row import test</h2>",
+    "<p>Make a disposable CSV with four codes: 0127, 00127, 00000 and 1234567890123456. The first two must remain distinct, the third must remain five characters, and the last must retain every digit. Open the imported sheet in a separate workbook and compare each cell with the source. The formula <code>=LEN(A2)</code> helps identify a code that has become shorter.</p>",
+    "<h2>What changes when exporting back to CSV?</h2>",
+    "<p>A CSV contains values without workbook cell-format settings. Inspect the exported file in a plain-text editor before reopening it in Excel, since opening it normally may trigger another automatic conversion. Keep a separate XLSX working copy with the identifier column formatted as text. For a large import, test with a few representative rows before replacing the production file.</p>"
+  ],
+  "modified": "2026-12-22"
 }

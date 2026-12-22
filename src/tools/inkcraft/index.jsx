@@ -69,6 +69,7 @@ export default function Inkcraft() {
   }, []);
   return (
     <div ref={container} className="inkcraft">
+      <p className="ink-guide-tip">Use Inkcraft for your own notes, stationery and creative layouts. It simulates handwriting and scanned paper digitally. Do not use exported pages to impersonate someone, falsify documents or submit work in violation of academic rules.</p>
       <HandwritingGuide />
       <div className="ink-toolbar">
         <p role="status">{status === 'failed' ? 'Could not load the handwriting engine. Reload this page to try again.' : status === 'loading' ? 'Loading pen strokes…' : 'Your text stays in this browser.'}</p>
