@@ -353,3 +353,12 @@ test('submitted work and overruns never offset other homework',()=>{
   assert.equal(summary,'1 overdue · 1h 1m remaining · 2h 48m worked · 2 open')
   assert.deepEqual(list.map(x=>x.id),[2,1,0])
 })
+
+test('a new assignment starts with zero minutes worked and can be saved without extra input',()=>{
+  const row={...deadline('study','2026-12-22'),name:'Essay',group:'English',plan:'45'}
+  assert.equal(row.actual,'0')
+  const save={...board('study'),rows:[row]}
+  checkBoard('study',save)
+  assert.match(overview(save,row.due).summary,/0h 45m remaining/)
+  assert.equal(deadline('gifts',row.due).actual,'')
+})

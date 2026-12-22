@@ -1,6 +1,7 @@
 import { useState } from 'react';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight, Search } from 'lucide-react';
 import { siteData } from '../data/siteData';
+import { filterJournal } from '../data/journalSearch';
 
 const categories = [
   'All',
@@ -8,12 +9,13 @@ const categories = [
 ];
 export default function Blog({ limit }) {
   const [category, setCategory] = useState('All');
+  const [query, setQuery] = useState('');
+  const reset = () => { setQuery(''); setCategory('All'); };
   const articles = limit
     ? siteData.articles.slice(0, limit)
-    : siteData.articles.filter(
-        (article) => category === 'All' || article.category === category,
-      );
+    : filterJournal(siteData.articles, category, query);
   const Heading = limit ? 'h2' : 'h1';
+  const CardHeading = limit ? 'h3' : 'h2';
   return (
     <section
       id="blog"
@@ -41,6 +43,12 @@ export default function Blog({ limit }) {
           )}
         </div>
         {!limit && (
+          <>
+          <div className="journal-search">
+            <label htmlFor="journal-query"><Search size={18} aria-hidden="true" /> Search articles</label>
+            <input id="journal-query" type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder="Search by topic or keyword" />
+            <button type="button" onClick={reset} disabled={!query && category === 'All'}>Clear filters</button>
+          </div>
           <div
             className="filters"
             role="group"
@@ -56,7 +64,10 @@ export default function Blog({ limit }) {
               </button>
             ))}
           </div>
+          <p className="journal-count" role="status">{articles.length} of {siteData.articles.length} articles</p>
+          </>
         )}
+        {!articles.length && <p className="journal-empty">No matching articles. Try a different search or <button type="button" onClick={reset}>show all articles</button>.</p>}
         <div className="article-grid">
           {articles.map((article, index) => (
             <article className="article-card" key={article.slug}>
@@ -72,7 +83,7 @@ export default function Blog({ limit }) {
                   {article.category}
                   <span>{article.readTime}</span>
                 </div>
-                <h3>{article.title}</h3>
+                <CardHeading>{article.title}</CardHeading>
               </a>
               <p>{article.excerpt}</p>
             </article>

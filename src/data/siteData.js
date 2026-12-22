@@ -87,6 +87,7 @@ export const siteData = {
       excerpt: "A good website works like your best shop assistant. It answers questions, builds trust and helps people contact you day and night. Here is how it works.",
       category: "Website",
       date: "December 10, 2026",
+      modified: "2026-12-22",
       readTime: "7 min read",
       author: "Muhammad Nazam Ud deen",
       thumbnail: "/journal/photo-1551288049-bebda4e38f71.webp",
@@ -109,7 +110,7 @@ export const siteData = {
           <li><strong>Your name, phone number and location.</strong> A business that hides its contact details looks like it has something to hide.</li>
           <li><strong>Simple reviews or kind words from customers.</strong> Even three honest lines from real customers help more than a page of promises.</li>
         </ul>
-        <p>I have seen small businesses double their enquiries just by adding real photos and a clear phone number at the top of the page. Nothing fancy. Just honest and easy to find.</p>
+        <p>To see whether a change helps, record actual enquiries before and after making it. Compare periods with similar traffic, and check whether visitors can find the number and submit the form on a phone. A change in enquiries may have several causes, so avoid attributing it to a redesign without evidence.</p>
         <h2>Third, it has to make contacting you easy</h2>
         <p>This is where most small business websites fail. A visitor likes what they see, they want to ask a question, and then they cannot find how to reach you. The contact page is buried. The form asks for ten fields. The phone number is a tiny link at the bottom. So they leave, and they call the next business instead.</p>
         <p>Make it stupidly easy:</p>
@@ -362,6 +363,7 @@ export const siteData = {
     {
       id: 6,
       slug: "website-mistakes-that-lose-customers",
+      modified: "2026-12-22",
       title: "Website Mistakes That Lose Customers (And How to Fix Them)",
       excerpt: "Most websites lose customers not because they look bad, but because they are slow, confusing or hard to contact. Here are the mistakes to fix first today.",
       category: "Website",
@@ -372,7 +374,7 @@ export const siteData = {
       iconName: "Sparkles",
       content: `
         <p>Here is a painful truth about websites. Most businesses do not lose customers because their website looks ugly. They lose customers because of small, fixable mistakes. A slow page. A hidden phone number. Words nobody understands. A form that asks too much.</p>
-        <p>I have looked at a lot of small business websites, and the same mistakes come up again and again. The good news is that every one of them can be fixed, and most of them do not cost much to fix. This post lists the mistakes that cost you the most customers, in order, so you can fix the worst one first.</p>
+        <p>Start with a visitor trying to complete one task on a phone, such as checking the service area or sending a message. The issues below are a checklist, not a measured ranking of causes. Prioritize any problem that prevents the task from being completed.</p>
         <h2>1. Your website is too slow</h2>
         <p>This is the biggest one. If your website takes more than a few seconds to load, people leave before they even see it. They do not wait. They go back to Google and click the next business.</p>
         <p>Slow websites are usually slow for simple reasons: huge photos that were never resized, too many extra features, or cheap hosting that cannot handle visitors. Ask your developer to check your loading time on a phone, using a normal mobile connection, not fast office Wi-Fi. If it is slow, fixing the photos alone often makes a big difference.</p>

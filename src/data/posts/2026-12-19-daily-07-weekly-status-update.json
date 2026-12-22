@@ -15,6 +15,10 @@
     "<p>The split matters. Saying “34 people registered” could prompt a colleague to send directions to four people who do not yet have seats.</p>",
     "<h2>When there’s no decision to make</h2>",
     "<p>Use a line such as “The workshop is on schedule for Thursday. No reply needed.” Include a link to the latest file and the next checkpoint. Skip routine activity like “sent emails” unless the replies changed the plan.</p>",
-    "<p>Move approved changes into a <a href=\"/blog/project-decision-log\">decision log</a> so next week’s update can begin with the new situation.</p>"
-  ]
+    "<p>Move approved changes into a <a href=\"/blog/project-decision-log\">decision log</a> so next week’s update can begin with the new situation.</p>",
+    "<h2>Use the same update to surface a slipping deadline</h2>",
+    "<p>Imagine the venue has not confirmed Room B by Monday. Instead of reporting “still waiting,” write: “At risk: room decision due today. If we have no confirmation by 2 p.m., registration will remain capped at 30. Noor will notify the waiting list.” This identifies the consequence, the cutoff and who will act. Do not turn a proposed fallback into a confirmed decision.</p>",
+    "<p>Before sending, read the update from the recipient’s perspective. Can they open the linked file with their existing access? Is there a date next to every requested decision? Is the number of confirmed guests distinct from the number of requests? For a recurring report, keep the previous update in the project folder so the team can see which items closed and why.</p>"
+  ],
+  "modified": "2026-12-22"
 }

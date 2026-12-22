@@ -4,7 +4,7 @@ export const stages={
   study:['To do','In progress','Ready','Submitted']
 }
 export const start=kind=>({version:1,kind,rows:[]})
-export const entry=(kind,due)=>({name:'',group:'',due,note:'',stage:stages[kind][0],plan:'',actual:''})
+export const entry=(kind,due)=>({name:'',group:'',due,note:'',stage:stages[kind][0],plan:'',actual:kind==='study'?'0':''})
 const money=s=>typeof s==='string'&&/^\d{1,7}(\.\d{1,2})?$/.test(s)
 const minutes=s=>typeof s==='string'&&/^\d{1,5}$/.test(s)
 const cents=s=>Math.round(Number(s)*100)

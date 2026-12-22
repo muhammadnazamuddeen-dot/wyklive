@@ -15,6 +15,10 @@
     "<ol><li>Select D2 through D200 on Orders. Leave D1 for the heading.</li><li>In the validation rule, check that the destination is Orders!D2:D200.</li><li>Set the source to Lists!A2:A4 and click Done.</li><li>Choose Packed in D2 and check the menu in D200 as well.</li></ol>",
     "<h2>Why a new option may be missing</h2>",
     "<p>If you add “Returned” in Lists A5, the original range still ends at A4. Extend it to A5 and check the menu again. When replacing a label, inspect existing orders too. A renamed option can leave older cells with a different spelling.</p>",
-    "<p>For a short list that belongs to one column, the basic Dropdown criterion lets you enter choices directly. Compare both methods in <a href=\"https://support.google.com/docs/answer/186103?hl=en\">Google’s dropdown instructions</a>. For long order lists, <a href=\"/blog/freeze-google-sheets-headers\">keep the header visible</a> while you check rows.</p>"
-  ]
+    "<p>For a short list that belongs to one column, the basic Dropdown criterion lets you enter choices directly. Compare both methods in <a href=\"https://support.google.com/docs/answer/186103?hl=en\">Google’s dropdown instructions</a>. For long order lists, <a href=\"/blog/freeze-google-sheets-headers\">keep the header visible</a> while you check rows.</p>",
+    "<h2>Decide what should happen with unexpected entries</h2>",
+    "<p>A controlled status list is useful only if people know whether free text is allowed. Try entering “Sent” into D3 while the source contains only New, Packed and Collected. The usual validation behavior rejects values outside the list. For a temporary migration, the advanced rule option can instead warn users, but that leaves the sheet able to contain values that your reports may not recognize.</p>",
+    "<p>Test an empty cell and an old value before rolling out the rule to hundreds of rows. If a report counts Packed records, inspect existing spellings and decide how to handle blanks or obsolete labels. Keep a short note beside the source list explaining who may change it. A dropdown controls valid choices; it does not restrict someone’s file permissions.</p>"
+  ],
+  "modified": "2026-12-22"
 }

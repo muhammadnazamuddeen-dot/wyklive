@@ -15,6 +15,10 @@
     "<p>You need 300 more, or 60 per payday. Putting away 30 each time would leave you with 210 including the starting balance. Once the bill is paid, a full twelve-payday cycle at the same price would require 30 per deposit.</p>",
     "<h2>Keep separate promises separate</h2>",
     "<p>If a second expense needs 90 over three paydays, record it on another line. The combined amount is 90 for those three paydays, then 60 for the remaining two. A single account balance can hide which bill the money belongs to.</p>",
-    "<p>Check the actual renewal quote when it arrives. Recalculate with your remaining deposits and update your <a href=\"/blog/track-weekly-household-expenses\">household expense record</a> so money you moved between accounts does not also appear as a purchase.</p>"
-  ]
+    "<p>Check the actual renewal quote when it arrives. Recalculate with your remaining deposits and update your <a href=\"/blog/track-weekly-household-expenses\">household expense record</a> so money you moved between accounts does not also appear as a purchase.</p>",
+    "<h2>Adjust a deposit plan after a missed payday</h2>",
+    "<p>In the 360 renewal example, suppose May and June each contribute 60, bringing the reserve from 60 to 180, but July contributes nothing. With two deposits remaining before the bill is due, the remaining 180 requires 90 each time. If that no longer fits the household budget, revise the plan using the actual due date and distinguish essential bills from optional renewals.</p>",
+    "<p>Use a record with the bill name, expected amount, due date, current reserve and remaining deposit dates. When a renewal price changes, keep the old estimate visible in your notes and recalculate the balance. Avoid counting the same transfer as both a saved amount and an expense before the bill is paid.</p>"
+  ],
+  "modified": "2026-12-22"
 }

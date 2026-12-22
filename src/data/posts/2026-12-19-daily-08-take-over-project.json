@@ -15,6 +15,10 @@
     "<p>Open the shared folder using your own account. Confirm you can find the source artwork and save a test copy in the agreed location. Ask the administrator for any missing access through the normal process.</p>",
     "<h2>Find the promises nobody wrote down</h2>",
     "<ul><li>What does the client expect to see at the next check-in?</li><li>Which deadline depends on someone outside the team?</li><li>What have we already ruled out, and why?</li><li>Who needs a message if the date changes?</li></ul>",
-    "<p>Send a short recap naming the responsible person and date for each open item. Keep unresolved questions separate from confirmed commitments. A <a href=\"/blog/vacation-handover-notes\">temporary handover</a> also needs a date for returning responsibility.</p>"
-  ]
+    "<p>Send a short recap naming the responsible person and date for each open item. Keep unresolved questions separate from confirmed commitments. A <a href=\"/blog/vacation-handover-notes\">temporary handover</a> also needs a date for returning responsibility.</p>",
+    "<h2>Create an ownership map during the handover</h2>",
+    "<p>Use a small table with the fields deliverable, current version, next approver, deadline and blocked by. For the conference site, it could read: homepage — preview link — conference chair — Thursday noon — sponsor logo approval. Confirm with the chair that this is their next decision. This is more helpful than inheriting a long list of tasks with no context.</p>",
+    "<p>During the first week, test the normal publishing or approval process using a non-production draft. Locate the recovery or rollback instructions before changing a live system. Ask the outgoing lead to flag unusual steps or seasonal tasks that a normal handover might miss. Arrange a final question session with a specific date, and tell the team which contact now owns each type of request.</p>"
+  ],
+  "modified": "2026-12-22"
 }

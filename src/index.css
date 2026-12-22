@@ -521,12 +521,34 @@ footer a:hover,
   font-weight: 400;
   letter-spacing: 0.04em;
 }
+.article-card h2 {
+  font: inherit;
+  font-size: clamp(1.18rem, 1.65vw, 1.6rem);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+.article-card a:hover h2,
 .article-card a:hover h3 {
   text-decoration: underline;
 }
 .article-card p {
   font-size: 0.94rem;
 }
+.journal-search {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+.journal-search label { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; }
+.journal-search input { flex: 1 1 240px; min-width: 0; max-width: 100%; padding: 10px 14px; border: 1px solid var(--muted); border-radius: 8px; background: white; }
+.journal-search button { padding: 10px 14px; border: 1px solid var(--rule); border-radius: 8px; }
+.journal-search button:disabled { opacity: .55; cursor: default; }
+.journal-count { margin: -10px 0 24px; color: var(--muted); }
+.journal-empty { margin: 24px 0; }
+.journal-empty button { text-decoration: underline; font-weight: 700; }
 .filters {
   display: flex;
   flex-wrap: wrap;

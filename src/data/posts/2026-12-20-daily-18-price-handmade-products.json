@@ -15,6 +15,10 @@
     "<p>If a hypothetical marketplace takes 10% of the selling price and you want $5 left after costs, divide $22 by 0.90. At $24.45, a fee rounded to $2.45 leaves $22. That covers the $17 cost and $5 surplus.</p>",
     "<h2>Markup and margin answer different questions</h2>",
     "<p>Without fees, adding 25% to $20 gives a $25 price. The $5 surplus is 20% of that selling price. Decide which percentage you mean before copying a pricing rule.</p>",
-    "<p>Use your actual fees, delivery costs and selling time. See <a href=\"https://www.etsy.com/seller-handbook/article/1106022743419\">Etsy’s pricing guidance</a>. At a <a href=\"/blog/craft-fair-table-display\">craft fair</a>, spread stall costs over expected sales and check what happens if you sell half as much.</p>"
-  ]
+    "<p>Use your actual fees, delivery costs and selling time. See <a href=\"https://www.etsy.com/seller-handbook/article/1106022743419\">Etsy’s pricing guidance</a>. At a <a href=\"/blog/craft-fair-table-display\">craft fair</a>, spread stall costs over expected sales and check what happens if you sell half as much.</p>",
+    "<h2>Run a second estimate for fewer saleable pieces</h2>",
+    "<p>In the mug example, six saleable pieces instead of eight raise the batch cost per mug from $15 to $20. With a $2 box, a desired $5 surplus and a hypothetical 10% percentage fee, the price estimate becomes $27 divided by 0.90, or $30. If customers pay $24.45 instead, the surplus is close to zero under those assumptions.</p>",
+    "<p>Keep separate lines for costs per batch, costs per sale and percentage fees. Fixed transaction fees belong in the amount you need to recover before dividing by the retained percentage. If different marketplaces calculate charges on shipping or taxes, use their actual fee bases rather than assuming one universal formula. Treat your worksheet as a pricing estimate, not a guarantee of demand or profit.</p>"
+  ],
+  "modified": "2026-12-22"
 }
