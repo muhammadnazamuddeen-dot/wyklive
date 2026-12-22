@@ -15,6 +15,10 @@
     "<p>That takes up space on a small laptop. If you control the layout, move the title and dates to a separate overview tab and put the field names on the first row. Check any formulas that depend on the old layout before moving data.</p>",
     "<h2>Fix a sheet that barely scrolls</h2>",
     "<p>Use <strong>View → Freeze</strong> and choose no rows or no columns for the affected direction. Then add back only the labels you need. Google documents the controls in its <a href=\"https://support.google.com/docs/answer/9060449?hl=en\">Sheets guide to freezing rows and columns</a>.</p>",
-    "<p>Freezing changes what stays visible. It leaves cells editable. For a <a href=\"/blog/manage-university-group-project\">shared project list</a>, agree on who updates each column before handing out editing access.</p>"
-  ]
+    "<p>Freezing changes what stays visible. It leaves cells editable. For a <a href=\"/blog/manage-university-group-project\">shared project list</a>, agree on who updates each column before handing out editing access.</p>",
+    "<h2>Choose what needs to remain visible horizontally</h2>",
+    "<p>In a grade sheet, column A might contain the student identifier and column B the student name, with assignments stretching across C to Z. Freeze two columns if both labels are necessary. Test by scrolling to an assignment near the end; return to the first column and check that the corresponding row has not changed. On a narrow display, one identifier column may leave more space for the scores.</p>",
+    "<p>Freezing is not the same as protecting cells or making a printed header repeat. It only changes the spreadsheet view. If you need a printed copy with labels on every page, inspect the print settings and preview the output rather than assuming the on-screen view will carry over. If you only want to hide a long section temporarily, grouping may be more appropriate.</p>"
+  ],
+  "modified": "2026-12-22"
 }

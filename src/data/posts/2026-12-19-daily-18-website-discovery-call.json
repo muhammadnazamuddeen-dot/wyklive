@@ -15,6 +15,10 @@
     "<p>Now ask who keeps dimensions current. A single size chart and a catalog with independently updated product options require different amounts of work.</p>",
     "<h2>Questions to settle before estimating</h2>",
     "<ul><li>Which existing pages must customers still be able to reach?</li><li>Who supplies approved photos, dimensions and descriptions?</li><li>Where should each request go, and who tests that it arrives?</li><li>Who can approve the final version?</li></ul>",
-    "<p>Close with a playback. “We’ll prototype one table page and its inquiry form. You’ll supply sizes for three examples by Tuesday. Catalog migration remains unpriced until we see the export.” Use the agreed boundaries in your <a href=\"/blog/write-client-quote\">client quote</a>.</p>"
-  ]
+    "<p>Close with a playback. “We’ll prototype one table page and its inquiry form. You’ll supply sizes for three examples by Tuesday. Catalog migration remains unpriced until we see the export.” Use the agreed boundaries in your <a href=\"/blog/write-client-quote\">client quote</a>.</p>",
+    "<h2>Turn answers into acceptance criteria</h2>",
+    "<p>For the furniture store, write down what success will look like without promising a search ranking: a visitor can find product dimensions, choose a finish, and submit an inquiry that identifies the product. The shop receives a test inquiry and can update one example dimension without editing code. Agree who will perform these checks and where the approved product data will come from.</p>",
+    "<p>Record unresolved questions in the proposal rather than hiding them in a fixed estimate. Example: inventory integration — owner to provide export; estimate excludes data cleanup until reviewed. Set a short follow-up to confirm these points. Do not ask for production passwords in a discovery call; discuss a controlled account invitation or a sanitized export when access becomes necessary.</p>"
+  ],
+  "modified": "2026-12-22"
 }

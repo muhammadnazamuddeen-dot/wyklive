@@ -15,6 +15,10 @@
     "<p>These messages ask for changing details instead of promising a time that may no longer be available. Avoid saving passwords, personal records or anything you would regret inserting into the wrong chat.</p>",
     "<h2>Test the boundary between words</h2>",
     "<p>Open Notes, type the shortcut and press space. Read the expanded sentence, then try it in the middle of a longer message. If normal typing triggers a reply, give the shortcut an unusual prefix and edit the entry in Text Replacement.</p>",
-    "<p>Keep shortcuts short enough to remember and distinct enough to recognize. Check <a href=\"https://support.apple.com/guide/iphone/iph6d01d862/ios\">Apple’s text replacement guide</a> for the keyboard controls. For a message that needs more judgment, adapt a <a href=\"/blog/out-of-stock-customer-email\">customer email</a> before sending.</p>"
-  ]
+    "<p>Keep shortcuts short enough to remember and distinct enough to recognize. Check <a href=\"https://support.apple.com/guide/iphone/iph6d01d862/ios\">Apple’s text replacement guide</a> for the keyboard controls. For a message that needs more judgment, adapt a <a href=\"/blog/out-of-stock-customer-email\">customer email</a> before sending.</p>",
+    "<h2>Manage shortcuts without the keyboard open</h2>",
+    "<p>Go to Settings → General → Keyboard → Text Replacement. Open a saved entry to revise it, or use the editing controls to remove it. This is useful when a keyboard has no globe key. Try a phrase containing a comma or greeting in Notes before using it in customer conversations. Avoid replacing short everyday words, names or initials because they may expand unexpectedly.</p>",
+    "<p>If an entry does not expand, test it with the built-in keyboard and a new text field. Check the exact shortcut spelling in Settings. A third-party keyboard or a specialized form may handle input differently. If the replacement only fails in one app, keep the phrase in a note instead of repeatedly creating duplicate shortcuts.</p>"
+  ],
+  "modified": "2026-12-22"
 }

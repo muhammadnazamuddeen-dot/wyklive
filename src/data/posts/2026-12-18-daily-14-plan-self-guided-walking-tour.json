@@ -15,6 +15,10 @@
     "<p>Suppose the legs take 12, 18, 15 and 17 minutes. The total is 62 minutes, with just three minutes beyond the buffer. An interesting side street can replace a viewpoint if you want to linger.</p>",
     "<h2>Choose a point to turn back</h2>",
     "<p>Mark a shortcut from the market to the finish. If you leave the market at 11:20 and need 25 minutes to return directly, take that route to protect your buffer.</p>",
-    "<p>Check opening hours, public access, steps and crossings before setting off. Save addresses and a screenshot of the route. When you <a href=\"/blog/download-offline-maps-android\">download an offline map</a>, check which directions remain available without a connection.</p>"
-  ]
+    "<p>Check opening hours, public access, steps and crossings before setting off. Save addresses and a screenshot of the route. When you <a href=\"/blog/download-offline-maps-android\">download an offline map</a>, check which directions remain available without a connection.</p>",
+    "<h2>Make a route card that works without a signal</h2>",
+    "<p>Write three columns in a note: landmark, planned departure, and alternative. For example, market — 10:52 — walk straight to station if crowded; viewpoint — 11:15 — skip if steep stairs are the only access; station — 11:45 — buffer until noon. Add the actual street names and accessible entrances from your map. A photo of the station exit is more useful than a list of vague place names.</p>",
+    "<p>Check the distances between locations, not just the overall length. A 2 km route with a long climb and a crowded crossing can require more time than a flat route of the same length. Choose a shorter alternative for children, companions with limited mobility or poor weather. Never rely on a shortcut through private land.</p>"
+  ],
+  "modified": "2026-12-22"
 }

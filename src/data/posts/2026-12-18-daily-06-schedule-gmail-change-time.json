@@ -15,6 +15,10 @@
     "<p>Return to Scheduled and open the entry to verify the recipient, attachment and new time. If you started a second message earlier, compare the two before removing the obsolete scheduled copy.</p>",
     "<h2>If Scheduled looks empty</h2>",
     "<p>Check which Google account is open. Search Sent for the subject before creating a replacement. A message already sent cannot be moved back into the schedule by this procedure. Check Drafts too, especially if you canceled delivery and closed the editor.</p>",
-    "<p><a href=\"https://support.google.com/mail/answer/9214606?hl=en\">Google’s scheduling instructions</a> note that delivery can occur a few minutes late. Allow margin for a deadline. If the agenda is buried in another thread, try these <a href=\"/blog/find-gmail-attachments\">attachment searches</a>.</p>"
-  ]
+    "<p><a href=\"https://support.google.com/mail/answer/9214606?hl=en\">Google’s scheduling instructions</a> note that delivery can occur a few minutes late. Allow margin for a deadline. If the agenda is buried in another thread, try these <a href=\"/blog/find-gmail-attachments\">attachment searches</a>.</p>",
+    "<h2>Changing a scheduled message on a phone</h2>",
+    "<p>In the Gmail mobile app, open the menu and select Scheduled. Choose the message and cancel its scheduled send. Reopen the resulting draft, make your changes and use the compose menu to schedule it again. Google’s <a href=\"https://support.google.com/mail/answer/9214606?co=GENIE.Platform%3DAndroid&amp;hl=en\">Android scheduling instructions</a> describe the same draft-based workflow. Check Google’s device-specific guide if your interface differs.</p>",
+    "<p>If the original message announces a deadline, inspect the subject, body, attachments and any linked documents before rescheduling. For an international team, include the meeting’s time zone in the body as well as selecting the correct delivery time. A scheduled delivery time is not proof the recipient has read it. For truly urgent updates, use the agreed urgent communication channel.</p>"
+  ],
+  "modified": "2026-12-22"
 }
