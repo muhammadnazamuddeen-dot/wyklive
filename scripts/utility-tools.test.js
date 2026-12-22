@@ -362,3 +362,14 @@ test('a new assignment starts with zero minutes worked and can be saved without 
   assert.match(overview(save,row.due).summary,/0h 45m remaining/)
   assert.equal(deadline('gifts',row.due).actual,'')
 })
+
+test('quote and event backups reject unknown fields at workspace and row levels',()=>{
+  for (const kind of ['quote','event']) {
+    const row={label:'Sample',units:'1',detail:kind==='quote'?'2':'Lead'}
+    const data={...blank(kind),rows:[row]}
+    assert.doesNotThrow(()=>build(kind,data))
+    assert.throws(()=>build(kind,{...data,unexpected:'x'.repeat(260000)}))
+    assert.throws(()=>build(kind,{...data,rows:[{...row,unexpected:'x'}]}))
+    assert.throws(()=>build(kind,{...data,rows:[null]}))
+  }
+})

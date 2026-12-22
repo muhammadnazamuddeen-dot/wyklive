@@ -15,6 +15,10 @@
     "<p>A $90 monthly pass valid for all of B’s journeys changes the cash difference to $6. It ties individual fares at 18 days and saves money from day 19. If two office days become remote, the saving disappears.</p>",
     "<h2>Include the parts outside the train</h2>",
     "<p>Time the walk to the stop, the usual wait and the last stretch from the station. Check the evening schedule separately, especially if the job finishes after peak service. A <a href=\"/blog/train-connection-time\">tight transfer</a> deserves a second calculation with the next departure.</p>",
-    "<p>For a driving option, put parking, tolls and fuel on their own lines. Label a fuel-only estimate clearly so you remember that wear and other ownership costs are outside that figure.</p>"
-  ]
+    "<p>For a driving option, put parking, tolls and fuel on their own lines. Label a fuel-only estimate clearly so you remember that wear and other ownership costs are outside that figure.</p>",
+    "<h2>Test the comparison against a realistic change in schedule</h2>",
+    "<p>Suppose Job B requires two extra office days in a month. With individual 5 return fares, the transport cost increases by 10, and the time increases by 108 minutes. A pass could keep the fare unchanged if it covers those journeys, but the extra travel time remains. Do not combine the two measures into one invented money value.</p>",
+    "<p>Record three scenarios for each job: a typical month, a month with fewer trips, and a month containing late shifts or additional trips. Include any recurring parking fees or last-mile rides you expect to need. Check the operator’s current fare rules and the employer’s confirmed office schedule before using the comparison in a decision.</p>"
+  ],
+  "modified": "2026-12-22"
 }

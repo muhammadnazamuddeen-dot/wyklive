@@ -15,6 +15,7 @@ export function useWorkspace(key,kind,blank,build){
   const [error,warn]=useState('')
   const [pending,ask]=useState(null)
   const last=useRef(null)
+  const restoreRequest=useRef(0)
   useEffect(()=>{
     try{
       last.current=localStorage.getItem(key)
@@ -27,6 +28,8 @@ export function useWorkspace(key,kind,blank,build){
     }catch{status(last.current===null?'Temporary only':'Unreadable save')}
   },[key,kind,build])
   function change(next,record=true,repair=false){
+    if(mode==='Loading')return false
+    restoreRequest.current++
     try{build(kind,next)}catch(e){warn(e.message);return false}
     if(record) undo(data)
     set(next)
@@ -49,13 +52,15 @@ export function useWorkspace(key,kind,blank,build){
     const file=e.target.files[0]
     e.target.value=''
     if(!file)return
+    const request=++restoreRequest.current
     try{
       if(file.size>250000)throw Error()
       const saved=JSON.parse(await file.text())
+      if(request!==restoreRequest.current)return
       build(kind,saved)
       ask({next:saved,label:'Replace this workspace with '+saved.rows.length+' backup rows?'})
       warn('')
-    }catch{warn('Invalid backup. Choose a matching JSON file under 250 KB. Your work is unchanged.')}
+    }catch{if(request===restoreRequest.current)warn('Invalid backup. Choose a matching JSON file under 250 KB. Your work is unchanged.')}
   }
   return {data,previous,mode,error,warn,pending,ask,last,change,restore}
 }

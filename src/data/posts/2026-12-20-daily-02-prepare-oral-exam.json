@@ -15,6 +15,10 @@
     "<p>Now the examiner asks whether every urgent request should wait behind routine ones. You can explain why a priority queue might suit that situation and what rule would break a tie. You’ve moved from recalling a definition to defending a design.</p>",
     "<h2>How to recover when you lose the thread</h2>",
     "<p>Pause and name the part you know. “I understand the insertion step. Could I draw what happens on removal?” If a key term is ambiguous, ask which interpretation the examiner intends. Acknowledge a gap instead of inventing an answer.</p>",
-    "<p>For a solo rehearsal, record one minute, listen once and write a harder follow-up. Bring unresolved questions to <a href=\"/blog/professor-office-hours\">office hours</a>. Check whether your actual exam permits diagrams or notes before relying on either.</p>"
-  ]
+    "<p>For a solo rehearsal, record one minute, listen once and write a harder follow-up. Bring unresolved questions to <a href=\"/blog/professor-office-hours\">office hours</a>. Check whether your actual exam permits diagrams or notes before relying on either.</p>",
+    "<h2>Practice a follow-up that changes the example</h2>",
+    "<p>Write three prompts per topic: define the idea, explain a small example, and describe a case where it would not fit. For a stack, demonstrate pushing A then B, removing B and checking what remains. Then explain why a queue might be more appropriate for requests that should be handled in arrival order. This checks understanding rather than the order of memorized sentences.</p>",
+    "<p>Ask your practice partner to note where you needed hints. After the round, review those concepts and write a fresh example instead of rehearsing the same answer verbatim. Confirm the format and any allowed aids with the instructor, and treat practice feedback as evidence of what to work on rather than a prediction of your grade.</p>"
+  ],
+  "modified": "2026-12-22"
 }

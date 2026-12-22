@@ -15,6 +15,10 @@
     "<p>That means 66 divided by 4, or 16.5 mugs. Round up to 17, then to three complete cases of six. At 18 mugs the order brings in 216 and leaves 46 after variable costs and order handling. This example assumes the buyer covers freight separately.</p>",
     "<h2>Can buyers mix designs?</h2>",
     "<p>If every finish has the same costs, three assorted cases may work. If a premium glaze leaves only 2 per mug, 18 premium mugs leave just 10 after handling. Reprice that finish or set its own minimum.</p>",
-    "<p>Distinguish the opening order, reorder minimum and case size in your <a href=\"/blog/write-client-quote\">written quote</a>. Recheck the calculation when packaging, labor or shipping terms change.</p>"
-  ]
+    "<p>Distinguish the opening order, reorder minimum and case size in your <a href=\"/blog/write-client-quote\">written quote</a>. Recheck the calculation when packaging, labor or shipping terms change.</p>",
+    "<h2>Check the minimum when buyers mix different margins</h2>",
+    "<p>In the studio example, twelve standard mugs contributing 4 each and six premium mugs contributing 2 each produce 60 in total contribution. After the 26 order-handling cost, 34 remains. That falls short of the desired 40 even though the buyer ordered 18 pieces. A quantity-based minimum alone therefore does not guarantee the same contribution for every possible mix.</p>",
+    "<p>Keep a contribution worksheet showing product price, variable cost and case size, with the per-order cost separate. Test a small, typical and mixed order before quoting. Revisit the minimum when charges change, and explain any different conditions to buyers clearly. The calculation is a planning example rather than a guarantee of profit or sales.</p>"
+  ],
+  "modified": "2026-12-22"
 }

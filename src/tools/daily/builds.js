@@ -16,7 +16,7 @@ const time=n=>pad(Math.floor(n/60)%24)+':'+pad(n%60)+(n>=1440?' (+1 day)':'')
 
 export function build(kind,data) {
   check(['quote','event'].includes(kind) && data?.kind===kind && data.version===1 &&
-    Array.isArray(data.rows) && data.rows.length<=100,'Use a matching backup with up to 100 rows.')
+    Object.keys(data).length===6 && Array.isArray(data.rows) && data.rows.length<=100,'Use a matching backup with up to 100 rows.')
   const {rows,title,notes,setting}=data
   const quote=kind==='quote'
   check(field(title,90) && field(notes,300),'Check the title and notes.')
@@ -25,7 +25,7 @@ export function build(kind,data) {
   const start=quote?0:Number(setting.slice(0,2))*60+Number(setting.slice(3))
   let total=0
   const lines=rows.map(row=>{
-    check(field(row?.label,100,true) && field(row.detail,60) && field(row.units,4) && /^[1-9]\d{0,3}$/.test(row.units),
+    check(row && Object.keys(row).length===3 && field(row.label,100,true) && field(row.detail,60) && field(row.units,4) && /^[1-9]\d{0,3}$/.test(row.units),
       'Enter a name and a whole number from 1 to 9999 without leading zeros.')
     const {label,detail,units}=row
     if (quote) {

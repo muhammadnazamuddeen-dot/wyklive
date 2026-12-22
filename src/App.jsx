@@ -1,4 +1,3 @@
-import Tools from './components/Tools';
 import { useEffect } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
@@ -21,7 +20,7 @@ import CleaningWebsites from './components/CleaningWebsites';
 import ServicePage from './components/ServicePage';
 import { servicePages, servicePath } from './data/servicePages';
 
-export default function App({ pathname = window.location.pathname }) {
+export default function App({ pathname = window.location.pathname, Tools }) {
   const requested = pathname.replace(/\/+$/, '') || '/';
   const article = siteData.articles.find(
     (item) => requested === '/blog/' + item.slug,
@@ -92,7 +91,7 @@ export default function App({ pathname = window.location.pathname }) {
         {['/about', '/privacy-policy', '/cookie-policy'].includes(path) && <InformationPage path={path} />}
         {path === '/blog' && <Blog />}
         {article && <BlogDetail article={article} />}
-        {toolsPage && <Tools path={path} />}
+        {toolsPage && Tools && <Tools path={path} />}
         {!["/privacy-policy", "/cookie-policy"].includes(path) && <ProjectInquiry standalone={path === '/contact'} />}
       </main>
       <Footer />
