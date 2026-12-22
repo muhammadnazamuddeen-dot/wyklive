@@ -15,6 +15,10 @@
     "<p>For example, suppose you moved a rook to an open file and your opponent immediately captured a loose bishop. Rewind one move. What had the rook been guarding? Try moving the bishop first. Now look for a check, capture or threat available to the other side after each choice.</p>",
     "<h2>Save one position for tomorrow</h2>",
     "<p>Keep a diagram with the side to move marked. Write a question on the back such as “Which piece loses protection if this rook moves?” A label like “bad rook move” gives away too much.</p>",
-    "<p>If you later consult an engine, compare its proposed reply with your written prediction. Add the missed idea to a <a href=\"/blog/exam-mistake-log\">mistake log</a> and replay the position from both sides before your next game.</p>"
-  ]
+    "<p>If you later consult an engine, compare its proposed reply with your written prediction. Add the missed idea to a <a href=\"/blog/exam-mistake-log\">mistake log</a> and replay the position from both sides before your next game.</p>",
+    "<h2>Make separate notes for calculation and judgment</h2>",
+    "<p>On a sheet, record the move number, your intended line, the reply played and the reason you selected the move. If the expected reply was illegal, check the board setup and notation first. If your predicted line was possible but you preferred it for the wrong reason, write a positional question rather than treating it as a missed tactic.</p>",
+    "<p>Keep the result out of the assessment: a winning game may contain an overlooked threat, and a loss may contain several sound decisions. At your next practice session, select one position and calculate two candidate moves with the opponent’s reply before looking at the old notes. This tests whether you can recognize the problem rather than remember a move.</p>"
+  ],
+  "modified": "2026-12-22"
 }

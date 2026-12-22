@@ -2,6 +2,7 @@ import { build } from 'vite';
 import { access, mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 import { join, dirname } from 'node:path';
+import { createHash } from 'node:crypto';
 
 function escapeHtml(value) {
   return value.replaceAll('&', '&amp;').replaceAll('"', '&quot;')
@@ -41,7 +42,24 @@ try {
   const titles = new Set();
   const descriptions = new Set();
   await mkdir('dist/blog', { recursive: true });
-  for (const page of renderPages()) {
+  const renderedPages = [...renderPages()];
+  const paths = new Set(renderedPages.map(page => page.path));
+  const articleImages = new Set();
+  const articleImageHashes = new Set();
+  for (const page of renderedPages) {
+    // Article prose is authored HTML. Fail the release on links to missing
+    // internal article or tool routes, including links in related guides.
+    if (page.path.startsWith('/blog/')) {
+      for (const match of page.markup.matchAll(/href="(\/(?:blog|tools)\/[^"#?]+)(?:[?#][^"]*)?"/g)) {
+        if (!paths.has(match[1])) throw new Error('Broken internal link on ' + page.path + ': ' + match[1]);
+      }
+      const cover = new URL(page.meta['og:image']).pathname;
+      if (articleImages.has(cover)) throw new Error('Repeated article cover: ' + cover);
+      articleImages.add(cover);
+      const digest = createHash('sha256').update(await readFile('dist' + cover)).digest('hex');
+      if (articleImageHashes.has(digest)) throw new Error('Duplicate article cover bytes: ' + cover);
+      articleImageHashes.add(digest);
+    }
     if (!page.title || !page.description || !page.meta['og:image:alt']) {
       throw new Error('Missing SEO metadata: ' + page.path);
     }

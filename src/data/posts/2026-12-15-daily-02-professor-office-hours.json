@@ -15,6 +15,10 @@
     "<p>You have given the instructor a small case to examine. If they ask what happens with just one name, resist the urge to open a different file. Work through that tiny input together.</p>",
     "<h2>When other people are waiting</h2>",
     "<p>Check the course page for booking instructions and whether the session is shared. Start with the issue blocking the rest of the assignment. Save questions about individual grades for a private conversation.</p>",
-    "<p>Before leaving, try a fresh example without prompting. For the loop, predict what happens with an empty list. Write the rule you used in your own words, then check it against the <a href=\"/blog/feynman-technique-study\">explanation you could give a classmate</a>. If the new case fails, you already have a precise follow-up.</p>"
-  ]
+    "<p>Before leaving, try a fresh example without prompting. For the loop, predict what happens with an empty list. Write the rule you used in your own words, then check it against the <a href=\"/blog/feynman-technique-study\">explanation you could give a classmate</a>. If the new case fails, you already have a precise follow-up.</p>",
+    "<h2>A five-minute preparation sheet</h2>",
+    "<ul><li>Write the course, assignment and question number at the top.</li><li>Summarize what you can already do in one sentence.</li><li>Place a mark at the first step where your reasoning breaks down.</li><li>Write one specific question and bring an example small enough to solve together.</li></ul>",
+    "<p>After the appointment, record the principle rather than just copying the solution. If the question concerns an assessed assignment, confirm what help the course permits and do the remaining work independently. For a follow-up email, briefly describe the new example you tried and the result you obtained. That gives the instructor something concrete to respond to.</p>"
+  ],
+  "modified": "2026-12-22"
 }
