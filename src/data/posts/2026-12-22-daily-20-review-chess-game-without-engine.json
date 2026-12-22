@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-22",
+  "title": "How to Analyze Your Own Chess Game Before Turning On an Engine",
+  "slug": "review-chess-game-without-engine",
+  "category": "Hobbies",
+  "excerpt": "Replay a game at three decision points, record what you expected and turn one missed reply into a practice position.",
+  "thumbnail": "/journal/review-chess-game-without-engine.webp",
+  "imageAlt": "Wooden chess pieces in a game on a sunlit table",
+  "imageWidth": 859,
+  "imageHeight": 415,
+  "body": [
+    "<p>Replay the game with evaluations hidden. Stop before the first surprise, the move that consumed the most thought and the moment you felt the result change. If all three are the same move, spend the session there.</p>",
+    "<h2>Write down the reply you expected</h2>",
+    "<p>Cover the next move. Record your plan, your opponent’s strongest apparent response and one alternative you considered. Then reveal what happened. A move that worked in the game can still deserve scrutiny if your opponent overlooked a reply.</p>",
+    "<p>For example, suppose you moved a rook to an open file and your opponent immediately captured a loose bishop. Rewind one move. What had the rook been guarding? Try moving the bishop first. Now look for a check, capture or threat available to the other side after each choice.</p>",
+    "<h2>Save one position for tomorrow</h2>",
+    "<p>Keep a diagram with the side to move marked. Write a question on the back such as “Which piece loses protection if this rook moves?” A label like “bad rook move” gives away too much.</p>",
+    "<p>If you later consult an engine, compare its proposed reply with your written prediction. Add the missed idea to a <a href=\"/blog/exam-mistake-log\">mistake log</a> and replay the position from both sides before your next game.</p>"
+  ]
+}

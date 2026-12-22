@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-22",
+  "title": "Which Laundry Detergent Is Cheaper per Load?",
+  "slug": "laundry-detergent-cost-per-load",
+  "category": "Budgeting",
+  "excerpt": "Compare two bottles at the doses you actually use, account for partial loads left in the bottle and find the break-even price.",
+  "thumbnail": "/journal/laundry-detergent-cost-per-load.webp",
+  "imageAlt": "Two sizes of detergent bottle beside folded towels",
+  "imageWidth": 859,
+  "imageHeight": 415,
+  "body": [
+    "<p>Divide the price by the number of washes you can get at the label dose for your usual load. A large printed wash count can be misleading if it assumes a smaller dose than your laundry requires.</p>",
+    "<h2>Two bottles, the same basket</h2>",
+    "<p>Suppose A costs 12 for 1,500 ml and its instructions call for 50 ml for your wash. That gives 30 washes at 0.40 each. B costs 15 for 2,000 ml and requires 80 ml. That gives 25 washes at 0.60 each.</p>",
+    "<p>B costs less per liter but more per basket. To tie A, its 25 washes would need to cost 25 × 0.40, or 10. That gives you a useful target when the shop advertises a discount.</p>",
+    "<h2>When the division leaves a remainder</h2>",
+    "<p>A 1,000 ml bottle at 60 ml gives 16 full doses and 40 ml left. For a single trip with no extra supply, plan for 16. For a long-run comparison where you use every remaining drop of the same product, multiply price per ml by 60.</p>",
+    "<p>Check the directions for your machine and conditions. Use <a href=\"/blog/compare-grocery-unit-prices\">unit prices</a> alone when both products require the same dose.</p>"
+  ]
+}

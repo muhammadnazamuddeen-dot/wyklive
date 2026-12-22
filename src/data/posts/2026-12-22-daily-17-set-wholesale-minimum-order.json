@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-22",
+  "title": "How to Set a Wholesale Minimum Order for a Small Shop",
+  "slug": "set-wholesale-minimum-order",
+  "category": "Business",
+  "excerpt": "Calculate a starting minimum from order handling time, per-unit costs and case sizes, then test a mixed order before quoting.",
+  "thumbnail": "/journal/set-wholesale-minimum-order.webp",
+  "imageAlt": "Glazed mugs on a studio table with shipping boxes",
+  "imageWidth": 859,
+  "imageHeight": 415,
+  "body": [
+    "<p>Calculate how much each unit leaves after variable costs. Divide the amount you need each order to cover by that contribution and round up to a quantity you can actually pack. A minimum based only on a competitor’s catalog can leave your smallest orders losing money.</p>",
+    "<h2>A ceramic studio shipping in cases of six</h2>",
+    "<p>Suppose a shop pays 12 per mug. Materials, production labor and individual packaging cost 8, leaving 4 per mug. Order administration and outer packaging cost 26 per shipment. The studio wants another 40 toward overhead and profit.</p>",
+    "<p>That means 66 divided by 4, or 16.5 mugs. Round up to 17, then to three complete cases of six. At 18 mugs the order brings in 216 and leaves 46 after variable costs and order handling. This example assumes the buyer covers freight separately.</p>",
+    "<h2>Can buyers mix designs?</h2>",
+    "<p>If every finish has the same costs, three assorted cases may work. If a premium glaze leaves only 2 per mug, 18 premium mugs leave just 10 after handling. Reprice that finish or set its own minimum.</p>",
+    "<p>Distinguish the opening order, reorder minimum and case size in your <a href=\"/blog/write-client-quote\">written quote</a>. Recheck the calculation when packaging, labor or shipping terms change.</p>"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "published": "2026-12-22",
+  "title": "Highlight Duplicates in Google Sheets and Ignore Blank Cells",
+  "slug": "highlight-duplicates-google-sheets",
+  "category": "Technology",
+  "excerpt": "Use conditional formatting to flag every repeated ID or only later occurrences, with a formula that skips empty cells.",
+  "thumbnail": "/journal/highlight-duplicates-google-sheets.webp",
+  "imageAlt": "Laptop spreadsheet with highlighted rows",
+  "imageWidth": 808,
+  "imageHeight": 442,
+  "body": [
+    "<p>Select your IDs in A2 through A100 on a computer. Open <strong>Format → Conditional formatting</strong>, choose <strong>Custom formula is</strong> and enter <code>=AND(A2&lt;&gt;\"\",COUNTIF($A$2:$A$100,A2)&gt;1)</code>. Choose a fill color and click Done.</p>",
+    "<h2>Check it on five rows</h2>",
+    "<p>Put P12, P18, a blank, P12 and P22 in A2 through A6. Both P12 cells should light up. The blank stays clear even when dozens of empty rows follow it.</p>",
+    "<p>The dollar signs hold the search range still. The plain A2 changes with each row. If your list begins at A5, adjust the top of the range and the comparison cell together.</p>",
+    "<h2>Keep the first entry unmarked</h2>",
+    "<p>For a running check, use <code>=AND(A2&lt;&gt;\"\",COUNTIF($A$2:A2,A2)&gt;1)</code>. Only the second P12 should light up. Sorting can change which copy is first, so check the accompanying dates before removing anything.</p>",
+    "<p>These examples assume simple letter and number IDs. COUNTIF ignores case. If your sheet uses semicolons between arguments, replace the commas. Extend both the range and rule as the list grows.</p>",
+    "<p>See <a href=\"https://support.google.com/docs/answer/78413?hl=en\">Google’s conditional formatting examples</a> and <a href=\"/blog/freeze-google-sheets-headers\">keep the header visible</a> while reviewing long lists.</p>"
+  ]
+}

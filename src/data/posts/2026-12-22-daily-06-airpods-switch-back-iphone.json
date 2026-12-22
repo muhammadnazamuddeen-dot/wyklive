@@ -1,0 +1,20 @@
+{
+  "published": "2026-12-22",
+  "title": "How to Switch AirPods Back to Your iPhone From a Mac",
+  "slug": "airpods-switch-back-iphone",
+  "category": "Technology",
+  "excerpt": "Move playback back to your iPhone, then adjust the Mac connection setting if your AirPods keep switching during work.",
+  "thumbnail": "/journal/airpods-switch-back-iphone.webp",
+  "imageAlt": "Wireless earbuds and charging case next to a phone",
+  "imageWidth": 808,
+  "imageHeight": 442,
+  "body": [
+    "<p>With your paired AirPods in your ears, open Control Center on the iPhone. Tap the audio output icon in the playback panel and choose your AirPods. Resume the track at a low volume. Listen for the change before continuing a private recording.</p>",
+    "<h2>If the Mac keeps taking over</h2>",
+    "<p>Imagine listening to a lecture on your phone and opening a video on your laptop. If the laptop keeps picking up the earbuds, change the preference on that laptop while the AirPods are connected to it.</p>",
+    "<p>Open System Settings on the Mac and select the AirPods in the sidebar. Look under Audio &amp; Routing if needed. Set <strong>Connect to This Mac</strong> to <strong>When Last Connected to This Mac</strong>. Then choose the earbuds on the phone again.</p>",
+    "<h2>Check which problem you have</h2>",
+    "<p>Play a short clip on each device in turn. If the earbuds stay listed on the phone but sound moves when another video starts, revisit the switching preference. If they never appear in the phone’s output list, check Bluetooth, charge and pairing before changing more settings.</p>",
+    "<p>Options vary by model and software. <a href=\"https://support.apple.com/guide/airpods/switch-airpods-between-apple-devices-dev228ba3df8/web\">Apple’s switching instructions</a> include other devices and automatic mode. For studying from recorded lectures, <a href=\"/blog/find-youtube-transcript\">a transcript</a> can help you find where you stopped.</p>"
+  ]
+}

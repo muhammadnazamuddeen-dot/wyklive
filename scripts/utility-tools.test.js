@@ -325,3 +325,31 @@ test('Weekly habits count a date once across New Year and permit undoing a check
   assert.throws(()=>tracking.validate('loans',data))
   assert.throws(()=>tracking.weekOf('bad'))
 })
+
+import {entry as deadline, check as checkBoard, overview, start as board} from '../src/tools/daily/deadlines.js'
+for(const kind of ['study','gifts']){
+  test(kind+' backup rejects malformed values and enforces size and date limits',()=>{
+    const row={...deadline(kind,'2028-02-29'),name:'Sample',group:'A',plan:'1',actual:kind==='study'?'0':''}
+    const save={...board(kind),rows:Array(150).fill(row)}
+    checkBoard(kind,save)
+    for(const patch of [{name:' '},{group:3},{due:'2027-02-29'},{stage:'done'},{plan:'-2'},{actual:'1e2'},{note:[]},{extra:2},kind==='study'?{plan:'0'}:{stage:'Wrapped'}]){
+      assert.throws(()=>checkBoard(kind,{...save,rows:[{...row,...patch}]}))
+    }
+    assert.throws(()=>checkBoard(kind,{...save,rows:[...save.rows,row]}))
+    assert.throws(()=>checkBoard(kind,{...save,version:2}))
+  })
+}
+test('forecast replaces plans with actuals and keeps delivered purchases',()=>{
+  const row={...deadline('gifts','2026-12-22'),name:'Pen',group:'A',plan:'0.10'}
+  const data={...board('gifts'),rows:[{...row,actual:'0.20',stage:'Given'},row]}
+  checkBoard('gifts',data)
+  assert.equal(overview(data,row.due).summary,'0 overdue · Budget 0.20 · Paid 0.20 · Forecast 0.30 · 0.10 over')
+})
+test('submitted work and overruns never offset other homework',()=>{
+  const row={...deadline('study','2026-12-22'),name:'Essay',group:'A',plan:'90',actual:'29'}
+  const data={...board('study'),rows:[{...row,stage:'Submitted'},row,{...row,actual:'110',due:'2026-12-21'}]}
+  checkBoard('study',data)
+  const {summary,list}=overview(data,row.due)
+  assert.equal(summary,'1 overdue · 1h 1m remaining · 2h 48m worked · 2 open')
+  assert.deepEqual(list.map(x=>x.id),[2,1,0])
+})
