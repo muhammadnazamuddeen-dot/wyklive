@@ -2,6 +2,7 @@ import { utilityTools } from './utilityTools';
 
 // Each entry creates a directory listing, metadata, sitemap entry and /tools/:slug page.
 export const tools = [
+  {slug:"subscription-renewal-tracker", subscriptions:true, category:"Everyday", name:"Subscription Renewal Tracker", description:"Track recurring subscriptions, review dates and upcoming renewals. Compare monthly and annual costs by currency, save locally and export CSV or JSON without signing up."},
   {slug:'gift-budget-tracker', deadlines:'gifts', category:'Everyday', name:'Gift Budget and Shopping Tracker', description:'Plan gifts by recipient, compare actual spending with your budget and track what still needs wrapping or delivery. Save locally and export your list.'},
   {slug:'assignment-planner', deadlines:'study', category:'Study', name:'Assignment Planner and Deadline Tracker', description:'Sort homework by due date, log minutes by course and see the workload left before submission. Back up your assignment list or export a study plan.'},
   {slug:'borrowed-item-tracker', tracker:'loans', category:'Everyday', name:'Borrowed and Lent Item Tracker', description:'Record who has each borrowed or lent item, check return dates and mark complete sets returned. Export a handoff list without signing up.'},

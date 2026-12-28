@@ -1,0 +1,33 @@
+{
+  "published": "2026-12-28",
+  "title": "How to Print Selected Cells in Google Sheets on One Page",
+  "slug": "print-selected-cells-google-sheets",
+  "category": "Technology",
+  "excerpt": "Print only the cells you need, choose a readable scaling option, repeat column headings on multiple pages and check the PDF before sharing.",
+  "thumbnail": "/journal/print-selected-cells-google-sheets.webp",
+  "imageAlt": "Laptop with a highlighted spreadsheet cell range beside a printer and a printed table on a wooden desk",
+  "imageWidth": 1100,
+  "imageHeight": 733,
+  "body": [
+    "<p>To print selected cells in Google Sheets on a computer, highlight the range first, open <strong>File → Print</strong>, and change the Print setting from Current sheet to Selected cells. Choose Fit to page under Scale if you need one physical sheet of paper. Check the preview before continuing: on a large table, Fit to width may give you a much clearer result across two or more pages.</p>",
+    "<p>Use this method when you need to hand out a schedule, share a small report, or print a list without including the working notes beside it. The source spreadsheet stays intact.</p>",
+    "<h2>Print just one range, not the entire sheet</h2>",
+    "<p>Suppose a volunteer coordinator keeps a roster in columns A to H. Columns A to F contain shift assignments, while G and H contain private contact notes. The first twelve rows belong to Saturday, and later rows belong to Sunday. To prepare a Saturday handout, print A1:F12 instead of printing the tab.</p>",
+    "<ol><li>On your computer, open the spreadsheet and select the rectangular range A1:F12. Include the heading row; do not include columns G and H.</li><li>Choose <strong>File → Print</strong> in Sheets, not the browser’s own print command.</li><li>In the print settings sidebar, open the Print dropdown and select <strong>Selected cells</strong>. Check that the displayed range is the one you highlighted.</li><li>Pick the paper size that matches your printer, then adjust orientation, margins and scale.</li><li>Read the preview from the first row to the last. When it looks right, select Next and check the final printer or PDF dialog before printing.</li></ol>",
+    "<p>Google’s <a href=\"https://support.google.com/docs/answer/7663148?hl=en\">spreadsheet printing instructions</a> explain the available selections, margins and page breaks. If Selected cells is missing or the range is wrong, return to the sheet and make the selection again before opening print settings.</p>",
+    "<h2>When to use Fit to page versus Fit to width</h2>",
+    "<p>A printout must be readable at its actual paper size. Shrinking a wide or long table to one page is not automatically an improvement.</p>",
+    "<ul><li><strong>Fit to page:</strong> useful for a short, self-contained checklist where every row must appear on one sheet. Confirm that the smallest text is still comfortable to read.</li><li><strong>Fit to width:</strong> keeps the columns together while letting a long list continue down separate pages. Choose this for a roster with many rows.</li><li><strong>Landscape:</strong> gives a wide range more horizontal space. Try it before shrinking text aggressively.</li><li><strong>Custom page breaks:</strong> useful if a report needs a logical split between groups. Move the break lines in print settings and confirm them.</li></ul>",
+    "<p>In the roster example, if A1:F12 fits at a readable size, one page is ideal. If the full table has 75 rows, keep the six columns together and print multiple pages. Avoid turning a useful sheet into a tiny block of text simply to save a single page.</p>",
+    "<h2>Repeat headers when the range needs several pages</h2>",
+    "<p>On long printed lists, a reader should not have to flip back to page one to understand what the numbers mean. First freeze the heading row in Sheets. In print settings, expand Headers &amp; footers and enable Repeat frozen rows. Check that the heading appears in the preview of page two. This option is separate from freezing a row on screen.</p>",
+    "<p>If your sheet has a title above the actual column labels, you may need more than one frozen row. See our <a href=\"/blog/freeze-google-sheets-headers\">guide to freezing rows and columns in Google Sheets</a> for an example of this layout.</p>",
+    "<h2>Save as PDF and check before sharing</h2>",
+    "<p>In Chrome, choose Save as PDF as the destination in the final print dialog if a digital copy is needed. Google notes that other browsers may instead download the PDF automatically. Open the exported file itself, not just the original sheet. Use the first and last pages as a quick quality check:</p>",
+    "<ul><li>Does the first heading match the report you intended to send?</li><li>Are all required columns and the last expected row present?</li><li>Can you read the content at normal page size?</li><li>Have private notes, unrelated tabs and unwanted totals been excluded?</li></ul>",
+    "<p>If you need to print non-adjacent columns, the safest practical approach is to create a separate print-friendly tab containing only the fields you are allowed to share, then select that range. Be careful when copying live formulas; inspect the output values. A hidden column or a visual preview is not a substitute for checking the final PDF.</p>",
+    "<h2>Quick fixes for common print problems</h2>",
+    "<p><strong>Another tab printed:</strong> check that you did not choose Workbook. <strong>A column is cut off:</strong> try Fit to width or landscape. <strong>The file is one page but too small:</strong> switch to Fit to width and allow additional pages. <strong>There is a stray blank page:</strong> narrow the selected range and inspect the page breaks.</p>",
+    "<p>Choose your print area for the reader, not for the shape of the working spreadsheet. A short, clearly labeled report usually communicates more than a compressed copy of every cell.</p>"
+  ]
+}

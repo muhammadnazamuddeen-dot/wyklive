@@ -15,6 +15,7 @@
     "<p>Record the service, billing channel, amount, frequency, next known renewal and who uses it. Keep full card numbers and login details out of that list. For household plans, check with other users before changing access.</p>",
     "<h2>Which account controls the renewal?</h2>",
     "<p>If a service is missing from one list, check older email addresses and direct website purchases. For platform billing, see the instructions for <a href=\"https://support.apple.com/en-us/118428\">Apple subscriptions</a> or <a href=\"https://support.google.com/googleplay/answer/7018481?hl=en\">Google Play subscriptions</a>. Go through the official account settings and keep the confirmation of any cancellation.</p>",
-    "<p>If a charge remains unfamiliar, contact the payment provider using its official channel. For annual services you decide to keep, add the full renewal date and cost to your <a href=\"/blog/save-for-annual-expenses\">annual expense plan</a>.</p>"
-  ]
+    "<p>If a charge remains unfamiliar, contact the payment provider using its official channel. For annual services you decide to keep, add the full renewal date and cost to your <a href=\"/blog/save-for-annual-expenses\">annual expense plan</a>. Record a review date before the next charge; verify the actual date with the provider. The <a href=\"/tools\">free tools directory</a> includes a subscription renewal tracker if you want to maintain that list locally.</p>"
+  ],
+  "modified": "2026-12-28"
 }

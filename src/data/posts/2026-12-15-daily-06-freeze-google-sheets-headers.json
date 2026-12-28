@@ -18,7 +18,7 @@
     "<p>Freezing changes what stays visible. It leaves cells editable. For a <a href=\"/blog/manage-university-group-project\">shared project list</a>, agree on who updates each column before handing out editing access.</p>",
     "<h2>Choose what needs to remain visible horizontally</h2>",
     "<p>In a grade sheet, column A might contain the student identifier and column B the student name, with assignments stretching across C to Z. Freeze two columns if both labels are necessary. Test by scrolling to an assignment near the end; return to the first column and check that the corresponding row has not changed. On a narrow display, one identifier column may leave more space for the scores.</p>",
-    "<p>Freezing is not the same as protecting cells or making a printed header repeat. It only changes the spreadsheet view. If you need a printed copy with labels on every page, inspect the print settings and preview the output rather than assuming the on-screen view will carry over. If you only want to hide a long section temporarily, grouping may be more appropriate.</p>"
+    "<p>Freezing is not the same as protecting cells or making a printed header repeat. It only changes the spreadsheet view. If you need printed labels on each page, freeze the heading row, open File → Print, and select Repeat frozen rows under Headers &amp; footers. Check page two in the preview. Our <a href=\"/blog/print-selected-cells-google-sheets\">guide to printing selected cells on one page</a> explains when to use this option instead of shrinking the whole sheet. If you only want to hide a long section temporarily, grouping may be more appropriate.</p>"
   ],
-  "modified": "2026-12-22"
+  "modified": "2026-12-28"
 }

@@ -28,3 +28,42 @@ test('Every transfer clears the exact balance including odd cents',()=>{
  assert.deepEqual(balances,[0,0,0])
  }
 })
+
+import {blank as subscriptionBlank,fresh as subscriptionRow,validateSubscriptions,toCents,nextCycle,reviewDate,summary as subscriptionSummary,subscriptionCsv} from '../src/tools/daily/subscriptions.js'
+const sub=(due='2026-01-31',extras={})=>({...subscriptionRow(due),name:'Cloud',amount:'12.99',...extras})
+const workspace=rows=>({...subscriptionBlank('subscriptions'),rows})
+test('Subscription renewals retain billing day across short months and leap dates',()=>{
+ const feb=nextCycle(sub())
+ assert.equal(feb.due,'2026-02-28')
+ assert.equal(nextCycle(feb).due,'2026-03-31')
+ assert.equal(nextCycle(sub('2024-02-29',{cycle:'yearly'})).due,'2025-02-28')
+ assert.equal(nextCycle(sub('2026-11-30',{cycle:'quarterly'})).due,'2027-02-28')
+ assert.equal(nextCycle(sub('2026-12-28',{cycle:'weekly'})).due,'2027-01-04')
+ assert.equal(reviewDate(sub('2027-01-02',{lead:'7'})),'2026-12-26')
+ assert.equal(nextCycle(sub('2026-12-28',{reviewed:true})).reviewed,false)
+ assert.throws(()=>nextCycle(sub('2099-12-31')))
+})
+test('Subscription summaries separate currencies, statuses and review dates',()=>{
+ const d=workspace([sub('2026-12-28'),sub('2026-12-29',{amount:'120',cycle:'yearly',currency:'EUR',reviewed:true}),sub('2026-12-27',{status:'Cancelled'}),sub('2026-12-27',{amount:'10',cycle:'weekly'}),sub('2027-01-05',{status:'Paused'})])
+ validateSubscriptions('subscriptions',d)
+ const result=subscriptionSummary(d,'2026-12-28')
+ assert.deepEqual(result.totals,[{currency:'EUR',year:'120.00',month:'10.00'},{currency:'USD',year:'675.88',month:'56.32'}])
+ assert.equal(result.review,2);assert.equal(result.overdue,1)
+ assert.equal(result.list[0].label,'Renewal date passed')
+ assert.deepEqual(subscriptionSummary(workspace([]),'2026-12-28').totals,[])
+})
+test('Subscription save validation rejects malformed, oversized and impossible input',()=>{
+ for(const value of ['','-1','1e2','1.234','10000000','Infinity'])assert.throws(()=>toCents(value))
+ assert.equal(toCents('9999999.99'),999999999)
+ assert.equal(toCents('0'),0)
+ for(const extras of [{name:' '},{currency:'XYZ'},{due:'2026-02-29'},{lead:'91'},{anchor:1},{status:'Unknown'},{reviewed:'yes'},{note:'a\nb'},{amount:'-2'}])assert.throws(()=>validateSubscriptions('subscriptions',workspace([sub('2026-01-31',extras)])))
+ assert.throws(()=>validateSubscriptions('subscriptions',workspace(Array.from({length:151},()=>sub()))))
+ assert.throws(()=>validateSubscriptions('subscriptions',{kind:'subscriptions',version:2,rows:[]}))
+ assert.doesNotThrow(()=>validateSubscriptions('subscriptions',JSON.parse(JSON.stringify(workspace([sub('2024-02-29',{anchor:31}),sub('2000-01-01',{amount:'0',lead:'90'})])))))
+})
+test('Subscription CSV escapes quotes and neutralizes formula-like input',()=>{
+ const csv=subscriptionCsv(workspace([sub('2026-01-31',{name:'=1+2',note:'Check "plan", please'})]),'2026-01-01')
+ assert.ok(csv.includes('"\'=1+2"'))
+ assert.ok(csv.includes('"Check ""plan"", please"'))
+ assert.equal(csv.split('\r\n').length,2)
+})
