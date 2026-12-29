@@ -16,6 +16,8 @@
     "<h2>Keep assignments somewhere else</h2>",
     "<p>“Lee will print the guest list by Friday” belongs in the <a href=\"/blog/meeting-minutes-action-items\">meeting action list</a>. Link that task to the decision so the person doing the printing can see why only one copy was requested.</p>",
     "<h2>When the choice changes</h2>",
-    "<p>Add a dated entry explaining what changed and point the earlier one to its replacement. Mark the old choice as superseded. Someone reading a month-old email can now follow the change without asking the whole team to reconstruct the discussion.</p>"
-  ]
+    "<p>Add a dated entry explaining what changed and point the earlier one to its replacement. Mark the old choice as superseded. Someone reading a month-old email can now follow the change without asking the whole team to reconstruct the discussion.</p>",
+    "<p>Give each decision a stable ID so the reference survives edits. If a replacement is made, retain the old record and identify the new ID. For a lightweight private workspace, our <a href=\"/tools/project-decision-log\">project decision log and review tracker</a> lets you record choices and review deadlines, link replacements and export the complete register. It is not a shared or tamper-proof audit system.</p>"
+  ],
+  "modified": "2026-12-29"
 }

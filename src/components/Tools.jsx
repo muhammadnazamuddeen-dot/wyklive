@@ -1,3 +1,4 @@
+import Decisions from '../tools/daily/Decisions';
 import Subscriptions from '../tools/daily/Subscriptions';
 import Deadlines from '../tools/daily/Deadlines';
 import Tracker from '../tools/daily/Tracker';
@@ -34,7 +35,7 @@ export default function Tools({ path }) {
         <p className="lead">{tool?.description || 'Practical calculators and utilities for study, business, marketing, writing, development, design, home improvement, planning and data analysis.'}</p>
       </div>
       {tool ? (
-        tool.subscriptions ? <Subscriptions /> : tool.slug === 'farewell-gate' ? <Gate /> : tool.slug === 'text-to-handwriting' ? <Inkcraft /> : tool.deadlines ? <Deadlines key={tool.slug} kind={tool.deadlines} /> : tool.tracker ? <Tracker key={tool.slug} kind={tool.tracker} /> : tool.weekly ? <Weekly key={tool.slug} kind={tool.weekly} /> : tool.checklist ? <Checklist key={tool.slug} kind={tool.checklist} /> : tool.builder ? <Builder key={tool.slug} kind={tool.builder} /> : tool.ledger ? <Ledger key={tool.slug} kind={tool.ledger} /> : tool.planner ? <Planner key={tool.slug} kind={tool.planner} /> : tool.workflow ? <Workflow key={tool.slug} kind={tool.workflow} /> : tool.daily ? <Daily key={tool.slug} split={tool.daily === 'split'} /> : tool.slug === 'cipherlab' ? <CipherLab /> : tool.slug === 'codemotion' ? <CodeMotionLab /> : <UtilityForm tool={tool} />
+        tool.decisions ? <Decisions /> : tool.subscriptions ? <Subscriptions /> : tool.slug === 'farewell-gate' ? <Gate /> : tool.slug === 'text-to-handwriting' ? <Inkcraft /> : tool.deadlines ? <Deadlines key={tool.slug} kind={tool.deadlines} /> : tool.tracker ? <Tracker key={tool.slug} kind={tool.tracker} /> : tool.weekly ? <Weekly key={tool.slug} kind={tool.weekly} /> : tool.checklist ? <Checklist key={tool.slug} kind={tool.checklist} /> : tool.builder ? <Builder key={tool.slug} kind={tool.builder} /> : tool.ledger ? <Ledger key={tool.slug} kind={tool.ledger} /> : tool.planner ? <Planner key={tool.slug} kind={tool.planner} /> : tool.workflow ? <Workflow key={tool.slug} kind={tool.workflow} /> : tool.daily ? <Daily key={tool.slug} split={tool.daily === 'split'} /> : tool.slug === 'cipherlab' ? <CipherLab /> : tool.slug === 'codemotion' ? <CodeMotionLab /> : <UtilityForm tool={tool} />
       ) : (
         <>
           <div className="tools-search">

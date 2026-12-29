@@ -27,3 +27,5 @@
 .dy-info{max-width:760px;margin:52px auto;font-size:17px}
 .dy-info a{text-decoration:underline;text-underline-offset:4px}
 @media(max-width:740px){.dy-layout,.dy-grid{grid-template-columns:minmax(0,1fr);gap:10px}.dy-top>label{flex-basis:100%}.dy-row>div{flex-basis:75%}}
+
+.dy-decisions textarea{display:block;box-sizing:border-box;margin:6px 0;width:100%;min-height:72px;resize:vertical;font:inherit;font-size:16px;line-height:1.45;background:#fff;color:#111b30;border:1px solid #aaa49c;border-radius:8px;padding:10px 12px}.dy-decisions .dy-row p{white-space:pre-wrap}
