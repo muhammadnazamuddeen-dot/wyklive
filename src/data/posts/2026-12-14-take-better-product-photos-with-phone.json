@@ -30,8 +30,11 @@
     "<p>A shop selling handmade pencil cases could use the side view to show the zipper, the close-up to show stitching and the contents photo to explain capacity. Do not photograph decorative pens beside the case in a way that implies they are included unless they really are.</p>",
     "<h2>Fix these common smartphone photography problems</h2>",
     "<ul><li><strong>Blurred image:</strong> improve the available light, clean the lens and use a stable support. Check sharpness in the saved image rather than the live preview.</li><li><strong>Uneven color:</strong> turn off mismatched lamps and compare the edited image with the actual item in neutral light.</li><li><strong>Distracting shadows:</strong> move the setup relative to the window or adjust the white reflector.</li><li><strong>Inconsistent crop:</strong> keep the camera position marked and preserve a margin around the product before exporting images for each platform.</li></ul>",
-    "<p>For a reflective product, compare the <a href=\"/blog/photograph-jewelry-reflections\">jewelry reflection guide</a>. For a food-based business, adapt the setup using <a href=\"/blog/food-photography-window-light\">window-light food photography</a>.</p>"
+    "<p>For a reflective product, compare the <a href=\"/blog/photograph-jewelry-reflections\">jewelry reflection guide</a>. For a food-based business, adapt the setup using <a href=\"/blog/food-photography-window-light\">window-light food photography</a>.</p>",
+    "<h2>Photograph matching color variants without losing detail</h2>",
+    "<p>For a series of mugs or notebooks in different colors, keep the support and crop consistent but inspect the exposure separately for each color. In particular, a pale product can blend into white paper even when a dark product from the same series looks fine. Try the <a href=\"/blog/photograph-white-products-white-background\">three-shot white-on-white lighting test</a> before photographing the rest of the collection.</p>",
+    "<p>A list assigning one image to each product code and view prevents a close-up of one variant from accidentally being used for another. For repeat shoots, the <a href=\"/tools/product-photography-shot-list\">product photography shot list</a> lets you record filenames, check each required view and flag shots to retake without uploading photos.</p>"
   ],
   "seoTitle": "How to Take Product Photos With Your Phone",
-  "modified": "2026-12-23"
+  "modified": "2026-12-30"
 }

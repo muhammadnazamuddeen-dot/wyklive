@@ -99,3 +99,36 @@ test('Decision log bounds and CSV escaping',()=>{
  const csv=decisionCsv(saveDecision(decisionBlank('decisions'),decisionRow({title:'=1+1',reason:'He said "yes", then left'})),'2026-12-29')
  assert.ok(csv.includes('"\'=1+1"'));assert.ok(csv.includes('"He said ""yes"", then left"'))
 })
+
+import {blank as shotBlank,fresh as shotFresh,saveShot,removeShot,validateShots,shotSummary,shotCsv} from '../src/tools/daily/shots.js'
+const shot=(extra={})=>({...shotFresh('MUG-W','White mug'),view:'Front',check:'Rim visible',...extra})
+test('Shot list creates, edits, removes and preserves stable IDs',()=>{
+ let d=saveShot(shotBlank('shots'),shot())
+ d=saveShot(d,shot({view:'Top',status:'Captured',file:'top.jpg'}))
+ d=saveShot(d,{...d.rows[0],status:'Approved',file:'front.jpg'})
+ assert.deepEqual(shotSummary(d.rows),{Planned:0,Captured:1,Reshoot:0,Approved:1,total:2,remaining:1,percent:50})
+ d=removeShot(d,2)
+ d=saveShot(d,shot({view:'Top',status:'Reshoot',note:'Blur'}))
+ assert.equal(d.rows[1].id,3)
+ assert.doesNotThrow(()=>validateShots('shots',JSON.parse(JSON.stringify(d))))
+ assert.equal(shotSummary([]).percent,0)
+})
+test('Shot list rejects duplicate or malformed records, invalid file paths and missing checks',()=>{
+ let d=saveShot(shotBlank('shots'),shot())
+ for(const row of [shot({sku:'mug-w',view:'front'}),shot({view:'A',status:'Approved'}),shot({view:'A',status:'Reshoot'}),shot({view:'A',file:'../a.jpg'}),shot({view:'A',check:''}),shot({view:'A',status:'Unknown'}),shot({view:'A',note:'a'.repeat(301)}),shot({view:'A',sku:10})])assert.throws(()=>saveShot(d,row))
+ assert.throws(()=>validateShots('shots',{...d,rows:[d.rows[0],d.rows[0]]}))
+ assert.throws(()=>validateShots('shots',{...d,version:2}))
+ assert.throws(()=>validateShots('shots',{...d,nextId:1}))
+ assert.throws(()=>removeShot(d,3))
+})
+test('Shot list bounds, percent rounding and CSV neutralization',()=>{
+ let d=shotBlank('shots')
+ for(let i=0;i<200;i++)d=saveShot(d,shot({view:'View '+i}))
+ assert.throws(()=>saveShot(d,shot()))
+ const rows=[shot({status:'Approved',file:'=1+1',note:'Check "detail", please'}),shot(),shot()]
+ assert.equal(shotSummary(rows).percent,33)
+ const csv=shotCsv(rows)
+ assert.ok(csv.includes('"\'=1+1"'))
+ assert.ok(csv.includes('"Check ""detail"", please"'))
+ assert.equal(csv.split('\r\n').length,4)
+})

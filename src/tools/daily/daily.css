@@ -29,3 +29,6 @@
 @media(max-width:740px){.dy-layout,.dy-grid{grid-template-columns:minmax(0,1fr);gap:10px}.dy-top>label{flex-basis:100%}.dy-row>div{flex-basis:75%}}
 
 .dy-decisions textarea{display:block;box-sizing:border-box;margin:6px 0;width:100%;min-height:72px;resize:vertical;font:inherit;font-size:16px;line-height:1.45;background:#fff;color:#111b30;border:1px solid #aaa49c;border-radius:8px;padding:10px 12px}.dy-decisions .dy-row p{white-space:pre-wrap}
+.dy-shots textarea{display:block;width:100%;min-width:0;padding:.65rem;font:inherit;border:1px solid #bdb9b2;border-radius:.5rem;resize:vertical;background:#fff;color:#152033}
+.dy-shots progress{display:block;width:100%;margin:.6rem 0 1rem;accent-color:#e55a28}
+.dy-shots .dy-row>div{min-width:0;overflow-wrap:anywhere}
