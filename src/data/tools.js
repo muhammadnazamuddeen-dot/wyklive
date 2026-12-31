@@ -2,6 +2,7 @@ import { utilityTools } from './utilityTools';
 
 // Each entry creates a directory listing, metadata, sitemap entry and /tools/:slug page.
 export const tools = [
+  {slug:"exam-mistake-log-tracker", mistakes:true, category:"Study", name:"Exam Mistake Log and Retest Tracker", description:"Track exam errors by course, diagnose causes, plan corrections and review dates, log retest evidence and export your mistake log. Free, no signup."},
   {slug:"product-photography-shot-list", shots:true, category:"Business", name:"Product Photography Shot List and Approval Tracker", description:"Plan each product photo by SKU and angle, check capture and reshoot status, record file references and export a shot list. Free local browser workspace."},
   {slug:"project-decision-log", decisions:true, category:"Business", name:"Project Decision Log and Review Tracker", description:"Document project choices, alternatives and reasons. Track review dates, link replacements, search decisions and export a CSV or JSON backup. No signup."},
   {slug:"subscription-renewal-tracker", subscriptions:true, category:"Everyday", name:"Subscription Renewal Tracker", description:"Track recurring subscriptions, review dates and upcoming renewals. Compare monthly and annual costs by currency, save locally and export CSV or JSON without signing up."},

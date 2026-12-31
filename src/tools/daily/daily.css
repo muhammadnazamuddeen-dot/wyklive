@@ -32,3 +32,5 @@
 .dy-shots textarea{display:block;width:100%;min-width:0;padding:.65rem;font:inherit;border:1px solid #bdb9b2;border-radius:.5rem;resize:vertical;background:#fff;color:#152033}
 .dy-shots progress{display:block;width:100%;margin:.6rem 0 1rem;accent-color:#e55a28}
 .dy-shots .dy-row>div{min-width:0;overflow-wrap:anywhere}
+.dy-mistakes textarea{display:block;box-sizing:border-box;width:100%;min-width:0;resize:vertical;font:inherit;font-size:16px;padding:10px 12px;margin:6px 0;border:1px solid #aaa49c;border-radius:8px;background:#fff;color:#111b30}
+.dy-mistakes .dy-row p{white-space:pre-wrap}
