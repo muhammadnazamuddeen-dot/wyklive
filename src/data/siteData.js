@@ -323,6 +323,7 @@ export const siteData = {
       excerpt: "You do not need to post every day to grow on social media. You need a simple weekly plan, real photos of your work, and posts that help your customers.",
       category: "Marketing",
       date: "December 6, 2026",
+      modified: "2027-01-01",
       readTime: "7 min read",
       author: "Muhammad Nazam Ud deen",
       thumbnail: "/journal/photo-1611926653458-09294b3142bf.webp",
@@ -362,6 +363,9 @@ export const siteData = {
           <li><strong>Once a month:</strong> Share an offer or a reminder to book, but only once. If every post is "buy now", people stop listening.</li>
         </ul>
         <p>That is three posts a week. Not every day. Not five times a day. Three good posts, every week, for a few months. That is how small businesses grow on social media. Slowly, then suddenly.</p>
+        <h2>Turn the weekly plan into a repeatable calendar</h2>
+        <p>For example, a ceramics shop can plan Monday’s product photographs, Wednesday’s customer question about cleaning a mug, and Friday’s studio update. Give each entry a date, platform, short caption, media filename and status. Check that the caption and image belong together before marking it ready; mark it published only after posting. If plans change, move the unfinished entry to a new date rather than duplicating it by accident.</p>
+        <p>Use the free <a href="/tools/social-media-content-calendar">social media content calendar planner</a> to keep those details together and export a copy. It is a planning workspace, not an automatic publisher.</p>
         <h2>Common mistakes to avoid</h2>
         <ul>
           <li><strong>Only posting "buy from us".</strong> If every post is an advert, people scroll past. Help first, sell second.</li>
