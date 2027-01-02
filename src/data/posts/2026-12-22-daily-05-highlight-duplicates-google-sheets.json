@@ -20,6 +20,8 @@
     "<h2>Highlight the whole row while checking one ID column</h2>",
     "<p>If A contains customer IDs and B through D contain contact or order fields, set the formatting range to A2:D100. Use <code>=AND($A2&lt;&gt;\"\",COUNTIF($A$2:$A$100,$A2)&gt;1)</code>. The column lock on $A2 tells every cell in the row to check column A. The search range stays fixed. Compare the duplicated rows before deciding whether they represent repeated records or separate orders from the same customer.</p>",
     "<h2>Troubleshoot a duplicate that stays uncolored</h2>",
-    "<ul><li>Confirm the selected range includes the row.</li><li>Check that the first reference matches the first row of the selected range.</li><li>Look for spaces in copied identifiers. On a disposable helper column, compare <code>=LEN(A2)</code> with <code>=LEN(TRIM(A2))</code>. Avoid applying changes to original IDs until you understand whether spaces are meaningful.</li><li>Check existing overlapping conditional-format rules if a different color appears.</li></ul>"
-  ]
+    "<ul><li>Confirm the selected range includes the row.</li><li>Check that the first reference matches the first row of the selected range.</li><li>Look for spaces in copied identifiers. On a disposable helper column, compare <code>=LEN(A2)</code> with <code>=LEN(TRIM(A2))</code>. Avoid applying changes to original IDs until you understand whether spaces are meaningful.</li><li>Check existing overlapping conditional-format rules if a different color appears.</li></ul>",
+    "<p>If the IDs are still combined with names or quantities in one cell, first <a href=\"/blog/split-text-to-columns-google-sheets\">separate the fields without losing blank cells</a>. Compare the ID column against the original source before applying the duplicate rule.</p>"
+  ],
+  "modified": "2027-01-02"
 }

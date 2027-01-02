@@ -38,3 +38,5 @@
 .dy-calendar-days{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .dy-calendar-day{padding:18px}.dy-calendar-day h3{margin-top:0}.dy-calendar .dy-row p{white-space:pre-wrap}
 @media(max-width:740px){.dy-calendar-days{grid-template-columns:minmax(0,1fr)}}
+.dy-vehicle textarea{display:block;box-sizing:border-box;width:100%;min-width:0;resize:vertical;font:inherit;font-size:16px;padding:10px 12px;margin:6px 0;border:1px solid #aaa49c;border-radius:8px;background:#fff;color:#111b30}
+.dy-vehicle .dy-row b{white-space:pre-wrap}
